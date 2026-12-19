@@ -4,6 +4,7 @@ import { TKey } from '../i18n/fr';
 export interface Shot { id: string; title: TKey; text: TKey }
 
 export const SHOTS: readonly Shot[] = [
+  { id: 'arrivee', title: 'shot.arrival.title', text: 'shot.arrival.text' },
   { id: 'desert-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
   { id: 'eclairs', title: 'shot.arc.title', text: 'shot.arc.text' },
   { id: 'collines-tps', title: 'shot.spin.title', text: 'shot.spin.text' },

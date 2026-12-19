@@ -78,4 +78,6 @@ export const EN: Record<TKey, string> = {
   'shot.city.text': 'Plazas, stairways and pyramids on a mountainside.',
   'media.image': 'Image (1920 × 1080)',
   'media.video': 'MP4 video',
+  'shot.arrival.title': 'Back in orbit',
+  'shot.arrival.text': 'The ship jumps in next to the planet to reclaim: forge, pick your territory, head down.',
 };

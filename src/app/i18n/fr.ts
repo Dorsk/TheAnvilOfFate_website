@@ -76,6 +76,8 @@ export const FR = {
   'shot.city.text': 'Des places, des escaliers et des pyramides à flanc de montagne.',
   'media.image': 'Image (1920 × 1080)',
   'media.video': 'Vidéo MP4',
+  'shot.arrival.title': 'Retour en orbite',
+  'shot.arrival.text': 'Le vaisseau surgit près de la planète à reconquérir : forgez, choisissez votre territoire, descendez.',
 } as const;
 
 export type TKey = keyof typeof FR;

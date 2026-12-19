@@ -18,8 +18,8 @@ import { LazyVideo } from '../../shared/lazy-video';
         <a class="btn primary" [routerLink]="['/', i18n.lang(), 'game']">{{ 'home.cta.game' | t }}</a>
         <a class="btn" [routerLink]="['/', i18n.lang(), 'journal']">{{ 'home.cta.journal' | t }}</a>
       </div>
-      <video class="reel" aofLazyVideo="images/screens/desert-iso.mp4" poster="images/screens/desert-iso.jpg"
-        width="1280" height="720" [attr.aria-label]="'shot.horde.title' | t"></video>
+      <video class="reel" aofLazyVideo="images/screens/arrivee.mp4" poster="images/screens/arrivee.jpg"
+        width="1280" height="720" [attr.aria-label]="'shot.arrival.title' | t"></video>
     </section>
     <section class="wrap">
       <h2 class="sec">{{ 'home.action' | t }}</h2>

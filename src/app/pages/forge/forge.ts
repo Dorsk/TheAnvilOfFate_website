@@ -10,8 +10,7 @@ import { I18n, TPipe } from '../../i18n/i18n';
       <h1 class="page-title">{{ 'forge.title' | t }}</h1>
       <p class="lede">{{ 'forge.lede' | t }}</p>
     </header>
-    <div class="wrap">
-      <div class="card"><p class="muted">{{ 'common.soon' | t }}</p></div></div>`,
+    <div class="wrap"><img src="images/screens/forge.jpg" width="1600" height="900" [alt]="'forge.title' | t" style="display:block;width:100%;height:auto;border:1px solid var(--rule-strong);border-radius:12px" /></div>`,
 })
 export class ForgePage {
   protected readonly i18n = inject(I18n);
