@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Caméra libre, Forge et territoires",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Caméra libre</strong> : maintenez le clic droit pour tourner la caméra autour du survivant sans changer sa direction ; au relâchement, elle revient.</li>\n<li>Choix du territoire : de grandes tuiles avec l&#39;aperçu de chaque carte ; la planète et la sauvegarde sur une même ligne.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li>Le clic droit ne lance plus la compétence 1 (touche E, ou RB à la manette).</li>\n<li>Forge, branche Drone : Drone collecteur, Soutes, Réacteurs, Essaim, puis Vol sans fin.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "De vrais éclairs",
   "date": "",
   "html": "<h3>Modifié</h3>\n<ul>\n<li>L&#39;Arc électrique lance désormais de vrais éclairs : ligne brisée à halo bleu, ramifications, scintillement et étincelles à l&#39;impact.</li>\n</ul>\n"

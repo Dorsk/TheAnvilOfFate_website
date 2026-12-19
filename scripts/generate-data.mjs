@@ -51,4 +51,32 @@ fs.writeFileSync(path.join(out, 'journal.json'), JSON.stringify(journal, null, 1
 const creditsPath = path.join(docs, 'CREDITS.md');
 const credits = fs.existsSync(creditsPath) ? marked.parse(fs.readFileSync(creditsPath, 'utf8')) : '';
 fs.writeFileSync(path.join(out, 'credits.json'), JSON.stringify({ html: credits }));
+// Forge : l'arbre est lu dans le code du jeu, pour rester identique (noms, prix, prérequis, positions).
+const forgeSource = path.join(gameRoot, 'TheAnvilOfFate/Source/TheAnvilOfFate/Progression/ProgressionSubsystem.cpp');
+const cpp = fs.readFileSync(forgeSource, 'utf8');
+const str = (s) => JSON.parse(`"${s}"`);
+const BRANCHES = ['Survival', 'Arsenal', 'Mobility', 'Elemental', 'Core', 'Fury', 'Drone'];
+const T = String.raw`LOCTEXT\("\w+",\s*"((?:[^"\\]|\\.)*)"\)`;
+const places = new Map([...cpp.matchAll(/\{ TEXT\("(\w+)"\), (\d+), (\d+), (true|false) \}/g)]
+  .map((m) => [m[1], { x: +m[2], y: +m[3], keystone: m[4] === 'true' }]));
+const nodes = [];
+const add = new RegExp(String.raw`Add\(TEXT\("(\w+)"\), ${T}, ${T}, S::(\w+), ([\d.]+)f, ([\w:]+), (\d+), B::(\w+), (\d+), (?:TEXT\("(\w+)"\)|NAME_None), (\d+)\)`, 'g');
+for (const m of cpp.matchAll(add)) {
+  nodes.push({ id: m[1], name: str(m[2]), description: str(m[3]), stat: m[4], maxRank: m[6].includes("Endless") ? 0 : +m[6],
+    cost: +m[7], branch: m[8], tier: +m[9], requires: m[10] ?? '', requiredRank: +m[11], doubles: false });
+}
+const apexText = str(new RegExp(T).exec(cpp.slice(cpp.indexOf('const auto AddApex')))[1]);
+for (const m of cpp.matchAll(new RegExp(String.raw`AddApex\(TEXT\("(\w+)"\), ${T}, B::(\w+), TEXT\("(\w+)"\)\)`, 'g'))) {
+  nodes.push({ id: m[1], name: str(m[2]), description: apexText, stat: 'Damage', maxRank: 0, cost: 200, branch: m[3], tier: 4,
+    requires: m[4], requiredRank: 1, doubles: true });
+}
+const forge = nodes.map((n) => ({ ...n, ...places.get(n.id) }));
+const lost = forge.filter((n) => n.x === undefined).map((n) => n.id);
+if (forge.length !== places.size || lost.length || forge.some((n) => !BRANCHES.includes(n.branch))) {
+  console.error(`Forge illisible : ${forge.length} nœuds pour ${places.size} positions ${lost.join(' ')}`);
+  process.exit(1);
+}
+fs.writeFileSync(path.join(out, 'forge.json'), JSON.stringify(forge, null, 1));
+
+console.log(`forge.json : ${forge.length} nœuds`);
 console.log(`journal.json : ${journal.length} entrées, credits.json : ${credits.length} caractères`);

@@ -78,6 +78,12 @@ export const FR = {
   'media.video': 'Vidéo MP4',
   'shot.arrival.title': 'Retour en orbite',
   'shot.arrival.text': 'Le vaisseau surgit près de la planète à reconquérir : forgez, choisissez votre territoire, descendez.',
+  'forge.hint': 'Survolez un nœud pour voir ce qu\'il apporte.',
+  'forge.tier': 'PALIER {n}',
+  'forge.ranks': '{n} rang(s) au maximum',
+  'forge.endless': 'Sans rang maximum',
+  'forge.price': 'Premier rang : {n}',
+  'forge.requires': 'Demande : {name} (rang {n})',
 } as const;
 
 export type TKey = keyof typeof FR;

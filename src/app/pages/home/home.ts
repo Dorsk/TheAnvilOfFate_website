@@ -20,7 +20,7 @@ import { Features } from '../../shared/features';
     </section>
     <section class="wrap">
       <h2 class="sec">{{ 'home.action' | t }}</h2>
-      <aof-features [skip]="1" />
+      <aof-features />
     </section>
     <section class="wrap">
       <h2 class="sec">{{ 'home.pillars' | t }}</h2>

@@ -1,4 +1,4 @@
-import { Component, computed, inject, input } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { I18n, TPipe } from '../i18n/i18n';
 import { LazyVideo } from './lazy-video';
 import { SHOTS } from './shots';
@@ -8,7 +8,7 @@ import { SHOTS } from './shots';
   selector: 'aof-features',
   imports: [TPipe, LazyVideo],
   template: `
-    @for (shot of shots(); track shot.id) {
+    @for (shot of shots; track shot.id) {
       <article class="feature">
         <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.jpg'"
           width="1280" height="720" [attr.aria-label]="shot.title | t"></video>
@@ -34,7 +34,5 @@ import { SHOTS } from './shots';
 })
 export class Features {
   protected readonly i18n = inject(I18n);
-  /** Nombre de séquences à passer (déjà montrées plus haut sur la page). */
-  readonly skip = input(0);
-  protected readonly shots = computed(() => SHOTS.slice(this.skip()));
+  protected readonly shots = SHOTS;
 }

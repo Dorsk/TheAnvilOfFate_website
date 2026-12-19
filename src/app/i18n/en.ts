@@ -80,4 +80,10 @@ export const EN: Record<TKey, string> = {
   'media.video': 'MP4 video',
   'shot.arrival.title': 'Back in orbit',
   'shot.arrival.text': 'The ship jumps in next to the planet to reclaim: forge, pick your territory, head down.',
+  'forge.hint': 'Hover a node to see what it gives.',
+  'forge.tier': 'TIER {n}',
+  'forge.ranks': 'Up to {n} rank(s)',
+  'forge.endless': 'No maximum rank',
+  'forge.price': 'First rank: {n}',
+  'forge.requires': 'Requires: {name} (rank {n})',
 };
