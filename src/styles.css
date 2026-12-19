@@ -1,0 +1,49 @@
+/* The Anvil of Fate : acier sombre, braise orange de la Forge et accent cyan.
+   Thème sombre unique. Orbitron réservée aux grands titres. */
+:root {
+  color-scheme: dark;
+  --void: #07090d;
+  --deep: #0c0f15;
+  --hull: #131821;
+  --hull-2: #1a212d;
+  --rule: #262f3f;
+  --rule-strong: #38455c;
+  --ink: #ecf0f7;
+  --ink-dim: #a0abc0;
+  --ink-faint: #667089;
+  --ember: #ff6a2a;
+  --ember-2: #ffb347;
+  --cyan: #4fd8ff;
+  --ok: #5be3a0;
+  --f-display: "Orbitron", "Eurostile", "Segoe UI", sans-serif;
+  --f-body: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --wrap: 1180px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: 80px; }
+body {
+  margin: 0; background: var(--void); color: var(--ink);
+  font: 16px/1.6 var(--f-body); -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(ellipse 80% 40% at 50% -10%, #ff6a2a22, transparent 70%);
+  background-repeat: no-repeat;
+}
+img { max-width: 100%; }
+a { color: var(--cyan); }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+.page-head { padding: 56px 20px 24px; }
+.eyebrow { margin: 0 0 6px; color: var(--ember); font: 600 13px var(--f-mono); letter-spacing: .18em; text-transform: uppercase; }
+.page-title { margin: 0 0 10px; font: 800 clamp(28px, 5vw, 46px)/1.1 var(--f-display); letter-spacing: .02em; }
+.lede { margin: 0; max-width: 62ch; color: var(--ink-dim); font-size: 18px; }
+.note { margin-top: 12px; padding: 8px 12px; border-left: 3px solid var(--ember-2); background: var(--hull); color: var(--ink-dim); }
+.btn { display: inline-block; padding: 11px 22px; border: 1px solid var(--rule-strong); border-radius: 8px; background: var(--hull-2); color: var(--ink); text-decoration: none; font-weight: 600; }
+.btn:hover { border-color: var(--ember); }
+.btn.primary { border-color: var(--ember); background: linear-gradient(180deg, #ff7a35, #d94a12); color: #fff; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.card { padding: 18px; border: 1px solid var(--rule); border-radius: 12px; background: var(--hull); }
+.card h2, .card h3 { margin: 0 0 6px; font: 600 20px var(--f-body); }
+.card p { margin: 6px 0; color: var(--ink-dim); }
+.muted { color: var(--ink-faint); }
+.journal-body h3 { color: var(--ember-2); font-size: 17px; }
+.journal-body li { margin: 3px 0; color: var(--ink-dim); }
