@@ -25,12 +25,12 @@ import { I18n, TPipe } from '../../i18n/i18n';
 export class RoadmapPage {
   protected readonly i18n = inject(I18n);
   protected readonly phases = [
-    { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Tourbillon continu du Guerrier', 'Armes en lévitation autour du survivant'] },
+    { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Tourbillon continu du Guerrier', 'Armes en lévitation autour du survivant', 'Vue isométrique ou à la troisième personne'] },
     { title: 'Progression et Forge', state: 'Fait', items: ['Arbre de la Forge en cinq branches', 'Améliorations sans rang maximal', 'Survivants et couleurs à débloquer'] },
-    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Six territoires, dont la Plaine aux rivières et les Cols de pierre'] },
+    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Cinq territoires : Désert, Collines, Plaine aux rivières, Cols de pierre et Cité aztèque'] },
     { title: 'Équilibrage', state: 'En cours', items: ['Difficulté par planète', 'Gains de Fragments et prix de la Forge'] },
     { title: 'Boss', state: 'À venir', items: ['Un boss à la fin du temps, dernier ennemi à abattre', 'Des ennemis rares, bien plus durs, riches en expérience'] },
-    { title: 'Art et décors', state: 'À venir', items: ['Décors définitifs des nouveaux territoires', 'Modèles des dernières armes'] },
+    { title: 'Art et décors', state: 'À venir', items: ['Décors définitifs des territoires', 'Modèles des dernières armes'] },
     { title: 'Finitions', state: 'À venir', items: ['Revue complète : performances, bugs et confort de jeu'] },
   ];
 }

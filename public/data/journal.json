@@ -1,6 +1,72 @@
 [
  {
   "version": "Non publié",
+  "title": "De vrais éclairs",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>L&#39;Arc électrique lance désormais de vrais éclairs : ligne brisée à halo bleu, ramifications, scintillement et étincelles à l&#39;impact.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Les Collines",
+  "date": "",
+  "html": "<ul>\n<li>Nouveau territoire <strong>Collines</strong>, qui remplace la Forêt alien : quatre massifs en étages (8, 16 et 24 m), des falaises à pic, des rampes et deux méga-rampes, de grands arbres.</li>\n<li>Au vaisseau, on choisit le territoire de départ ; les portails enchaînent ensuite les autres. La planète reste conquise en les enchaînant tous sans mourir.</li>\n<li>La Toundra gelée et la Station orbitale sont retirées.</li>\n<li>Nouveau territoire <strong>Cité aztèque</strong> : au bord d&#39;un lac, des places, un jeu de balle, un palais, des pyramides et le Grand Temple à 37 m, sur des terrasses à flanc de montagne. Une planète compte 5 territoires.</li>\n<li>30 % d&#39;ennemis en plus. Tant que le boss final vit, ils continuent d&#39;arriver et leur nombre maximum monte de 30 par minute.</li>\n<li>Sauter d&#39;une falaise ne fait aucun dégât. Les ennemis montent par les rampes et peuvent tomber des falaises.</li>\n<li>Des montées en zigzag jusqu&#39;à un belvédère de 18 m et des plateformes dispersées.</li>\n<li>Nouvelle vue à la <strong>troisième personne</strong>, au choix sur toutes les cartes (Paramètres, ou touche V / clic du stick droit). La vue isométrique reste celle par défaut.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Désert en canyons",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Le Désert rouge n&#39;est plus une plaine : de grandes cuvettes entre des falaises rouges, reliées par des défilés étroits, avec des mesas à contourner.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Disquaire et ses disques",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Nouvelle arme, les Disques orbitaux : des vinyles tournent autour de vous et frappent à chaque passage. Évolution avec Propulseurs : l&#39;Essaim de scies, deux cercles en sens inverse.</li>\n<li>Nouveau personnage, le Disquaire (400 Fragments), qui débloque cette arme : +30 % de ramassage, +15 % de zone, −10 PV. Modèle provisoire (l&#39;Artificier en rose).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Bastion",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Nouveau personnage, le Bastion (350 Fragments) : commence avec l&#39;Anneau thermique, +60 PV, régénère 1 PV par seconde, 20 % plus lent. Modèle provisoire (la Recrue en bronze).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Limite d'armes et de passifs",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Les passifs n&#39;ont plus de rang maximum : ils montent tant qu&#39;on les prend. Les armes restent au niveau 5.</li>\n<li>Les armes montent jusqu&#39;au niveau 8 (au lieu de 5) avant d&#39;évoluer ; les évolutions sont renforcées d&#39;autant.</li>\n<li>Pendant un territoire : 4 armes au maximum (au lieu de 6) et 6 passifs différents, parmi ce qui est débloqué.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouveau HUD",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>En bas à gauche : une ligne de cases pour les armes, une ligne pour les améliorations, avec le rang en chiffres romains. Une évolution a une bordure dorée.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Armes à débloquer",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Écran « Armes » à l&#39;accueil : les 8 armes (statistiques, évolution, synergies) et les passifs.</li>\n<li>Une arme verrouillée ne sort pas à la montée de niveau. Blaster et Anneau thermique sont offerts, chaque personnage débloque son arme, Nova cryogénique (200) et Grenade gravitique (300) s&#39;achètent.</li>\n<li>Les sauvegardes existantes gardent toutes les armes.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Rareté et Chance",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Les cartes d&#39;amélioration ont une rareté : commun (blanc), peu commun (bleu), rare (jaune), légendaire (violet). Plus la carte est rare, plus le bonus est fort.</li>\n<li>Stat Chance : carte « Trèfle » en partie et « Faveur de la Forge » à la Forge.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li>Les bonus d&#39;une carte commune sont un peu plus faibles qu&#39;avant (ex. dégâts +15 % au lieu de +20 %) ; en moyenne la puissance reste proche.</li>\n<li>Les évolutions ont une couleur braise, les cartes d&#39;arme une couleur bronze.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Conquête en une vie, boss et correctifs",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Une planète se conquiert en une seule vie : les territoires s&#39;enchaînent par un portail, sans les armes ni les améliorations du précédent. La mort renvoie au premier ; quitter reprend au début du territoire en cours.</li>\n<li>Boss rares toutes les 1 à 2 minutes (4 à 10 fois plus résistants, autant d&#39;XP en plus) et boss final à la fin du minuteur.</li>\n<li>Améliorations « Rebonds » et « Régénération ».</li>\n<li>Drones collecteurs d&#39;XP et leur branche « Drone » à la Forge (jusqu&#39;à 5 drones, 20 orbes chacun).</li>\n<li>Hall of Fame à l&#39;accueil : exploits de chaque équipier (comptés à partir de cette version).</li>\n<li>Écran de fin : dégâts par arme.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li>Les armes en lévitation tirent depuis leur position.</li>\n<li>Manette : choix d&#39;amélioration au D-pad puis A.</li>\n</ul>\n<h3>Corrigé</h3>\n<ul>\n<li>Réglages écrits une seule fois après un glissement de curseur ; « Retour au hub » au lieu d&#39;« Accueil » au vaisseau ; anciennes touches conservées.</li>\n<li>Une sauvegarde illisible n&#39;est plus écrasée (copie de secours) ; une planète conquise le reste si des territoires sont ajoutés.</li>\n<li>Ennemis au contact jamais touchés, salve jumelée qui ratait sa cible, charge des armes remise à zéro à chaque amélioration, cartes sans effet pour la Guerrière.</li>\n<li>Personnage du hub non mis à jour, cercle manquant à l&#39;Équipage, texte débordant des cartes d&#39;évolution, évolution de l&#39;épée qui raccourcissait sa portée.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "La Guerrière",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Le Guerrier devient la <strong>Guerrière</strong> : nouveau modèle en armure, nouvelle épée à deux mains qui tournoie à la place de la lame lumineuse.</li>\n<li>Elle manie <strong>deux épées</strong>, une dans chaque main, au menu comme en partie ; pendant le tourbillon elle tourne accroupie, jambes écartées, en petits pas autour de son pied d&#39;appui (inspiré du Cyclone de Path of Exile 2).</li>\n<li>Le tourbillon laisse des filets de vent lumineux derrière les lames, pour rendre la vitesse.</li>\n<li>Les armes en lévitation autour du survivant sont deux fois plus grandes.</li>\n<li>Ses variantes de couleur ne repeignent plus tout le corps : seulement les épaulières, les brassards, la ceinture, le tissu et les genouillères.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Nouveaux territoires, tourbillon et progression sans fin",
   "date": "",
   "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Plaine aux rivières</strong>, nouveau territoire : les rivières ne se traversent que par les ponts, et les ennemis les contournent pour vous rejoindre. Elles apparaissent sur la minicarte. Décor provisoire.</li>\n<li><strong>Cols de pierre</strong>, nouveau territoire de montagne : des sentiers entre les falaises, des crevasses à franchir par des ponts, des culs-de-sac assez larges pour faire demi-tour.</li>\n<li>Les armes débloquées en partie flottent autour du survivant et se tournent vers leur cible.</li>\n<li>La Forge gagne des améliorations sans rang maximal : « Lame éternelle », « Rempart éternel » et, au bout de chaque branche, +4 % de dégâts par rang (le prix double à chaque rang).</li>\n<li>Équipage : glissez à la souris pour faire tourner le survivant sur son socle.</li>\n<li>Paramètres &gt; Graphismes : interrupteur « Afficher les FPS ».</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li><strong>Le Guerrier ne s&#39;arrête plus</strong> : son épée tournoie en continu, et la vitesse d&#39;attaque la fait tourner plus vite.</li>\n<li>La « cadence » s&#39;appelle désormais <strong>vitesse d&#39;attaque</strong> (tirs, sorts et tourbillon).</li>\n<li>Plus de systèmes solaires : les planètes se conquièrent une par une, chacune plus dure que la précédente, sans fin.</li>\n<li>Une planète demande maintenant 6 territoires ; celles déjà conquises le restent.</li>\n<li>Début de partie plus doux : ennemis moins nombreux, plus lents et moins dangereux, plus d&#39;expérience. Un ennemi de base ne meurt plus en un seul coup.</li>\n</ul>\n<h3>Corrigé</h3>\n<ul>\n<li>Les survivants sont beaucoup moins sombres, et les quatre nouveaux sont deux fois plus grands en partie.</li>\n<li>L&#39;Artificier tient enfin son canon plasma à l&#39;endroit.</li>\n<li>Le bâton de la Technomancienne reste tête en avant pendant la course.</li>\n</ul>\n"

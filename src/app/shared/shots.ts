@@ -1,0 +1,12 @@
+import { TKey } from '../i18n/fr';
+
+/** Une séquence du jeu : `images/screens/<id>.mp4` (boucle) et `<id>.jpg` (affiche, téléchargeable). */
+export interface Shot { id: string; title: TKey; text: TKey }
+
+export const SHOTS: readonly Shot[] = [
+  { id: 'desert-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
+  { id: 'eclairs', title: 'shot.arc.title', text: 'shot.arc.text' },
+  { id: 'collines-tps', title: 'shot.spin.title', text: 'shot.spin.text' },
+  { id: 'desert-tps', title: 'shot.view.title', text: 'shot.view.text' },
+  { id: 'azteque-iso', title: 'shot.city.title', text: 'shot.city.text' },
+];
