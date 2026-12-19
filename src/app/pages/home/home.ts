@@ -1,25 +1,19 @@
-import { Component, inject } from '@angular/core';
-import { RouterLink } from '@angular/router';
-import { I18n, TPipe } from '../../i18n/i18n';
+import { Component } from '@angular/core';
+import { TPipe } from '../../i18n/i18n';
 import { TKey } from '../../i18n/fr';
 import { Features } from '../../shared/features';
 
 @Component({
   selector: 'aof-home',
-  imports: [RouterLink, TPipe, Features],
-  styles: [`.hero{padding:56px 20px 40px;text-align:center}.hero h1{margin:6px 0 14px;font:800 clamp(34px,7vw,68px)/1.05 var(--f-display)}.hero h1 b{color:var(--ember)}.hero .lede{margin:0 auto 26px}.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}h2.sec{text-align:center;font:600 26px var(--f-display);margin:40px 0 20px}`],
+  imports: [TPipe, Features],
+  styles: [`.hero{padding:56px 20px 40px;text-align:center}.hero h1{margin:6px 0 14px;font:800 clamp(34px,7vw,68px)/1.05 var(--f-display)}.hero h1 b{color:var(--ember)}.hero .lede{margin:0 auto}h2.sec{text-align:center;font:600 26px var(--f-display);margin:40px 0 20px}`],
   template: `
     <section class="hero wrap">
       <p class="eyebrow">{{ 'home.eyebrow' | t }}</p>
       <h1>THE ANVIL <b>OF FATE</b></h1>
       <p class="lede">{{ 'home.lede' | t }}</p>
-      <div class="cta">
-        <a class="btn primary" [routerLink]="['/', i18n.lang(), 'game']">{{ 'home.cta.game' | t }}</a>
-        <a class="btn" [routerLink]="['/', i18n.lang(), 'journal']">{{ 'home.cta.journal' | t }}</a>
-      </div>
     </section>
     <section class="wrap">
-      <h2 class="sec">{{ 'home.action' | t }}</h2>
       <aof-features />
     </section>
     <section class="wrap">
@@ -32,7 +26,6 @@ import { Features } from '../../shared/features';
     </section>`,
 })
 export class HomePage {
-  protected readonly i18n = inject(I18n);
   protected readonly pillars: { title: TKey; text: TKey }[] = [
     { title: 'home.p1.title', text: 'home.p1.text' },
     { title: 'home.p2.title', text: 'home.p2.text' },
