@@ -65,6 +65,8 @@ export const FR = {
   'shot.horde.text': 'Quatre armes automatiques, des projectiles en plus et des ricochets : tenez bon au milieu de la marée.',
   'shot.arc.title': 'La foudre en chaîne',
   'shot.arc.text': 'L\'arc électrique de la Technomancienne saute d\'un ennemi à l\'autre et les immobilise.',
+  'shot.drones.title': 'Vos drones ramassent l\'XP',
+  'shot.drones.text': 'Débloqués à la Forge, ils filent chercher les orbes hors de portée et vous les rapportent.',
   'shot.spin.title': 'L\'épée ne s\'arrête jamais',
   'shot.spin.text': 'La Guerrière tourbillonne au contact, dans des Collines aux falaises et aux arbres géants.',
   'shot.view.title': 'Deux façons de voir',

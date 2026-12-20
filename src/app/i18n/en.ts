@@ -67,6 +67,8 @@ export const EN: Record<TKey, string> = {
   'shot.horde.text': 'Four automatic weapons, extra projectiles and ricochets: hold your ground in the middle of the tide.',
   'shot.arc.title': 'Chain lightning',
   'shot.arc.text': 'The Technomancer\'s electric arc leaps from enemy to enemy and stuns them.',
+  'shot.drones.title': 'Your drones gather the XP',
+  'shot.drones.text': 'Unlocked at the Forge, they dash out to fetch orbs beyond your reach and bring them back.',
   'shot.spin.title': 'The blade never stops',
   'shot.spin.text': 'The Warrior whirls in melee, across Hills with cliffs and giant trees.',
   'shot.view.title': 'Two ways to see it',
