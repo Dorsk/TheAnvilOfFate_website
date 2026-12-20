@@ -25,7 +25,7 @@ import { GameDataService } from '../../data/game-data';
                 <dt>{{ 'characters.weapon' | t }}</dt><dd>{{ c.weapon }}</dd>
                 <dt>{{ 'characters.stats' | t }}</dt><dd>{{ c.stats }}</dd>
                 @if (c.trait) { <dt>{{ 'characters.trait' | t }}</dt><dd>{{ c.trait }}</dd> }
-                <dt>{{ 'characters.cost' | t }}</dt><dd>{{ c.cost ? c.cost + ' ' + ('common.fragments' | t) : ('common.free' | t) }}</dd>
+                <dt>{{ 'characters.cost' | t }}</dt><dd>{{ (c.cost ? 'characters.doubling' : 'common.free') | t }}</dd>
               </dl>
             </article>
           }
