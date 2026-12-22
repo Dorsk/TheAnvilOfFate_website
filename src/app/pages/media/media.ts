@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { I18n, TPipe } from '../../i18n/i18n';
 import { LazyVideo } from '../../shared/lazy-video';
-import { SHOTS } from '../../shared/shots';
+import { SHOTS, STILLS } from '../../shared/shots';
 
 @Component({
   selector: 'aof-media',
@@ -26,11 +26,22 @@ import { SHOTS } from '../../shared/shots';
           </figcaption>
         </figure>
       }
+      @for (still of stills; track still.id) {
+        <figure>
+          <img [src]="'images/screens/' + still.id + '.jpg'" width="1600" height="900" loading="lazy" [alt]="still.title | t" />
+          <figcaption>
+            <span>{{ still.title | t }}</span>
+            <span class="links">
+              <a [href]="'images/screens/' + still.id + '.jpg'" [download]="'anvil-of-fate-' + still.id + '.jpg'">{{ 'media.still' | t }}</a>
+            </span>
+          </figcaption>
+        </figure>
+      }
     </div>`,
   styles: `
     .gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); }
     figure { margin: 0; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: var(--hull); }
-    video { display: block; width: 100%; height: auto; }
+    video, img { display: block; width: 100%; height: auto; }
     figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 10px 14px; color: var(--ink-dim); }
     .links { display: flex; gap: 14px; }
   `,
@@ -38,4 +49,5 @@ import { SHOTS } from '../../shared/shots';
 export class MediaPage {
   protected readonly i18n = inject(I18n);
   protected readonly shots = SHOTS;
+  protected readonly stills = STILLS;
 }

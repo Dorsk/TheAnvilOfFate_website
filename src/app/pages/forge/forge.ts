@@ -10,7 +10,9 @@ interface Node {
 
 /** Même décalage que dans le jeu : la rangée des noms de branches reste libre au-dessus de l'arbre. */
 const DROP = 50;
-const WIDTH = 1500;
+/** La branche Destin déborde à gauche de la toile (x négatif dans le jeu). */
+const LEFT = -100;
+const WIDTH = 1600;
 const HEIGHT = 800;
 
 const BRANCHES: Record<string, { name: string; tag: string; color: string }> = {
@@ -20,6 +22,7 @@ const BRANCHES: Record<string, { name: string; tag: string; color: string }> = {
   Mobility: { name: 'PROPULSION', tag: 'Bouger, relancer', color: '#59e1ff' },
   Elemental: { name: 'ÉLÉMENTS', tag: 'Feu, gel, foudre, séisme', color: '#ddaaff' },
   Drone: { name: 'DRONE', tag: "Ramasser l'XP", color: '#95ffe1' },
+  Fate: { name: 'DESTIN', tag: 'Choisir ses dons', color: '#ffa0d3' },
   Core: { name: 'TRONC COMMUN', tag: '', color: '#ffefc4' },
 };
 
@@ -34,12 +37,17 @@ const ICONS: Record<string, string> = {
   crosshair: 'M12 6a6 6 0 100 12 6 6 0 000-12zM12 3v5M12 16v5M3 12h5M16 12h5',
   shock: 'M12 12h.01M8 12a4 4 0 108 0 4 4 0 10-8 0M4 12a8 8 0 1016 0 8 8 0 10-16 0',
   bolt: 'M13 3L6 14h5l-1 7 8-12h-5z',
+  reroll: 'M19 12a7 7 0 11-2-5M17 3v4h-4',
+  ban: 'M12 4a8 8 0 100 16 8 8 0 100-16M6.5 6.5l11 11',
+  skip: 'M5 6l7 6-7 6zM13 6l7 6-7 6z',
+  cards: 'M4 7h9v13H4zM9 7V4h11v13h-7',
   magnet: 'M6 4v8a6 6 0 0012 0V4h-4v8a2 2 0 01-4 0V4zM6 8h4M14 8h4',
 };
 const STAT_ICONS: Record<string, string> = {
   MaxHealth: 'shield', Damage: 'bullet', FireRate: 'gear', Pierce: 'dash', ProjectileCount: 'fire', MoveSpeed: 'dash',
   Cooldown: 'gear', Range: 'crosshair', Area: 'shock', EffectDuration: 'bolt', PickupRadius: 'magnet',
   DroneCount: 'magnet', DroneCapacity: 'magnet', DroneSpeed: 'dash',
+  RerollCharges: 'reroll', BanCharges: 'ban', SkipUnlock: 'skip', ExtraChoice: 'cards',
 };
 
 @Component({
@@ -55,7 +63,7 @@ const STAT_ICONS: Record<string, string> = {
     <div class="wrap">
       <div class="scroll" style="background-image: url(images/forge-bg.jpg)">
         <div class="tree" (mouseleave)="active.set(null)">
-          <svg [attr.viewBox]="'0 0 ' + width + ' ' + height" role="group" [attr.aria-label]="'forge.title' | t">
+          <svg [attr.viewBox]="left + ' 0 ' + width + ' ' + height" role="group" [attr.aria-label]="'forge.title' | t">
             @for (link of links(); track link.id) {
               <line [attr.x1]="link.x1" [attr.y1]="link.y1" [attr.x2]="link.x2" [attr.y2]="link.y2" [attr.stroke]="link.color" />
             }
@@ -73,8 +81,8 @@ const STAT_ICONS: Record<string, string> = {
             }
           </svg>
           @if (active(); as n) {
-            <div class="tip" role="status" [style.left.%]="n.x / width * 100" [style.top.%]="(n.y + drop) / height * 100"
-              [class.above]="n.y + drop > height / 2" [class.left]="n.x < 260" [class.right]="n.x > width - 260" [style.borderColor]="color(n)">
+            <div class="tip" role="status" [style.left.%]="(n.x - left) / width * 100" [style.top.%]="(n.y + drop) / height * 100"
+              [class.above]="n.y + drop > height / 2" [class.left]="n.x - left < 260" [class.right]="n.x - left > width - 260" [style.borderColor]="color(n)">
               <p class="kicker" [style.color]="color(n)">{{ branch(n).name }} · {{ 'forge.tier' | t: { n: n.tier + 1 } }}</p>
               <h3>{{ n.name }}</h3>
               <p>{{ n.description }}</p>
@@ -112,6 +120,7 @@ const STAT_ICONS: Record<string, string> = {
 })
 export class ForgePage {
   protected readonly i18n = inject(I18n);
+  protected readonly left = LEFT;
   protected readonly width = WIDTH;
   protected readonly height = HEIGHT;
   protected readonly drop = DROP;

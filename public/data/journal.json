@@ -1,6 +1,30 @@
 [
  {
   "version": "Non publié",
+  "title": "Nouveau territoire : le Château (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Sixième territoire : un château de pierre sans plafond autour d&#39;un jardin à la française (trône, hall, banquet, bibliothèque, couloir, six chambres, suite du roi, passage secret).</li>\n<li>Les murs et les meubles hauts arrêtent les tirs et les dégâts ; les tables, fontaines et parterres n&#39;arrêtent que la marche.</li>\n<li>Les murs s&#39;effacent entre la caméra et le conquérant.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Une planète se conquiert désormais avec six territoires. Les planètes déjà conquises le restent.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Destin : agir sur les cartes de niveau (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Nouvelle branche « Destin » à gauche de l&#39;arbre de la Forge (6 nœuds à acheter dans l&#39;ordre).</li>\n<li>Relancer les cartes proposées : +3 relances par partie, deux fois.</li>\n<li>Bannir une carte jusqu&#39;à la fin de la partie : +3 bannissements, deux fois. Le niveau est consommé. Une carte déjà équipée ne peut pas être bannie.</li>\n<li>Passer un choix de niveau sans rien prendre.</li>\n<li>Une 4e carte proposée à chaque montée de niveau.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Portail monumental (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le portail de fin de territoire est désormais une grande porte de pierre aztéco-égyptienne au vortex animé.\nLa touche E s&#39;utilise au pied de ses marches.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Conquête cumulée et fin du vaisseau (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>« Jouer » ouvre directement le choix de la planète et du territoire.</li>\n<li>Une planète est conquise dès que ses cinq territoires le sont, même sur plusieurs parties et avec des morts. Le portail mène au prochain territoire encore libre.</li>\n<li>Au dernier territoire, un écran de félicitations propose « Choisir une nouvelle planète ».</li>\n<li>Une planète conquise peut être reconquise : ses cinq territoires repris en une sortie, sans bonus de première conquête.</li>\n<li>Écran de fin : « Rejouer », « Menu » (l&#39;accueil) ou « Quitter ».</li>\n<li>Hall of Fame : un conquérant par colonne, une planète conquise par ligne.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Le vaisseau (hub) et ses postes. La Forge, l&#39;Équipage et l&#39;Atelier restent à l&#39;accueil.</li>\n<li>Le « Rang mondial » du Hall of Fame, qui était vide.</li>\n<li>La Terre et le ciel étoilé du vaisseau (assets, sources et <code>import_planet.py</code>).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Nouvel écran de conquête (22/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>La planète se choisit désormais sur le même écran que le territoire, dans une liste défilante à gauche.</li>\n<li>Grand aperçu du territoire, cinq vignettes en dessous, puis « Déployer ». Cliquer sur une vignette choisit le territoire sans lancer la partie.</li>\n<li>Au vaisseau, le terminal ouvre directement cet écran. La Galaxie reste accessible par son bouton une fois la planète 1 conquise.</li>\n<li>Manette : les gâchettes hautes changent de planète.</li>\n</ul>\n"

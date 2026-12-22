@@ -56,9 +56,9 @@ fs.writeFileSync(path.join(out, 'credits.json'), JSON.stringify({ html: credits 
 const forgeSource = path.join(gameRoot, 'TheAnvilOfFate/Source/TheAnvilOfFate/Progression/ProgressionSubsystem.cpp');
 const cpp = fs.readFileSync(forgeSource, 'utf8');
 const str = (s) => JSON.parse(`"${s}"`);
-const BRANCHES = ['Survival', 'Arsenal', 'Mobility', 'Elemental', 'Core', 'Fury', 'Drone'];
+const BRANCHES = ['Survival', 'Arsenal', 'Mobility', 'Elemental', 'Core', 'Fury', 'Drone', 'Fate'];
 const T = String.raw`LOCTEXT\("\w+",\s*"((?:[^"\\]|\\.)*)"\)`;
-const places = new Map([...cpp.matchAll(/\{ TEXT\("(\w+)"\), (\d+), (\d+), (true|false) \}/g)]
+const places = new Map([...cpp.matchAll(/\{ TEXT\("(\w+)"\), (-?\d+), (-?\d+), (true|false) \}/g)]
   .map((m) => [m[1], { x: +m[2], y: +m[3], keystone: m[4] === 'true' }]));
 const nodes = [];
 const add = new RegExp(String.raw`Add\(TEXT\("(\w+)"\), ${T}, ${T}, S::(\w+), ([\d.]+)f, ([\w:]+), (\d+), B::(\w+), (\d+), (?:TEXT\("(\w+)"\)|NAME_None), (\d+)\)`, 'g');
