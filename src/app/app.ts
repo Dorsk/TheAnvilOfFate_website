@@ -25,6 +25,7 @@ export class App {
     { path: 'game', key: 'nav.game' },
     { path: 'characters', key: 'nav.characters' },
     { path: 'forge', key: 'nav.forge' },
+    { path: 'territories', key: 'nav.territories' },
     { path: 'galaxy', key: 'nav.galaxy' },
     { path: 'journal', key: 'nav.journal' },
     { path: 'roadmap', key: 'nav.roadmap' },

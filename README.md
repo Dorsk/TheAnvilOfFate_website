@@ -25,7 +25,7 @@ Les personnages (`public/data/characters.json`) sont écrits à la main pour l'i
 
 ## Pages
 
-URL avec la langue en premier (`/fr/...`, `/en/...`) : accueil, `game`, `characters`, `forge`, `galaxy`, `journal`, `roadmap`, `media`, `credits`.
+URL avec la langue en premier (`/fr/...`, `/en/...`) : accueil, `game`, `characters`, `forge`, `territories`, `galaxy`, `journal`, `roadmap`, `media`, `credits`.
 Contenu réel aujourd'hui : accueil, personnages, journal, feuille de route, crédits. Les autres pages sont des gabarits « Bientôt ».
 
 ## À faire pour publier
