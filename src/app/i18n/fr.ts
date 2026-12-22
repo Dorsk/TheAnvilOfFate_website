@@ -50,7 +50,7 @@ export const FR = {
   'forge.title': 'La Forge',
   'forge.lede': 'Un arbre de passifs permanents, acheté avec les Fragments gagnés en partie.',
   'galaxy.title': 'La Galaxie',
-  'galaxy.lede': 'Cinq territoires font une planète conquise : commencez par celui que vous voulez. Chaque planète est plus dure que la précédente, et la galaxie n\'a pas de fin.',
+  'galaxy.lede': 'Cinq territoires font une planète conquise : commencez par celui que vous voulez. Choisissez la planète et le territoire sur le même écran, puis déployez-vous. Chaque planète est plus dure que la précédente, et la galaxie n\'a pas de fin.',
   'journal.title': 'Journal de bord',
   'journal.lede': 'Les notes de mise à jour du jeu.',
   'journal.versions': 'Versions',

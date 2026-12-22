@@ -1,9 +1,99 @@
 [
  {
   "version": "Non publié",
+  "title": "Nouvel écran de conquête (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>La planète se choisit désormais sur le même écran que le territoire, dans une liste défilante à gauche.</li>\n<li>Grand aperçu du territoire, cinq vignettes en dessous, puis « Déployer ». Cliquer sur une vignette choisit le territoire sans lancer la partie.</li>\n<li>Au vaisseau, le terminal ouvre directement cet écran. La Galaxie reste accessible par son bouton une fois la planète 1 conquise.</li>\n<li>Manette : les gâchettes hautes changent de planète.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Grille compacte de l'Atelier (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Les quatre catalogues de l&#39;Atelier utilisent des tuiles plus petites et cinq colonnes, pour afficher davantage d&#39;objets à la fois.</li>\n<li>Le cadenas des objets verrouillés est agrandi et placé au centre de l&#39;icône assombrie.</li>\n<li>Les fiches au clic et la barre des sorts et du mouvement équipés restent accessibles.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Cabanes perchées et nouvelles armes (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Collines : trois hameaux près du départ, avec de grands arbres porteurs et leurs cabanes perchées.</li>\n<li>La Nova cryogénique, l&#39;Anneau thermique et la Grenade gravitique ont leur propre modèle flottant.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "La Cité d'or (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>La Cité aztèque est refaite au soleil couchant : murs en pierres chanfreinées, corniches rondes, têtes de serpent à plumes, masques, bannières, lianes et toits de sanctuaire.</li>\n<li>Sol en dalles irrégulières, chaussées peintes et rosaces au départ, sur le parvis et aux carrefours.</li>\n<li>Quai, ponton, pirogues, roseaux et nénuphars sur le lac.</li>\n<li>Au-delà de la cité : jungle serrée, pyramides géantes à gradins et deux chaînes de montagnes. Le sol orange du désert a disparu.</li>\n<li>L&#39;écran d&#39;accueil profite du même décor.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "La Plaine refaite (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Prairie variée, chemins à ornières, berges de sable et eau animée.</li>\n<li>Placette pavée au départ, moulin qui tourne, cercle de menhirs, borne, bosquets, massifs de fleurs, roseaux et collines au loin.</li>\n<li>Ponts en bois à lanternes. Un nouveau ruisseau près du départ se franchit par deux ponts (12 ponts au lieu de 10).</li>\n<li><strong>Corrigé</strong> : des tronçons de chemin s&#39;affichaient en noir.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le coup de taille de Dark (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Dark frappe à deux mains, jambes écartées, en balayant 180° devant lui de la droite vers la gauche (y compris en courant).</li>\n<li>La lame laisse un demi-disque bleu : bord lumineux, filets de vitesse et étincelles orange. Il remplace l&#39;éventail de traits violets.</li>\n<li>La claymore est tenue par la poignée, pointe vers l&#39;avant et relevée.</li>\n<li>Le Puisatier tient son harpon par la crosse et non plus par le canon.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Dark, le canon de verre (21/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Le Guerrier sismique, le Puisatier, le Pilleur, la Lancière du lac, l&#39;Archer, Dark et le Catcheur ont un squelette et des animations (repos, course, mort) : plus de pose en T.</li>\n<li>Nouveau conquérant <strong>Dark</strong> dans Équipage, à débloquer comme les autres. Il n&#39;a qu&#39;<strong>1 point de vie</strong>.</li>\n<li>Sa <strong>Lame sombre</strong> inflige 50 dégâts d&#39;un seul coup et balaie tout le demi-cercle (180°) devant lui.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Atelier d'équipement (21/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>L&#39;écran Armes devient l&#39;Atelier d&#39;équipement : armes, passifs, sorts et mouvements sont visibles dans quatre panneaux défilants.</li>\n<li>Les icônes carrées reprennent les glyphes du jeu, sans déformation. Les éléments bloqués portent un cadenas.</li>\n<li>Cliquer sur une icône ouvre sa fiche : description, caractéristiques et, selon l&#39;état, achat ou équipement.</li>\n<li>Une barre en bas rappelle les trois sorts et le mouvement équipés. Le fond représente un conquérant dans l&#39;atelier.</li>\n<li>Les passifs restent disponibles dans les choix de niveau en partie ; leur déblocage permanent n&#39;est pas ajouté.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Six nouveaux personnages dans Équipage (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>L&#39;Archer, le Guerrier sismique, le Catcheur, le Pilleur, le Puisatier et la Lancière du lac utilisent provisoirement le modèle de la Technomancienne.</li>\n<li>Le Guerrier sismique dispose de son attaque de départ, le <strong>Marteau sismique</strong>. Les fissures blessent les ennemis qui passent dessus. Le nombre de projectiles augmente le nombre de fissures et la Zone augmente leur largeur.</li>\n<li>L&#39;Archer tire des flèches perforantes. Avec l&#39;Arc aux mille rebonds, elles traversent toutes les cibles et ricochent sur les bords de l&#39;écran.</li>\n<li>Le Catcheur repousse les hordes avec ses gantelets. Slam étend le coup suivant. Le Pilleur frappe dans les deux sens et Flash répète son attaque au point de départ.</li>\n<li>Le Puisatier regroupe les ennemis avec son harpon. Les javelots de la Lancière peuvent toucher à l&#39;aller et au retour.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Sorts et mouvements (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>L&#39;écran Armes permet de débloquer et d&#39;équiper les sorts et mouvements. Les capacités de départ restent offertes.</li>\n<li>Nova de givre ralentit les ennemis. Pas de côté offre une esquive courte, Flash téléporte jusqu&#39;à 25 m et Slam saute jusqu&#39;à 15 m avant d&#39;étourdir les ennemis à l&#39;arrivée.</li>\n<li>Chaque nouvelle capacité coûte provisoirement 300 pièces d&#39;or.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Portail et projectiles (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>La monnaie s&#39;affiche sous le nom « Or » en français et « Gold » en anglais. Le solde des profils existants est conservé.</li>\n<li>Une étoile jaune indique le portail ouvert sur la minicarte.</li>\n<li>Le passif « Taille des projectiles » agrandit les tirs et leur rayon de contact. Le bonus par carte varie de +10 % à +25 % selon sa rareté.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Cité aztèque (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Une frise turquoise et or borde le parvis. Des panneaux rouges habillent les sanctuaires. Au bord du lac bleu-vert, deux pirogues encadrent un petit débarcadère en pierre.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Cols de pierre — La Forge du col (20/12/2026)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Au nord des Cols de pierre, deux grands treuils et un four incandescent se détachent sur les crêtes bleutées. Cette forge lointaine sert de repère dans le paysage.</li>\n<li>Les trois ponts ont un tablier de bois, des ferrures et quatre lanternes chacun. Des colonnes de basalte et une brume bleue donnent de la profondeur aux crevasses.</li>\n<li>Une étendue d’eau bleu profond apparaît au fond des crevasses.</li>\n<li>Des clochettes ambrées, des herbes sèches et des éboulis parsèment le sol d&#39;ardoise. Les chemins et les emplacements des ponts restent les mêmes.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Reprise du développement — 20/12/2026",
+  "date": "",
+  "html": ""
+ },
+ {
+  "version": "Non publié",
+  "title": "Les conquérants",
+  "date": "",
+  "html": "<ul>\n<li><p>Les ennemis gelés ou figés prennent une teinte bleu glace.</p>\n</li>\n<li><p>Page Équipage : les conquérants sont sur des socles en formation en V. Un clic, les losanges ou gauche/droite amènent l&#39;un d&#39;eux au premier plan, avec sa fiche à gauche et ses statistiques à droite.</p>\n</li>\n<li><p>Nouveau conquérant, <strong>Vulcain</strong> reprend l&#39;apparence de l&#39;Artificier en acier et orange. Sa <strong>tourelle à flammes</strong> se pose au sol et émet des ondes qui s&#39;étendent vers l&#39;extérieur. À chaque niveau, elles accélèrent et frappent plus fort. Des flammes brûlent en continu autour de la tourelle. Après 14 secondes, une nouvelle tourelle se déploie sous le joueur. Vulcain suit le tarif progressif commun aux conquérants.</p>\n</li>\n<li><p>Les non achetés sont sans lumière, sous cadenas.</p>\n</li>\n<li><p>Achat : 150 Fragments pour le premier conquérant, prix doublé après chaque achat.</p>\n</li>\n<li><p>Les « survivants » s&#39;appellent désormais les conquérants.</p>\n</li>\n<li><p>Deux nouveaux mages, avec l&#39;apparence et le bâton de la Technomancienne : <strong>Frozen</strong> (Pic de glace : mono-cible, gros dégâts, ralentit) et <strong>Pyromane</strong> (Boule de feu : explose au contact et enflamme). Leurs armes s&#39;ouvrent avec eux et ont chacune une évolution (Comète boréale, Météore).</p>\n</li>\n<li><p>Accueil : trois conquérants sur leurs socles (flèches, losanges ou clic pour en changer), achat sous les losanges, signature en bas à droite, Fragments en pièces d&#39;or.</p>\n</li>\n<li><p>Touches par défaut : dash sur Espace, saut non assigné (ni au clavier ni à la manette) ; les flèches sont la deuxième touche de déplacement (les touches enregistrées sont remises à zéro une fois).</p>\n</li>\n<li><p>Manette : la croix déplace aussi le personnage.</p>\n</li>\n<li><p>Accueil et Équipage : les touches gauche/droite de déplacement changent aussi de conquérant.</p>\n</li>\n<li><p>Accueil : nouveau menu en arc en bas à gauche (grand bouton Jouer et six médaillons à icônes) ; l&#39;achat d&#39;un conquérant passe au-dessus de sa signature, à droite ; haut/bas parcourent le menu.</p>\n</li>\n<li><p>Forge : bouton « Réinitialiser » en bas à gauche. Après confirmation, il retire toutes les améliorations sans rien rembourser et coûte 500 Fragments plus 30 % du reste.</p>\n</li>\n<li><p>Graphismes par défaut : qualité élevée et synchronisation verticale, sans autre limite d’images : le jeu suit la fréquence de l’écran (appliqués une fois aux installations existantes).</p>\n</li>\n<li><p>Corrigé : le compteur d&#39;images par seconde (option « Afficher les FPS ») s&#39;affiche aussi sur l&#39;accueil et dans les menus.</p>\n</li>\n<li><p>Corrigé : un plantage possible en cours de partie, quand le décor se recharge autour du joueur.</p>\n</li>\n<li><p>Décor de l&#39;accueil : le parvis de la cité aztèque. La carte aztèque gagne frises, serpents, braseros, pierres du soleil, canaux, palmiers, lianes, brume dorée et pyramides au loin.</p>\n</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Caméra libre, Forge et territoires",
   "date": "",
-  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Caméra libre</strong> : maintenez le clic droit pour tourner la caméra autour du survivant sans changer sa direction ; au relâchement, elle revient.</li>\n<li>Choix du territoire : de grandes tuiles avec l&#39;aperçu de chaque carte ; la planète et la sauvegarde sur une même ligne.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li>Le clic droit ne lance plus la compétence 1 (touche E, ou RB à la manette).</li>\n<li>Forge, branche Drone : Drone collecteur, Soutes, Réacteurs, Essaim, puis Vol sans fin.</li>\n</ul>\n"
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Bonus rares laissés par les monstres (1 %), en plus de l&#39;XP : aimant à orbes, dégâts +100 %, vitesse d&#39;attaque +50 %, déplacement +60 % (20 s, la durée se cumule).</li>\n<li>Les drones collecteurs ont leur propre modèle et laissent des traînées violettes de réacteur quand ils se déplacent.</li>\n<li>Hall of Fame en tableau : planètes conquises en vue isométrique et à la troisième personne, rang mondial à venir.</li>\n<li>L&#39;expérience au sol devient une petite planète à anneau, plus grosse et d&#39;une autre couleur selon sa valeur (cyan, vert, violet, or).</li>\n<li>Les projectiles ne sont plus des boules noires : rivet incandescent, traits laser, fléchette de glace, boule d&#39;énergie.</li>\n<li><strong>Caméra libre</strong> : maintenez le clic droit pour tourner la caméra autour du survivant sans changer sa direction ; au relâchement, elle revient.</li>\n<li>Choix du territoire : de grandes tuiles avec l&#39;aperçu de chaque carte ; la planète et la sauvegarde sur une même ligne.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li>Les rivières de la Plaine sont vraiment infranchissables : on ne passe que par les ponts (les murs invisibles des cartes laissaient passer par endroits).</li>\n<li>Le clic droit ne lance plus la compétence 1 (touche E, ou RB à la manette).</li>\n<li>Forge, branche Drone : Drone collecteur, Soutes, Réacteurs, Essaim, puis Vol sans fin.</li>\n</ul>\n"
  },
  {
   "version": "Non publié",

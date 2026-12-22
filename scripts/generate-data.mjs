@@ -31,6 +31,7 @@ const parts = changelog.split(/^## /m).slice(1);
 const forPlayers = (text) => text
   .replace(/\r/g, '')
   .replace(/^### Technique[\s\S]*?(?=^### |(?![\s\S]))/gm, '')
+  .replace(/^\*\*Technique\*\*[\s\S]*?(?=^\*\*|^### |(?![\s\S]))/gm, '')
   .split('\n')
   .filter((line) => !/^\s*- (Technique|Tests? :)/.test(line))
   .map((line) => line.replace(/[^.]*(commandes? console|commandes Anvil|Tests : \d+)[^.]*\./gi, ''))

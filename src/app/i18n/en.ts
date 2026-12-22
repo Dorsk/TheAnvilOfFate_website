@@ -52,7 +52,7 @@ export const EN: Record<TKey, string> = {
   'forge.title': 'The Forge',
   'forge.lede': 'A tree of permanent passives, bought with Fragments earned in runs.',
   'galaxy.title': 'The Galaxy',
-  'galaxy.lede': 'Five territories make a conquered planet: start with whichever you like. Each planet is harder than the last, and the galaxy has no end.',
+  'galaxy.lede': 'Five territories make a conquered planet: start with whichever you like. Pick the planet and the territory on a single screen, then deploy. Each planet is harder than the last, and the galaxy has no end.',
   'journal.title': 'Devlog',
   'journal.lede': 'The game\'s update notes.',
   'journal.versions': 'Versions',
