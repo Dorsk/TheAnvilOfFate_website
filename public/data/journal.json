@@ -1,6 +1,30 @@
 [
  {
   "version": "Non publié",
+  "title": "Les Cols de pierre enneigés à l'aube (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>De vraies montagnes enneigées, de plus de 100 m, entourent les passages. Des orgues de roche bordent chaque sentier.</li>\n<li>Neuf lieux : la halte du col (refuges, fanions, deux rois de pierre géants), la Grande Forge, le lac gelé et son drakkar, le champ des lames, la mine du gouffre, les sources chaudes, le monastère du ravin, le nid des wyvernes et le fanal.</li>\n<li>La lave de la Forge coule au fond des failles. La neige tombe, la Forge fume et crache des braises, des aigles tournent dans le ciel.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>La carte passe du gris-bleu à la neige, sous une lumière d&#39;aube : les ennemis rouges s&#39;en détachent nettement.</li>\n<li>La Forge n&#39;est plus un décor lointain : on arrive à son pied par le col nord. Le tracé et les trois ponts ne changent pas.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Le semis uniforme de rochers gris, d&#39;herbes et de clochettes, et les falaises de 4 m.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Désert, étape 2 : source, cristaux et coffres (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>La source de l&#39;oasis : entrer blessé dans l&#39;eau rend 30 % de la vie. Le bassin s&#39;assèche alors pendant 90 secondes.</li>\n<li>Des cristaux instables orange et violets : touchés par une attaque, ils explosent, retirent 60 % de leur vie aux ennemis proches (5 % aux boss) et peuvent s&#39;amorcer entre eux. Le Conquérant ne risque rien. Ils repoussent en une minute.</li>\n<li>Trois coffres ensablés par partie, dans des lieux tirés au sort et signalés par une colonne de lumière. Rester 5 secondes à côté offre un niveau et un bonus.</li>\n<li>La minicarte indique la source quand elle est prête, les coffres et les cristaux proches.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Désert au crépuscule, suite : cinq lieux et de la vie (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>La cité ensevelie (sud-ouest) : temple à escalier, statues géantes à demi enfouies, portes, murs et colonnades.</li>\n<li>Le camp de pillards (ouest) : tentes, braseros, palissade, tours de guet et une forge abandonnée.</li>\n<li>Les arches jumelles (nord) : deux arches qui se croisent au-dessus d&#39;un cercle de stèles gravées.</li>\n<li>Le champ de cristaux (est) : un cristal géant visible de loin, entouré de couronnes de cristaux.</li>\n<li>La mer de dunes (sud) : un navire échoué, une seconde épave plantée dans le sable et leur cargaison.</li>\n<li>Des vautours tournent dans le ciel, le vent fait filer le sable au ras du sol, l&#39;épave fume et l&#39;eau de l&#39;oasis ondule sous les pas.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Le sable du Désert est un peu plus pâle : les ennemis rouges s&#39;en détachent mieux.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Désert au crépuscule, étape 1 : le décor (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Une grande arche de pierre domine le départ, avec des pistes balisées de lanternes et de fanions.</li>\n<li>La grande oasis (nord-est) : cascade au flanc de la mesa, bassin traversable, palmeraie et sanctuaire en ruine.</li>\n<li>Le cimetière du colosse (nord-ouest) : squelette géant dont les côtes forment des arches, crâne cornu, nids et cristaux violets.</li>\n<li>L&#39;épave géante (sud-est) : vaisseau à demi ensablé, conteneurs et tôles arrachées.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Tout le Désert est au crépuscule : ciel violet et orangé, soleil bas, longues ombres.</li>\n<li>De hautes dunes entourent chaque cuvette, les défilés et toute la carte, à la place des plateaux sombres. De grandes mesas rouges ferment l&#39;horizon.</li>\n<li>La végétation et les pierres sont groupées, avec du sable dégagé entre les groupes.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Le semis régulier de rochers, de plantes et d&#39;épaves du Désert.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Les Collines en forêt d'automne, première passe (23/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les Collines prennent des couleurs d&#39;automne : bordure de falaises boisées avec des crêtes au loin, hameaux dans de grands arbres, tour de guet, chalets, mine, sanctuaire, passerelle et camp.</li>\n<li>Sol de sous-bois peint, chemins de terre du départ vers chaque lieu, rampes avec marches en rondins et lanternes.</li>\n<li>La forêt d&#39;automne est dense : grands arbres rouges et dorés tout autour de la carte et en bosquets, roche contre les terrasses, sol de sous-bois.</li>\n<li>Les feuillages s&#39;effacent quand ils passent entre la caméra et le conquérant.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les arbres et rochers extraterrestres des Collines.</li>\n</ul>\n"
