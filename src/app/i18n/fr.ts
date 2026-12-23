@@ -64,7 +64,7 @@ export const FR = {
   'territories.aztec.name': 'Cité aztèque',
   'territories.aztec.text': 'Au bord d\'un lac, une cité d\'or au soleil couchant : places, jeu de balle, palais, pyramides et Grand Temple sur des terrasses à flanc de montagne.',
   'territories.castle.name': 'Château',
-  'territories.castle.text': 'Les salles du roi et ses jardins : tenez les portes. Un château de pierre sans plafond autour d’un jardin à la française, avec trône, banquet, bibliothèque et passage secret. Illustration d’ambiance.',
+  'territories.castle.text': 'Les salles du roi et ses jardins : tenez les portes. Un château de pierre sans plafond autour d’un jardin à la française, avec trône, banquet, bibliothèque et passage secret.',
   'territories.wip': 'En préparation',
   'galaxy.title': 'La Galaxie',
   'galaxy.lede': "Six territoires font une planète conquise : commencez par celui que vous voulez. Choisissez la planète et le territoire sur le même écran, puis déployez-vous. Chaque planète est plus dure que la précédente, et la galaxie n’a pas de fin.",

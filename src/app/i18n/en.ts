@@ -66,7 +66,7 @@ export const EN: Record<TKey, string> = {
   'territories.aztec.name': 'Aztec City',
   'territories.aztec.text': 'On the shore of a lake, a city of gold at sunset: squares, a ball court, a palace, pyramids and the Great Temple on terraces along the mountainside.',
   'territories.castle.name': 'Castle',
-  'territories.castle.text': 'The king’s halls and gardens: hold the doors. A roofless stone castle around a formal French garden, with a throne room, banquet hall, library and secret passage. Concept illustration.',
+  'territories.castle.text': 'The king’s halls and gardens: hold the doors. A roofless stone castle around a formal French garden, with a throne room, banquet hall, library and secret passage.',
   'territories.wip': 'In the works',
   'galaxy.title': 'The Galaxy',
   'galaxy.lede': "Six territories make a conquered planet: start with whichever you like. Pick the planet and the territory on a single screen, then deploy. Each planet is harder than the last, and the galaxy has no end.",
