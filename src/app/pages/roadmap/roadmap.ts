@@ -25,10 +25,9 @@ import { I18n, TPipe } from '../../i18n/i18n';
 export class RoadmapPage {
   protected readonly i18n = inject(I18n);
   protected readonly phases = [
-    { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Tourbillon continu du Guerrier', 'Armes en lévitation autour du conquérant', 'Vue isométrique ou à la troisième personne'] },
+    { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Tourbillon continu de la Guerrière', 'Armes en lévitation autour du conquérant', 'Vue isométrique ou à la troisième personne'] },
     { title: 'Progression et Forge', state: 'Fait', items: ['Arbre de la Forge : spécialisations, Drone et Destin', 'Améliorations sans rang maximal', 'Conquérants et couleurs à débloquer'] },
-    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Cinq territoires : Désert, Collines, Plaine aux rivières, Cols de pierre et Cité aztèque', 'Conquête conservée d’une partie à l’autre'] },
-    { title: 'Château', state: 'En préparation', items: ['Sixième territoire : salles du roi et jardins à la française'] },
+    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Six territoires : Désert, Collines, Plaine aux rivières, Cols de pierre, Cité aztèque et Château', 'Conquête conservée d’une partie à l’autre'] },
     { title: 'Équilibrage', state: 'En cours', items: ['Difficulté par planète', 'Gains de Fragments et prix de la Forge'] },
     { title: 'Boss', state: 'À venir', items: ['Un boss à la fin du temps, dernier ennemi à abattre', 'Des ennemis rares, bien plus durs, riches en expérience'] },
     { title: 'Art et décors', state: 'À venir', items: ['Décors définitifs des territoires', 'Modèles des dernières armes'] },

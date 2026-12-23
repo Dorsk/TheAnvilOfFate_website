@@ -14,7 +14,7 @@ import { Features } from '../../shared/features';
       <p class="lede">{{ 'home.lede' | t }}</p>
     </section>
     <section class="wrap">
-      <aof-features />
+      <aof-features [downloadUrl]="downloadUrl" />
     </section>
     <section class="wrap">
       <h2 class="sec">{{ 'home.pillars' | t }}</h2>
@@ -26,6 +26,8 @@ import { Features } from '../../shared/features';
     </section>`,
 })
 export class HomePage {
+  /** Zip de la bêta, hébergé sur Google Drive (à remplacer à chaque nouvelle version). */
+  protected readonly downloadUrl = 'https://drive.google.com/uc?export=download&id=1lyp7bgTK220jaQFA_D7SeboQTaKT3Rc6';
   protected readonly pillars: { title: TKey; text: TKey }[] = [
     { title: 'home.p1.title', text: 'home.p1.text' },
     { title: 'home.p2.title', text: 'home.p2.text' },

@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 import { I18n, TPipe } from '../i18n/i18n';
 import { LazyVideo } from './lazy-video';
 import { SHOTS } from './shots';
@@ -15,6 +15,9 @@ import { SHOTS } from './shots';
         <div>
           <h3>{{ shot.title | t }}</h3>
           <p>{{ shot.text | t }}</p>
+          @if ($first && downloadUrl()) {
+            <a class="btn primary download" [href]="downloadUrl()" target="_blank" rel="noopener">{{ 'home.download' | t }}</a>
+          }
         </div>
       </article>
     }`,
@@ -26,6 +29,7 @@ import { SHOTS } from './shots';
     video { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background: var(--hull); }
     h3 { margin: 0 0 8px; font: 600 24px var(--f-display); }
     p { margin: 0; color: var(--ink-dim); font-size: 18px; }
+    .download { margin-top: 22px; font-size: 18px; padding: 14px 28px; }
     @media (max-width: 800px) {
       .feature, .feature:nth-child(even) { grid-template-columns: 1fr; gap: 12px; }
       .feature:nth-child(even) video { order: 0; }
@@ -33,6 +37,8 @@ import { SHOTS } from './shots';
   `,
 })
 export class Features {
+  /** Lien de la bêta : affiche le bouton sous le premier argument. */
+  readonly downloadUrl = input('');
   protected readonly i18n = inject(I18n);
   protected readonly shots = SHOTS;
 }

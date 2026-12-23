@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Les Collines en forêt d'automne, première passe (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les Collines prennent des couleurs d&#39;automne : bordure de falaises boisées avec des crêtes au loin, hameaux dans de grands arbres, tour de guet, chalets, mine, sanctuaire, passerelle et camp.</li>\n<li>Sol de sous-bois peint, chemins de terre du départ vers chaque lieu, rampes avec marches en rondins et lanternes.</li>\n<li>La forêt d&#39;automne est dense : grands arbres rouges et dorés tout autour de la carte et en bosquets, roche contre les terrasses, sol de sous-bois.</li>\n<li>Les feuillages s&#39;effacent quand ils passent entre la caméra et le conquérant.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les arbres et rochers extraterrestres des Collines.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Nouveau territoire : le Château (22/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Sixième territoire : un château de pierre sans plafond autour d&#39;un jardin à la française (trône, hall, banquet, bibliothèque, couloir, six chambres, suite du roi, passage secret).</li>\n<li>Les murs et les meubles hauts arrêtent les tirs et les dégâts ; les tables, fontaines et parterres n&#39;arrêtent que la marche.</li>\n<li>Les murs s&#39;effacent entre la caméra et le conquérant.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Une planète se conquiert désormais avec six territoires. Les planètes déjà conquises le restent.</li>\n</ul>\n"
