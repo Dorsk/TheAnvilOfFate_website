@@ -1,6 +1,66 @@
 [
  {
   "version": "Non publié",
+  "title": "Le Château, refait au soleil couchant (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Le château se voit enfin en grand : donjon, tours, toits d&#39;ardoise, meurtrières et murailles hautes derrière le jardin. De l&#39;autre côté, un village avec son église et ses moulins.</li>\n<li>Jardin à la française : haies taillées, buissons ronds, massifs de fleurs, lierre, lanternes allumées.</li>\n<li>Salles décorées : rosace et vitraux, tapis, bannières, portraits, poutres et lustres, sphère armillaire et livres volants à la bibliothèque.</li>\n<li>Lustres : tirez sur un treuil et le lustre du banquet écrase les ennemis dessous. Il vous épargne, puis remonte en une minute.</li>\n<li>Herses : un levier ferme la porte 12 secondes. La horde fait le tour, vos tirs passent.</li>\n<li>Fontaine royale : rend 30 % de votre vie quand vous êtes blessé, toutes les 90 secondes.</li>\n<li>Armures hantées : cinq des dix armures s&#39;animent à votre approche. Dures à battre, elles rapportent beaucoup d&#39;expérience.</li>\n<li>Cloche : toutes les deux minutes, elle annonce une salve de boulets du village. Quittez les cercles au sol, attirez-y la horde.</li>\n<li>Trésor royal : allumez les quatre braseros pour l&#39;ouvrir. Il donne un niveau et deux bonus.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Nouvelle image du Château sur l&#39;écran de choix du territoire.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Outil image3d (24/12/2026)",
+  "date": "",
+  "html": ""
+ },
+ {
+  "version": "Non publié",
+  "title": "Recrue, Disquaire et Archer, frappe du marteau (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>La Recrue, le Disquaire et l&#39;Archer ont leur nouvelle apparence en 3D, animée. La Recrue quitte l&#39;abeille, le Disquaire n&#39;emprunte plus l&#39;Artificier.</li>\n<li>Le Guerrier sismique lève son marteau et frappe le sol, à l&#39;arrêt comme en course. La fissure naît sous le marteau.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>La fissure s&#39;ouvre au moment de l&#39;impact, 0,3 s après le début du geste, à environ 3 m devant le Guerrier. Entre lui et l&#39;impact, le sol blesse aussi. Dégâts, rythme et longueur inchangés.</li>\n<li>La Recrue tient son fusil à deux mains, à l&#39;arrêt comme en course.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Menu de la partie, touche Tab (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Tab (ou Vue à la manette) ouvre le menu de la partie et met le jeu en pause : le conquérant en grand et animé, avec sa variante et son arme.</li>\n<li>Les armes et les supports montrent leur niveau en losanges. Chaque arme affiche sa part des dégâts.</li>\n<li>Survoler un élément explique son effet : dégâts infligés ou effet cumulé, évolution et ce qu&#39;elle demande.</li>\n<li>Les ennemis tués sont comptés à part : normaux, spéciaux et rares.</li>\n<li>Une frise montre l&#39;avancée du territoire, l&#39;heure de chaque rare abattu et le boss à venir.</li>\n<li>Le marteau, la tourelle et l&#39;arc ont leur icône, aussi dans le HUD et les choix de niveau.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Guerrier sismique et trois armes (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Le Guerrier sismique a un nouveau modèle animé : coiffe de plumes, armure de basalte et d&#39;or, cape rouge.</li>\n<li>Le marteau ouvre de vraies fissures de lave : le sol éclate en étoile, les dalles se soulèvent, des éclats volent, puis la lave refroidit.</li>\n<li>Frozen porte l&#39;Aiguille boréale et Pyromane le Bâton du Cœur de Caldera.</li>\n<li>La tourelle de Vulcain a son modèle. Sa tête se tourne vers l&#39;ennemi le plus proche.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Quatre nouvelles apparences (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Frozen, Pyromane, Vulcain et Bastion ont enfin leur propre modèle, visible sous tous les angles et animé.</li>\n<li>Le manteau et la tresse des mages, le tabard de Bastion et la barbe de Vulcain se balancent pendant la course.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Cité aztèque moins cubique (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Un temple rond face au départ, un serpent à plumes géant dans le lac, des jardins flottants et deux canaux en méandre sur le parvis.</li>\n<li>Un arbre géant pousse sur la pyramide envahie. Anneaux au jeu de balle, autels de crânes, atlantes au palais, jaguars et pierres du soleil.</li>\n<li>Flammes animées, avec étincelles, sur les braseros de la cité, à l&#39;accueil et sur les torches et cheminées du Château.</li>\n<li>Le temple rond, le serpent du lac, l&#39;arbre géant, les anneaux, les autels et les atlantes ont leur modèle détaillé, visible sous tous les angles.</li>\n<li>De grands visages de pierre sculptés sur les contreforts des terrasses.</li>\n<li>Une falaise en gradins, couverte de lianes, ferme la cité au nord à la place du grand mur brun. Des murets de pierre bordent l&#39;ouest et l&#39;est.</li>\n<li>Quatre modèles restent provisoires : jardins flottants, fontaines, palmiers et fougères du parvis.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Les escaliers ont de vraies marches et des rampes en corps de serpent. Des contreforts arrondis rythment les grandes terrasses.</li>\n<li>Sol refait, avec du relief : pavés irréguliers près du lac, dalles taillées vers les temples, mousse dans les joints, rosaces gravées en pierre du soleil.</li>\n<li>Les chemins sont courbes et contournent le temple rond, le jeu de balle et l&#39;autel des crânes, qu&#39;ils traversaient avant.</li>\n<li>Feuillages plus doux. Le sol n&#39;a plus de motifs rouges, couleur réservée aux hordes.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Des murs apparaissaient bruns et nus, sans leurs pierres.</li>\n<li>De grands arbres poussaient dans le lac.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Vingt nouveaux monstres (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>20 monstres rejoignent la horde à partir de 2 minutes : tireurs, mages, chargeurs, monstres qui bondissent, explosent, se divisent ou se protègent. Formes provisoires en attendant les modèles 3D.</li>\n<li>Leurs attaques sont annoncées en rouge au sol : un pas de côté ou un dash permet de les éviter.</li>\n<li>Des flèches rouges au bord de l&#39;écran signalent les tirs et les attaques qui viennent de hors champ.</li>\n<li>Chaque territoire a ses monstres favoris. Le Ver fouisseur ne vit qu&#39;au Désert.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Les boss rares frappent deux fois plus fort qu&#39;un ennemi normal (1,5 fois auparavant).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Détection automatique des graphismes (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Au premier lancement, le jeu mesure la machine et choisit la qualité graphique.</li>\n<li>Paramètres, onglet Graphismes : bouton « Détection automatique » pour relancer la mesure.</li>\n<li>Paramètres, onglet Graphismes : réglages de l’éclairage indirect, des reflets et de l’échelle de rendu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Des hordes plus fournies (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les groupes d&#39;ennemis sont plus gros, dès le début de la partie.</li>\n<li>Plus d&#39;ennemis en même temps : 40, 80, 150, 300 puis 425 sur la première planète (contre 31, 62, 117, 195 et 273).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Les Cols de pierre enneigés à l'aube (23/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>De vraies montagnes enneigées, de plus de 100 m, entourent les passages. Des orgues de roche bordent chaque sentier.</li>\n<li>Neuf lieux : la halte du col (refuges, fanions, deux rois de pierre géants), la Grande Forge, le lac gelé et son drakkar, le champ des lames, la mine du gouffre, les sources chaudes, le monastère du ravin, le nid des wyvernes et le fanal.</li>\n<li>La lave de la Forge coule au fond des failles. La neige tombe, la Forge fume et crache des braises, des aigles tournent dans le ciel.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>La carte passe du gris-bleu à la neige, sous une lumière d&#39;aube : les ennemis rouges s&#39;en détachent nettement.</li>\n<li>La Forge n&#39;est plus un décor lointain : on arrive à son pied par le col nord. Le tracé et les trois ponts ne changent pas.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Le semis uniforme de rochers gris, d&#39;herbes et de clochettes, et les falaises de 4 m.</li>\n</ul>\n"
