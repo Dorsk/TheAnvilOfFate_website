@@ -15,7 +15,7 @@
   "version": "Non publié",
   "title": "Recrue, Disquaire et Archer, frappe du marteau (24/12/2026)",
   "date": "",
-  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>La Recrue, le Disquaire et l&#39;Archer ont leur nouvelle apparence en 3D, animée. La Recrue quitte l&#39;abeille, le Disquaire n&#39;emprunte plus l&#39;Artificier.</li>\n<li>Le Guerrier sismique lève son marteau et frappe le sol, à l&#39;arrêt comme en course. La fissure naît sous le marteau.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>La fissure s&#39;ouvre au moment de l&#39;impact, 0,3 s après le début du geste, à environ 3 m devant le Guerrier. Entre lui et l&#39;impact, le sol blesse aussi. Dégâts, rythme et longueur inchangés.</li>\n<li>La Recrue tient son fusil à deux mains, à l&#39;arrêt comme en course.</li>\n</ul>\n"
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>La Recrue, le Disquaire et l&#39;Archer ont leur nouvelle apparence en 3D, animée. La Recrue quitte l&#39;abeille, le Disquaire n&#39;emprunte plus l&#39;Artificier.</li>\n<li>Le Guerrier sismique lève son marteau et frappe le sol, à l&#39;arrêt comme en course. La fissure naît sous le marteau.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>La fissure s&#39;ouvre au moment de l&#39;impact, 0,3 s après le début du geste, à environ 3 m devant le Guerrier. Entre lui et l&#39;impact, le sol blesse aussi. Dégâts, rythme et longueur inchangés.</li>\n<li>La Recrue tient son fusil à deux mains, crosse calée à l&#39;épaule, à l&#39;arrêt comme en course. Son visage n&#39;est plus caché.</li>\n</ul>\n"
  },
  {
   "version": "Non publié",
