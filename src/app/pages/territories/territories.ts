@@ -35,5 +35,6 @@ export class TerritoriesPage {
     { id: 'mountain', name: 'territories.mountain.name', text: 'territories.mountain.text', accent: '#b7c0cc' },
     { id: 'aztec', name: 'territories.aztec.name', text: 'territories.aztec.text', accent: '#f2b233' },
     { id: 'castle', name: 'territories.castle.name', text: 'territories.castle.text', accent: '#cc3338' },
+    { id: 'pirate', name: 'territories.pirate.name', text: 'territories.pirate.text', accent: '#1abfae' },
   ];
 }
