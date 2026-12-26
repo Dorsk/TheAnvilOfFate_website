@@ -22,6 +22,7 @@ export const routes: Routes = [
       { path: '', loadComponent: () => import('./pages/home/home').then(m => m.HomePage) },
       { path: 'game', loadComponent: () => import('./pages/game/game').then(m => m.GamePage) },
       { path: 'characters', loadComponent: () => import('./pages/characters/characters').then(m => m.CharactersPage) },
+      { path: 'weapons', loadComponent: () => import('./pages/weapons/weapons').then(m => m.WeaponsPage) },
       { path: 'forge', loadComponent: () => import('./pages/forge/forge').then(m => m.ForgePage) },
       { path: 'territories', loadComponent: () => import('./pages/territories/territories').then(m => m.TerritoriesPage) },
       { path: 'galaxy', loadComponent: () => import('./pages/galaxy/galaxy').then(m => m.GalaxyPage) },

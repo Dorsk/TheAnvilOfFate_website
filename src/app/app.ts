@@ -24,6 +24,7 @@ export class App {
   protected readonly links: NavLink[] = [
     { path: 'game', key: 'nav.game' },
     { path: 'characters', key: 'nav.characters' },
+    { path: 'weapons', key: 'nav.weapons' },
     { path: 'forge', key: 'nav.forge' },
     { path: 'territories', key: 'nav.territories' },
     { path: 'galaxy', key: 'nav.galaxy' },

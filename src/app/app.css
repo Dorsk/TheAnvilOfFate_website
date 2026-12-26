@@ -1,10 +1,10 @@
 .skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; z-index: 50; background: var(--hull); padding: 8px 12px; }
 .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--rule); background: #07090dee; backdrop-filter: blur(8px); }
 .bar { max-width: var(--wrap); margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 20px; }
-.brand { font: 800 17px var(--f-display); letter-spacing: .06em; color: var(--ink); text-decoration: none; }
+.brand { font: 800 17px var(--f-display); letter-spacing: .06em; color: var(--ink); text-decoration: none; white-space: nowrap; }
 .brand b { color: var(--ember); }
-.main-nav { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
-.main-nav a { padding: 6px 10px; border-radius: 6px; color: var(--ink-dim); text-decoration: none; font-weight: 500; }
+.main-nav { display: flex; gap: 2px; margin-left: auto; flex-wrap: wrap; }
+.main-nav a { padding: 6px 7px; font-size: 15px; white-space: nowrap; border-radius: 6px; color: var(--ink-dim); text-decoration: none; font-weight: 500; }
 .main-nav a:hover, .main-nav a.active { color: var(--ink); background: var(--hull-2); }
 .langs { display: flex; gap: 6px; }
 .flag { display: block; width: 28px; height: 20px; border-radius: 3px; overflow: hidden; opacity: .55; outline: 1px solid var(--rule-strong); }
@@ -12,7 +12,7 @@
 .flag svg { width: 100%; height: 100%; display: block; }
 .burger { display: none; margin-left: auto; background: none; border: 0; padding: 6px; cursor: pointer; }
 .burger span { display: block; width: 22px; height: 2px; margin: 5px 0; background: var(--ink); }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .burger { display: block; }
   .main-nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: var(--deep); padding: 10px 20px; border-bottom: 1px solid var(--rule); }
   .open .main-nav { display: flex; }

@@ -1,0 +1,452 @@
+[
+ {
+  "name": {
+   "fr": "Blaster",
+   "en": "Blaster"
+  },
+  "owner": {
+   "fr": "Recrue",
+   "en": "Recruit"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Vitesse d'attaque",
+   "en": "Attack Speed"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Canon rotatif",
+   "en": "Rotary Cannon"
+  },
+  "effect": {
+   "fr": "Rafale continue de 3 projectiles",
+   "en": "A continuous burst of 3 projectiles"
+  }
+ },
+ {
+  "name": {
+   "fr": "Lance laser",
+   "en": "Laser Lance"
+  },
+  "owner": {
+   "fr": "Éclaireuse",
+   "en": "Scout"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Perforation",
+   "en": "Piercing"
+  },
+  "supportPrice": 200,
+  "evolution": {
+   "fr": "Rayon prismatique",
+   "en": "Prismatic Beam"
+  },
+  "effect": {
+   "fr": "3 rayons qui traversent les rangs",
+   "en": "3 beams that cut through whole ranks"
+  }
+ },
+ {
+  "name": {
+   "fr": "Canon plasma",
+   "en": "Plasma Cannon"
+  },
+  "owner": {
+   "fr": "Artificier",
+   "en": "Artificer"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Amplificateur",
+   "en": "Amplifier"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Soleil artificiel",
+   "en": "Artificial Sun"
+  },
+  "effect": {
+   "fr": "Explosions géantes",
+   "en": "Giant explosions"
+  }
+ },
+ {
+  "name": {
+   "fr": "Arc électrique",
+   "en": "Electric Arc"
+  },
+  "owner": {
+   "fr": "Technomancienne",
+   "en": "Technomancer"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Catalyseur",
+   "en": "Catalyst"
+  },
+  "supportPrice": 250,
+  "evolution": {
+   "fr": "Tempête ionique",
+   "en": "Ion Storm"
+  },
+  "effect": {
+   "fr": "8 rebonds, immobilise souvent",
+   "en": "8 bounces, often stuns"
+  }
+ },
+ {
+  "name": {
+   "fr": "Épée longue",
+   "en": "Longsword"
+  },
+  "owner": {
+   "fr": "Guerrière",
+   "en": "Warrior"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Surcharge",
+   "en": "Overcharge"
+  },
+  "supportPrice": 200,
+  "evolution": {
+   "fr": "Lames tempête",
+   "en": "Tempest Blades"
+  },
+  "effect": {
+   "fr": "Trois longues lames en tourbillon",
+   "en": "Three long whirling blades"
+  }
+ },
+ {
+  "name": {
+   "fr": "Anneau thermique",
+   "en": "Thermal Ring"
+  },
+  "owner": {
+   "fr": "Bastion",
+   "en": "Bastion"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Blindage",
+   "en": "Armor"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Couronne solaire",
+   "en": "Solar Corona"
+  },
+  "effect": {
+   "fr": "Zone large et brûlure intense",
+   "en": "Wide area and fierce burn"
+  }
+ },
+ {
+  "name": {
+   "fr": "Disques orbitaux",
+   "en": "Orbital Discs"
+  },
+  "owner": {
+   "fr": "Disquaire",
+   "en": "Disc Jockey"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Propulseurs",
+   "en": "Thrusters"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Essaim de scies",
+   "en": "Saw Swarm"
+  },
+  "effect": {
+   "fr": "Deux cercles de disques en sens inverse",
+   "en": "Two rings of discs spinning in opposite directions"
+  }
+ },
+ {
+  "name": {
+   "fr": "Pic de glace",
+   "en": "Ice Lance"
+  },
+  "owner": {
+   "fr": "Frozen",
+   "en": "Frozen"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Surcharge",
+   "en": "Overcharge"
+  },
+  "supportPrice": 200,
+  "evolution": {
+   "fr": "Comète boréale",
+   "en": "Boreal Comet"
+  },
+  "effect": {
+   "fr": "Trois traits lourds qui gèlent presque sur place",
+   "en": "Three heavy bolts that nearly freeze enemies in place"
+  }
+ },
+ {
+  "name": {
+   "fr": "Boule de feu",
+   "en": "Fireball"
+  },
+  "owner": {
+   "fr": "Pyromane",
+   "en": "Pyromancer"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Amplificateur",
+   "en": "Amplifier"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Météore",
+   "en": "Meteor"
+  },
+  "effect": {
+   "fr": "Explosion immense et brûlure intense",
+   "en": "Huge explosion and fierce burn"
+  }
+ },
+ {
+  "name": {
+   "fr": "Tourelle à flammes",
+   "en": "Flame Turret"
+  },
+  "owner": {
+   "fr": "Vulcain",
+   "en": "Vulcain"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Refroidissement",
+   "en": "Cooling"
+  },
+  "supportPrice": 250,
+  "evolution": {
+   "fr": "Forge solaire",
+   "en": "Solar Forge"
+  },
+  "effect": {
+   "fr": "Deux tourelles aux ondes alternées",
+   "en": "Two turrets firing alternating waves"
+  }
+ },
+ {
+  "name": {
+   "fr": "Arc perforant",
+   "en": "Piercing Bow"
+  },
+  "owner": {
+   "fr": "Archer",
+   "en": "Archer"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Perforation",
+   "en": "Piercing"
+  },
+  "supportPrice": 200,
+  "evolution": {
+   "fr": "Arc aux mille rebonds",
+   "en": "Bow of a Thousand Bounces"
+  },
+  "effect": {
+   "fr": "Traverse tout et ricoche sur les bords de l'écran",
+   "en": "Pierces everything and bounces off the screen edges"
+  }
+ },
+ {
+  "name": {
+   "fr": "Marteau sismique",
+   "en": "Seismic Hammer"
+  },
+  "owner": {
+   "fr": "Guerrier sismique",
+   "en": "Seismic Warrior"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Amplificateur",
+   "en": "Amplifier"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Cœur de la montagne",
+   "en": "Heart of the Mountain"
+  },
+  "effect": {
+   "fr": "Fissures en étoile qui laissent de la lave",
+   "en": "Star-shaped fissures that leave lava behind"
+  }
+ },
+ {
+  "name": {
+   "fr": "Gantelets à piston",
+   "en": "Piston Gauntlets"
+  },
+  "owner": {
+   "fr": "Catcheur",
+   "en": "Wrestler"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Blindage",
+   "en": "Armor"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Poings du colosse",
+   "en": "Fists of the Colossus"
+  },
+  "effect": {
+   "fr": "Un coup sur trois part en onde de choc",
+   "en": "Every third blow releases a shockwave"
+  }
+ },
+ {
+  "name": {
+   "fr": "Dagues de phase",
+   "en": "Phase Daggers"
+  },
+  "owner": {
+   "fr": "Pilleur",
+   "en": "Raider"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Vitesse d'attaque",
+   "en": "Attack Speed"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Danse des mirages",
+   "en": "Dance of Mirages"
+  },
+  "effect": {
+   "fr": "Avec Flash, laisse un double qui attaque 3 secondes",
+   "en": "With Flash, leaves a double that attacks for 3 seconds"
+  }
+ },
+ {
+  "name": {
+   "fr": "Harpon gravitationnel",
+   "en": "Gravity Harpoon"
+  },
+  "owner": {
+   "fr": "Puisatier",
+   "en": "Wellsman"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Aimant",
+   "en": "Magnet"
+  },
+  "supportPrice": 0,
+  "evolution": {
+   "fr": "Ancre du néant",
+   "en": "Anchor of the Void"
+  },
+  "effect": {
+   "fr": "Un puits aspire le groupe puis implose",
+   "en": "A well pulls the group in, then implodes"
+  }
+ },
+ {
+  "name": {
+   "fr": "Javelots de jade",
+   "en": "Jade Javelins"
+  },
+  "owner": {
+   "fr": "Lancière du lac",
+   "en": "Lake Lancer"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Taille des projectiles",
+   "en": "Projectile Size"
+  },
+  "supportPrice": 200,
+  "evolution": {
+   "fr": "Serpent de jade",
+   "en": "Jade Serpent"
+  },
+  "effect": {
+   "fr": "Trois grands javelots, plus puissants au retour",
+   "en": "Three great javelins, stronger on the way back"
+  }
+ },
+ {
+  "name": {
+   "fr": "Lame sombre",
+   "en": "Dark Blade"
+  },
+  "owner": {
+   "fr": "Dark",
+   "en": "Dark"
+  },
+  "price": 0,
+  "support": {
+   "fr": "Trèfle",
+   "en": "Clover"
+  },
+  "supportPrice": 500,
+  "evolution": {
+   "fr": "Éclipse",
+   "en": "Eclipse"
+  },
+  "effect": {
+   "fr": "Le coup balaie tout le cercle",
+   "en": "The blow sweeps the full circle"
+  }
+ },
+ {
+  "name": {
+   "fr": "Nova cryogénique",
+   "en": "Cryo Nova"
+  },
+  "owner": null,
+  "price": 200,
+  "support": {
+   "fr": "Canon multiple",
+   "en": "Multishot"
+  },
+  "supportPrice": 400,
+  "evolution": {
+   "fr": "Zéro absolu",
+   "en": "Absolute Zero"
+  },
+  "effect": {
+   "fr": "20 éclats de glace, fort ralentissement",
+   "en": "20 ice shards, heavy slow"
+  }
+ },
+ {
+  "name": {
+   "fr": "Grenade gravitique",
+   "en": "Gravity Grenade"
+  },
+  "owner": null,
+  "price": 300,
+  "support": {
+   "fr": "Lunette",
+   "en": "Scope"
+  },
+  "supportPrice": 100,
+  "evolution": {
+   "fr": "Singularité",
+   "en": "Singularity"
+  },
+  "effect": {
+   "fr": "Implosion qui couvre presque tout l'écran",
+   "en": "An implosion covering almost the whole screen"
+  }
+ }
+]

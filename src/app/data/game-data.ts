@@ -12,6 +12,16 @@ export interface Character {
   accent: string;
   image?: string;
 }
+type Localized = Record<'fr' | 'en', string>;
+export interface Weapon {
+  name: Localized;
+  owner: Localized | null;
+  price: number;
+  support: Localized;
+  supportPrice: number;
+  evolution: Localized;
+  effect: Localized;
+}
 export interface JournalVersion { version: string; title: string; date: string; html: string; }
 
 /** Données générées par « npm run data » (public/data/*.json), chargées une seule fois. */
@@ -19,12 +29,17 @@ export interface JournalVersion { version: string; title: string; date: string; 
 export class GameDataService {
   private readonly http = inject(HttpClient);
   readonly characters = signal<Character[] | null>(null);
+  readonly weapons = signal<Weapon[] | null>(null);
   readonly journal = signal<JournalVersion[] | null>(null);
   readonly failed = signal(false);
 
   constructor() {
     this.http.get<Character[]>('data/characters.json').subscribe({
       next: v => this.characters.set(v),
+      error: () => this.failed.set(true),
+    });
+    this.http.get<Weapon[]>('data/weapons.json').subscribe({
+      next: v => this.weapons.set(v),
       error: () => this.failed.set(true),
     });
     this.http.get<JournalVersion[]>('data/journal.json').subscribe({
