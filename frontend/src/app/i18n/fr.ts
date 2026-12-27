@@ -40,7 +40,7 @@ export const FR = {
   'privacy.title': 'Confidentialité',
   'privacy.lede': 'Ce que le classement en ligne enregistre. Sans votre accord dans le jeu, rien n’est envoyé.',
   'privacy.what': 'Ce qui est enregistré',
-  'privacy.whatText': 'Votre pseudo, un identifiant créé au hasard et, pour chaque partie : conquérant, planète, territoire, vue, résultat, durée, ennemis abattus, Or gagné, dates et version du jeu. Ni nom, ni adresse e-mail.',
+  'privacy.whatText': 'Votre pseudo, un identifiant créé au hasard, la planète déjà atteinte à l’inscription et, pour chaque partie : conquérant, planète, territoire, vue, résultat, durée, ennemis abattus, Or gagné, dates et version du jeu. Ni nom, ni adresse e-mail.',
   'privacy.why': 'À quoi cela sert',
   'privacy.whyText': 'Uniquement à établir les classements et à écarter les résultats impossibles.',
   'privacy.public': 'Ce qui est public',

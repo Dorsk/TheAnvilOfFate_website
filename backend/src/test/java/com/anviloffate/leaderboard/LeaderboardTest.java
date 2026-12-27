@@ -99,7 +99,11 @@ class LeaderboardTest {
     }
 
     Player join(String pseudo) throws Exception {
-        HttpResponse<String> reply = call("POST", "/v1/players", null, json.writeValueAsString(new ApiController.PseudoBody(pseudo)));
+        return join(pseudo, 100);
+    }
+
+    Player join(String pseudo, int startPlanet) throws Exception {
+        HttpResponse<String> reply = call("POST", "/v1/players", null, json.writeValueAsString(new ApiController.PseudoBody(pseudo, startPlanet)));
         assertEquals(201, reply.statusCode(), reply.body());
         JsonNode node = json.readTree(reply.body());
         return new Player(node.get("id").asString(), "Bearer " + node.get("id").asString() + "." + node.get("secret").asString());
@@ -184,6 +188,68 @@ class LeaderboardTest {
     }
 
     @Test
+    void refusesAPlanetBeforeThePreviousOneIsConquered() throws Exception {
+        Player player = join("Dorsk", 1);
+        assertEquals(List.of("refused", "accepted", "refused", "accepted", "accepted", "refused"), send(player,
+                run("Soldier", 2, 700, 1, true, 20_000), // la 1 n'est pas prise
+                run("Soldier", 1, 300, 1, false, 18_000),
+                run("Soldier", 2, 300, 1, false, 16_000), // la 1 est jouée, pas prise
+                run("Soldier", 1, 700, 1, true, 14_000),
+                run("Soldier", 2, 700, 1, true, 12_000),
+                run("Soldier", 4, 700, 1, true, 10_000)));
+        Player veteran = join("Vétéran", 8);
+        assertEquals(List.of("accepted", "accepted", "refused"), send(veteran, run("Soldier", 8, 700, 1, true, 9000),
+                run("Soldier", 9, 700, 1, false, 5000), run("Soldier", 10, 700, 1, false, 1000)));
+        // De retour après une pause : le jeu déclare sa nouvelle avance.
+        assertEquals(204, call("PATCH", "/v1/players/me", veteran.auth(), "{\"pseudo\":\"Vétéran\",\"startPlanet\":12}").statusCode());
+        assertEquals(List.of("accepted"), send(veteran, run("Soldier", 12, 200, 1, false, 0)));
+        // Inscrit avant ce contrôle.
+        db.sql("update players set start_planet = null").update();
+        assertEquals(List.of("accepted"), send(player, run("Soldier", 30, 200, 1, false, 0)));
+    }
+
+    String suspects() throws Exception {
+        assertEquals(404, call("GET", "/admin/suspects", null, null).statusCode());
+        HttpResponse<String> reply = call("GET", "/admin/suspects", null, null, "X-Admin-Token", "test-admin");
+        assertEquals(200, reply.statusCode(), reply.body());
+        return reply.body();
+    }
+
+    @Test
+    void reportsSuspectsUntilReviewed() throws Exception {
+        Player honest = join("Honnête", 3);
+        send(honest, run("Soldier", 1, 700, 1500, true, 9000, 90), run("Soldier", 1, 650, 1400, true, 0, 80));
+        assertEquals("[]", suspects());
+
+        join("Déclare", 50);
+        Player fast = join("Rapide", 1);
+        send(fast, run("Soldier", 1, 600, 20_000, false, 0));
+        Player copy = join("Copie", 1);
+        send(copy, run("Soldier", 1, 700, 900, false, 9000, 50), run("Soldier", 1, 700, 900, false, 6000, 50), run("Soldier", 1, 700, 900, false, 3000, 50));
+        Player refused = join("Refusé", 1);
+        send(refused, run("Soldier", 5, 700, 1, true, 9000), run("Soldier", 6, 700, 1, true, 6000), run("Soldier", 7, 700, 1, true, 3000));
+        String found = suspects();
+        for (String expected : List.of("planète 50", "33.3 ennemis par seconde", "parties identiques", "3 parties refusées", "planète précédente non conquise")) {
+            assertTrue(found.contains(expected), expected + " : " + found);
+        }
+        assertTrue(!found.contains("Honnête"), found);
+
+        assertEquals(204, call("POST", "/admin/players/" + copy.id() + "/review", null, null, "X-Admin-Token", "test-admin").statusCode());
+        assertEquals(204, call("POST", "/admin/players/" + refused.id() + "/review", null, null, "X-Admin-Token", "test-admin").statusCode());
+        found = suspects();
+        assertTrue(!found.contains("Copie") && !found.contains("Refusé") && found.contains("Rapide"), found);
+        assertEquals(1, names(board("kills", "all", null)).stream().filter("Rapide"::equals).count()); // signalé, pas masqué
+    }
+
+    @Test
+    void reportsTooManyHoursInADay() throws Exception {
+        Player player = join("Insomniaque", 1);
+        clock.now = Instant.parse("2026-12-30T23:59:00Z");
+        send(player, run("Soldier", 1, 36_100, 5000, false, 0), run("Soldier", 1, 36_200, 4000, false, 37_000));
+        assertTrue(suspects().contains("plus de 20 h"), suspects());
+    }
+
+    @Test
     void sortsRunsIntoUtcDayWeekMonth() throws Exception {
         Player player = join("Dorsk");
         // Lundi 1er février 2027, 00:10 UTC : partie finie dimanche 31 janvier à 23:50.
@@ -237,7 +303,7 @@ class LeaderboardTest {
     @Test
     void filtersPseudos() throws Exception {
         for (String bad : List.of("ab", "x".repeat(21), "H1tler", "Le Nazi", "<b>gras</b>", "   ")) {
-            assertEquals(422, call("POST", "/v1/players", null, json.writeValueAsString(new ApiController.PseudoBody(bad))).statusCode(), bad);
+            assertEquals(422, call("POST", "/v1/players", null, json.writeValueAsString(new ApiController.PseudoBody(bad, null))).statusCode(), bad);
         }
         for (String good : List.of("Forgeron 1234", "Réputation", "勇者カズ", "Мастер", "김철수")) {
             join(good);

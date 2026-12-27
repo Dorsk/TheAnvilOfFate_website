@@ -24,13 +24,16 @@ public class AdminController {
     private final PlayerService players;
     private final RunService runs;
     private final LeaderboardService leaderboards;
+    private final SuspectService suspects;
     private final Settings settings;
 
-    public AdminController(JdbcClient db, PlayerService players, RunService runs, LeaderboardService leaderboards, Settings settings) {
+    public AdminController(JdbcClient db, PlayerService players, RunService runs, LeaderboardService leaderboards,
+                           SuspectService suspects, Settings settings) {
         this.db = db;
         this.players = players;
         this.runs = runs;
         this.leaderboards = leaderboards;
+        this.suspects = suspects;
         this.settings = settings;
     }
 
@@ -51,6 +54,22 @@ public class AdminController {
             throw new ApiException(HttpStatus.NOT_FOUND, "Joueur inconnu");
         }
         leaderboards.clearCache();
+    }
+
+    /** Joueurs à examiner et pourquoi. */
+    @GetMapping("/suspects")
+    public List<SuspectService.Suspect> suspects(@RequestHeader(name = "X-Admin-Token", required = false) String token) {
+        check(token);
+        return suspects.list();
+    }
+
+    @PostMapping("/players/{id}/review")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void review(@RequestHeader(name = "X-Admin-Token", required = false) String token, @PathVariable UUID id) {
+        check(token);
+        if (!suspects.markReviewed(id)) {
+            throw new ApiException(HttpStatus.NOT_FOUND, "Joueur inconnu");
+        }
     }
 
     @PostMapping("/rebuild")

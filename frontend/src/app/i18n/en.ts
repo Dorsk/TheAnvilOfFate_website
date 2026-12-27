@@ -42,7 +42,7 @@ export const EN: Record<TKey, string> = {
   'privacy.title': 'Privacy',
   'privacy.lede': 'What the online leaderboard stores. Nothing is sent unless you agree in the game.',
   'privacy.what': 'What is stored',
-  'privacy.whatText': 'Your nickname, a randomly created identifier and, for each run: conqueror, planet, territory, view, result, duration, enemies slain, Gold earned, dates and game version. No name, no email address.',
+  'privacy.whatText': 'Your nickname, a randomly created identifier, the planet already reached when you joined and, for each run: conqueror, planet, territory, view, result, duration, enemies slain, Gold earned, dates and game version. No name, no email address.',
   'privacy.why': 'What it is for',
   'privacy.whyText': 'Only to build the leaderboards and discard impossible results.',
   'privacy.public': 'What is public',

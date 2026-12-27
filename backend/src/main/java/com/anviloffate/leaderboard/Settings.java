@@ -17,5 +17,10 @@ public record Settings(
         int maxKillsPerSecond,
         double goldPerPlanet,
         int maxBonusGold,
-        int lateHours) {
+        int lateHours,
+        int suspiciousStartPlanet,
+        int suspiciousKillsPerSecond,
+        int suspiciousRefusals,
+        int suspiciousRepeats,
+        int suspiciousHoursPerDay) {
 }

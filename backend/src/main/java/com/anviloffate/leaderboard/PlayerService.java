@@ -29,13 +29,13 @@ public class PlayerService {
         this.clock = clock;
     }
 
-    public Credentials register(String rawPseudo) {
+    public Credentials register(String rawPseudo, Integer startPlanet) {
         String pseudo = pseudos.check(rawPseudo);
         byte[] bytes = new byte[32];
         random.nextBytes(bytes);
         Credentials created = new Credentials(UUID.randomUUID(), HexFormat.of().formatHex(bytes));
-        db.sql("insert into players (id, pseudo, secret_hash, created_at) values (?, ?, ?, ?)")
-                .params(created.id(), pseudo, hash(created.secret()), Timestamp.from(clock.instant())).update();
+        db.sql("insert into players (id, pseudo, secret_hash, start_planet, created_at) values (?, ?, ?, ?, ?)")
+                .params(created.id(), pseudo, hash(created.secret()), planet(startPlanet), Timestamp.from(clock.instant())).update();
         return created;
     }
 
@@ -56,8 +56,19 @@ public class PlayerService {
         throw new ApiException(HttpStatus.UNAUTHORIZED, "Joueur inconnu");
     }
 
-    public void rename(UUID player, String rawPseudo) {
-        db.sql("update players set pseudo = ? where id = ?").params(pseudos.check(rawPseudo), player).update();
+    /** Une planète déclarée plus haute qu'avant remet le joueur dans les cas à examiner. */
+    public void rename(UUID player, String rawPseudo, Integer startPlanet) {
+        String pseudo = pseudos.check(rawPseudo);
+        int planet = planet(startPlanet);
+        db.sql("""
+                update players set pseudo = :pseudo,
+                    reviewed_at = case when :planet > start_planet then null else reviewed_at end,
+                    start_planet = greatest(start_planet, :planet)
+                where id = :id""").param("pseudo", pseudo).param("planet", planet).param("id", player).update();
+    }
+
+    private static int planet(Integer declared) {
+        return declared == null ? 1 : Math.clamp(declared, 1, 100_000);
     }
 
     /** Efface le joueur, ses parties et ses totaux (cascade). */

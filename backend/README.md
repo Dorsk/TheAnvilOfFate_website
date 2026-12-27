@@ -39,14 +39,28 @@ Crée une base jetable à part, lance les tests puis l'efface. La vraie base n'e
 
 Le jeu s'identifie avec `Authorization: Bearer <id>.<secret>`. Pour chaque partie, la réponse dit `accepted`, `duplicate` ou `refused`.
 
+## Examiner les scores suspects
+
+```powershell
+.\scripts\suspects.ps1                  # la liste, avec les raisons
+.\scripts\suspects.ps1 -Masquer <id>    # retirer un joueur du classement (-Remontrer pour annuler)
+.\scripts\suspects.ps1 -Valider <id>    # rien à signaler
+```
+
+Sont signalés : inscription à une planète élevée, refus répétés, trop d'ennemis par seconde, parties identiques, trop d'heures en un jour. Un signalement n'est pas une preuve et ne masque personne. Seuils : `anvil.suspicious-*` dans `application.properties`, à ajuster avec de vraies parties.
+
+Une planète est refusée si la précédente n'a pas été conquise. À l'inscription, et quand on rejoint de nouveau le classement, le jeu déclare la planète déjà atteinte : le service ne peut pas la vérifier, il la signale à partir de la planète 10.
+
 ## Administrer
 
-Définir `ANVIL_ADMIN_TOKEN` avant de lancer le service, puis joindre l'en-tête `X-Admin-Token`. Sans cette variable, ces routes répondent 404.
+`start.ps1` crée une clé dans `%LOCALAPPDATA%\AnvilLeaderboard`, hors du dépôt. Joindre l'en-tête `X-Admin-Token`. Sans la variable `ANVIL_ADMIN_TOKEN`, ces routes répondent 404.
 
 | Route | Rôle |
 |---|---|
 | `GET /admin/players?pseudo=` | trouver l'identifiant d'un joueur |
 | `POST /admin/players/{id}/hide` | le masquer (`?hidden=false` pour le remontrer) |
+| `GET /admin/suspects` | les joueurs à examiner |
+| `POST /admin/players/{id}/review` | marquer comme examiné |
 | `POST /admin/rebuild` | recalculer tous les totaux |
 
 ## Régler

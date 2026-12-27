@@ -18,7 +18,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/v1")
 public class ApiController {
-    public record PseudoBody(String pseudo) {
+    public record PseudoBody(String pseudo, Integer startPlanet) {
     }
 
     public record RunsBody(String gameVersion, List<RunService.Run> runs) {
@@ -40,13 +40,13 @@ public class ApiController {
     @PostMapping("/players")
     @ResponseStatus(HttpStatus.CREATED)
     public PlayerService.Credentials register(@RequestBody PseudoBody body) {
-        return players.register(body.pseudo());
+        return players.register(body.pseudo(), body.startPlanet());
     }
 
     @PatchMapping("/players/me")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void rename(@RequestHeader(name = "Authorization", required = false) String auth, @RequestBody PseudoBody body) {
-        players.rename(players.authenticate(auth), body.pseudo());
+        players.rename(players.authenticate(auth), body.pseudo(), body.startPlanet());
         leaderboards.clearCache();
     }
 

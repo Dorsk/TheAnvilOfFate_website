@@ -57,7 +57,7 @@ public class RunService {
         for (Run run : runs) {
             String refusal = refusal(run);
             if (refusal != null) {
-                results.add(new Result(run.id(), "refused", refusal));
+                results.add(refuse(player, run, refusal, now));
                 continue;
             }
             if (db.sql("select count(*) from runs where id = ?").param(run.id()).query(Integer.class).single() > 0) {
@@ -70,7 +70,11 @@ public class RunService {
                     .params(player, Timestamp.from(started.plus(TOLERANCE)), Timestamp.from(ended.minus(TOLERANCE)))
                     .query(Integer.class).single() > 0;
             if (overlaps) {
-                results.add(new Result(run.id(), "refused", "chevauche une autre partie"));
+                results.add(refuse(player, run, "chevauche une autre partie", now));
+                continue;
+            }
+            if (!isPlanetOpen(player, run.planet())) {
+                results.add(refuse(player, run, "planète précédente non conquise", now));
                 continue;
             }
             Instant counted = run.ageSeconds() > settings.lateHours() * 3600L ? now : ended;
@@ -89,6 +93,23 @@ public class RunService {
         }
         touched.forEach(slot -> refresh(player, slot.period(), slot.start()));
         return results;
+    }
+
+    /** Garde le motif : des refus répétés signalent un joueur à examiner. */
+    private Result refuse(UUID player, Run run, String reason, Instant now) {
+        db.sql("""
+                insert into refusals (player_id, reason, count, last_at) values (?, ?, 1, ?)
+                on conflict (player_id, reason) do update set count = refusals.count + 1, last_at = excluded.last_at""")
+                .params(player, reason, Timestamp.from(now)).update();
+        return new Result(run.id(), "refused", reason);
+    }
+
+    /** Planète déclarée à l'inscription ou avant, sinon la précédente doit avoir été prise dans une partie reçue. */
+    private boolean isPlanetOpen(UUID player, int planet) {
+        return db.sql("""
+                select p.start_planet is null or :planet <= greatest(p.start_planet,
+                    1 + coalesce((select max(planet) from runs where player_id = p.id and planet_taken), 0))
+                from players p where p.id = :id""").param("planet", planet).param("id", player).query(Boolean.class).single();
     }
 
     /** Motif de refus, ou null si la partie est possible. */
