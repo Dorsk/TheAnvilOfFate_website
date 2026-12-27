@@ -9,7 +9,7 @@ import { TKey } from '../../i18n/fr';
   styles: [`.list{display:grid;gap:24px}article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:center;border-left:4px solid var(--accent)}img{display:block;width:100%;height:auto;border-radius:8px}h2{font-size:26px!important}.wip{color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:13px}@media (max-width:760px){article{grid-template-columns:1fr;gap:12px}}`],
   template: `
     <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
+      <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'territories.title' | t }}</h1>
       <p class="lede">{{ 'territories.lede' | t }}</p>
     </header>

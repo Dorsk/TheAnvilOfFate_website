@@ -55,7 +55,7 @@ const STAT_ICONS: Record<string, string> = {
   imports: [TPipe],
   template: `
     <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
+      <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'forge.title' | t }}</h1>
       <p class="lede">{{ 'forge.lede' | t }} {{ 'forge.hint' | t }}</p>
     </header>

@@ -1,6 +1,48 @@
 [
  {
   "version": "Non publié",
+  "title": "Le jeu s'appelle « Anvil of Fate » (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le jeu prend le nom « Anvil of Fate » : accueil, conquête, crédits et fenêtre Windows, dans les dix langues.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Crédits illustrés (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Paramètres &gt; Crédits : l&#39;illustration officielle du jeu occupe tout l&#39;écran, avec les crédits par-dessus. Même rendu depuis l&#39;accueil et depuis la pause.</li>\n<li>Les crédits citent le créateur, Julien &quot;DORSK&quot; Moura, l&#39;assistance IA, les créations originales du projet et la mention légale d&#39;Unreal Engine.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Statistiques anonymes (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Le jeu envoie des statistiques anonymes (parties, progression, achats, langue, matériel et réglages graphiques) pour aider à l&#39;améliorer. Ni nom, ni pseudo, ni adresse e-mail.</li>\n<li>Paramètres &gt; Gameplay : case « Partager les statistiques anonymes », cochée par défaut.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouvel écran de défaite (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>La défaite et l&#39;abandon ont un écran dans le style du choix au portail : portrait du conquérant, route de la sortie, Or, ennemis tués, armes avec leurs dégâts, supports, temps survécu et niveau atteint.</li>\n<li>Une seule action y est proposée : revenir au menu principal (clic, Entrée ou Échap ; A ou B à la manette). « Choisir un territoire » et « Quitter » n&#39;y sont plus.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Déplacements plus rapides (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Tout le monde se déplace 40 % plus vite : conquérants (marche et sprint), monstres, boss et drones collecteurs.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Tourbillon bleu et rouge (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le tourbillon de l&#39;Épée longue et des Lames tempête a un nouvel effet : une épée laisse une grande traînée bleue, l&#39;autre une rouge. Les deux couleurs se mêlent et s&#39;inversent de temps en temps.</li>\n<li>Des coups secondaires, de hauteurs et de largeurs variées, entourent le personnage, avec des éclats à la pointe des épées et des particules dorées. La portée et les dégâts ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Panneau de sauvegarde de l'accueil (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Accueil : le panneau de la sauvegarde reprend le fond transparent à fin liseré d&#39;or du menu des langues.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Classement en ligne : contre la triche (27/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Modifier un fichier <code>.ini</code> ne change plus l&#39;équilibrage du jeu publié. Les réglages graphiques restent modifiables.</li>\n<li>Classement en ligne : une planète ne compte que si la précédente a été conquise.</li>\n</ul>\n"

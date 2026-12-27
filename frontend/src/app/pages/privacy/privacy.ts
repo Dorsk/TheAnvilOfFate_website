@@ -7,7 +7,7 @@ import { TPipe } from '../../i18n/i18n';
   imports: [TPipe],
   template: `
     <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
+      <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'privacy.title' | t }}</h1>
       <p class="lede">{{ 'privacy.lede' | t }}</p>
     </header>

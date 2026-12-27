@@ -9,7 +9,7 @@ import { Features } from '../../shared/features';
   styles: [`.hero{padding:28px 20px 40px;text-align:center}.hero h1{margin:0 0 22px}.hero h1 img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}.hero .lede{margin:0 auto}h2.sec{text-align:center;font:600 26px var(--f-display);margin:0 0 20px}aof-features{margin-top:56px}.grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}`],
   template: `
     <section class="hero wrap">
-      <h1><img src="images/brand/artwork.webp" width="1672" height="941" fetchpriority="high" alt="The Anvil of Fate" /></h1>
+      <h1><img src="images/brand/artwork.webp" width="1672" height="941" fetchpriority="high" alt="Anvil of Fate" /></h1>
       <p class="eyebrow">{{ 'home.eyebrow' | t }}</p>
       <p class="lede">{{ 'home.lede' | t }}</p>
     </section>

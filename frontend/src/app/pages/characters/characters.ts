@@ -8,7 +8,7 @@ import { GameDataService } from '../../data/game-data';
   styles: [`.card{border-top:3px solid var(--accent)}.portrait{display:block;width:100%;height:340px;object-fit:contain;background:radial-gradient(ellipse at 50% 85%,color-mix(in srgb,var(--accent) 28%,transparent),transparent 65%)}.colors{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0}.colors li{display:flex;align-items:center;gap:8px}.swatch{width:22px;height:22px;border-radius:50%;border:1px solid var(--ink-faint)}dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}dt{color:var(--ink-faint)}dd{margin:0}`],
   template: `
     <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
+      <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'characters.title' | t }}</h1>
       <p class="lede">{{ 'characters.lede' | t }}</p>
     </header>

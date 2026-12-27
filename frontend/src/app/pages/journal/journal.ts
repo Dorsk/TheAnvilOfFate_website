@@ -9,7 +9,7 @@ import { GameDataService } from '../../data/game-data';
   encapsulation: ViewEncapsulation.None,
   template: `
     <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
+      <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'journal.title' | t }}</h1>
       <p class="lede">{{ 'journal.lede' | t }}</p>
     </header>

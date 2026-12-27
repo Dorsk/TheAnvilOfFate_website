@@ -8,7 +8,7 @@ import { SHOTS, STILLS } from '../../shared/shots';
   imports: [TPipe, LazyVideo],
   template: `
     <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
+      <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'media.title' | t }}</h1>
       <p class="lede">{{ 'media.lede' | t }}</p>
     </header>

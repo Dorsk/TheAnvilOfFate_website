@@ -2,7 +2,7 @@
 
 <header class="site-header" [class.open]="menuOpen()">
   <div class="bar">
-    <a class="brand" [routerLink]="['/', i18n.lang()]" aria-label="The Anvil of Fate"><img src="images/brand/logo-96.webp" width="32" height="32" alt="" /><span>THE ANVIL <b>OF FATE</b></span></a>
+    <a class="brand" [routerLink]="['/', i18n.lang()]" aria-label="Anvil of Fate"><img src="images/brand/logo-96.webp" width="32" height="32" alt="" /><span>ANVIL <b>OF FATE</b></span></a>
 
     <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
       @for (link of links; track link.path) {
@@ -44,7 +44,7 @@
 <footer class="site-footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" [routerLink]="['/', i18n.lang()]"><img src="images/brand/logo-96.webp" width="32" height="32" alt="" /><span>THE ANVIL <b>OF FATE</b></span></a>
+      <a class="brand" [routerLink]="['/', i18n.lang()]"><img src="images/brand/logo-96.webp" width="32" height="32" alt="" /><span>ANVIL <b>OF FATE</b></span></a>
       <p>{{ 'footer.tagline' | t }}</p>
       <p class="pill"><span class="dot"></span>{{ 'footer.status' | t }}</p>
     </div>

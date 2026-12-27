@@ -12,7 +12,7 @@
   <groupId>com.anviloffate</groupId>
   <artifactId>leaderboard</artifactId>
   <version>0.1.0</version>
-  <description>Classement en ligne de The Anvil of Fate</description>
+  <description>Classement en ligne de Anvil of Fate</description>
 
   <properties>
     <java.version>25</java.version>
