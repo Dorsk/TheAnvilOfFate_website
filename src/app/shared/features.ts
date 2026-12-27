@@ -16,7 +16,7 @@ import { SHOTS } from './shots';
           <h3>{{ shot.title | t }}</h3>
           <p>{{ shot.text | t }}</p>
           @if ($first && downloadUrl()) {
-            <a class="btn primary download" [href]="downloadUrl()" target="_blank" rel="noopener">{{ 'home.download' | t }}</a>
+            <a class="btn primary download" [href]="downloadUrl()" target="_blank" rel="noopener">{{ 'home.download' | t }}<small>{{ 'home.downloadDate' | t }}</small></a>
           }
         </div>
       </article>
@@ -29,7 +29,8 @@ import { SHOTS } from './shots';
     video { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background: var(--hull); }
     h3 { margin: 0 0 8px; font: 600 24px var(--f-display); }
     p { margin: 0; color: var(--ink-dim); font-size: 18px; }
-    .download { margin-top: 22px; font-size: 18px; padding: 14px 28px; }
+    .download { margin-top: 22px; font-size: 18px; padding: 14px 28px; text-align: center; }
+    .download small { display: block; font-size: 13px; font-weight: 400; opacity: .85; }
     @media (max-width: 800px) {
       .feature, .feature:nth-child(even) { grid-template-columns: 1fr; gap: 12px; }
       .feature:nth-child(even) video { order: 0; }
