@@ -5,6 +5,8 @@
 | `frontend/` | le site (Angular), publié sur GitHub Pages à chaque push sur `main` |
 | `backend/` | le service du classement en ligne (Spring Boot), voir son [README](backend/README.md) |
 
+Tout lancer en local (base, service et site) : `.\lancer-local.ps1`. Il crée la base au premier lancement et ouvre le Hall of Fame.
+
 La suite concerne le site. Lancer les commandes et lire les chemins depuis `frontend/`.
 
 Squelette Angular 22 (composants autonomes, signaux), en français et en anglais, prévu pour GitHub Pages.

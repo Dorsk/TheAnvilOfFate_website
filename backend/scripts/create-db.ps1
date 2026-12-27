@@ -9,8 +9,12 @@ param([string]$PgBin = "C:\Program Files\PostgreSQL\19\bin", [string]$Admin = "p
 
 $ErrorActionPreference = "Stop"
 if (-not (Test-Path "$PgBin\psql.exe")) { throw "PostgreSQL introuvable. Passez -PgBin 'C:\...\bin'." }
-$Secure = Read-Host "Nouveau mot de passe de l'utilisateur anvil" -AsSecureString
-$env:ANVIL_NEW_PASSWORD = [Net.NetworkCredential]::new("", $Secure).Password
+if ($env:ANVIL_DB_PASSWORD) {
+    $env:ANVIL_NEW_PASSWORD = $env:ANVIL_DB_PASSWORD
+} else {
+    $Secure = Read-Host "Nouveau mot de passe de l'utilisateur anvil" -AsSecureString
+    $env:ANVIL_NEW_PASSWORD = [Net.NetworkCredential]::new("", $Secure).Password
+}
 if (-not $env:ANVIL_NEW_PASSWORD) { throw "Mot de passe vide." }
 Write-Host "PostgreSQL demande maintenant le mot de passe de $Admin."
 $Sql = @'

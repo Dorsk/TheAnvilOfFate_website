@@ -3,92 +3,104 @@ import { toObservable, toSignal } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { catchError, map, of, startWith, switchMap } from 'rxjs';
 import { BOARDS, Board, LeaderboardRow, LeaderboardService, PERIODS, Period } from '../../data/leaderboard';
-import { I18n, NumPipe, TPipe } from '../../i18n/i18n';
+import { I18n, TPipe } from '../../i18n/i18n';
 
 interface State { kind: 'loading' | 'error' | 'ready'; rows: LeaderboardRow[]; }
 
-/** Classements en ligne, lus sur le service du dossier backend/. */
+type Unit = 'leaderboard.planetOne' | 'leaderboard.planetMany' | 'leaderboard.killOne' | 'leaderboard.killMany' | 'leaderboard.championOne' | 'leaderboard.championMany';
+
+/** Hall of Fame : les mêmes tableaux que dans le jeu, lus sur le service du dossier backend/. */
 @Component({
   selector: 'aof-leaderboard',
-  imports: [TPipe, NumPipe, RouterLink],
+  imports: [TPipe, RouterLink],
   styles: `
-    .choices { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-    .choices button { padding: 8px 16px; border: 1px solid var(--rule); border-radius: 999px; background: var(--hull); color: var(--ink-dim); font: inherit; cursor: pointer; }
-    .choices button[aria-pressed='true'] { border-color: var(--ember); color: var(--ink); }
-    .table { overflow-x: auto; margin: 20px 0; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { padding: 12px 10px; border-bottom: 1px solid var(--rule); text-align: left; }
-    th { color: var(--ink-dim); font-weight: 500; }
-    td.player { overflow-wrap: anywhere; }
-    .number { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-    tr.podium td:first-child { color: var(--ember); font-weight: 700; }
+    :host { --gold: #f5cf7a; --gold-dim: #a8905f; --serif: "Cinzel", "Trajan Pro", Georgia, serif; display: block; }
+    header { padding: 48px 20px 8px; text-align: center; }
+    h1 { margin: 0; color: var(--gold); font: 700 clamp(34px, 7vw, 62px)/1.1 var(--serif); }
+    .lede { margin: 14px auto 0; }
+    .rule { display: flex; align-items: center; gap: 12px; max-width: 420px; margin: 12px auto 0; color: var(--gold); }
+    .rule::before, .rule::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+    .rule::after { transform: scaleX(-1); }
+    .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin-top: 20px; }
+    .tabs button { padding: 8px 10px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--gold-dim); font: 600 19px var(--serif); letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
+    .tabs.boards button { font-size: 16px; font-weight: 400; }
+    .tabs button:hover { color: var(--ink); }
+    .tabs button[aria-pressed='true'] { border-color: var(--gold); color: var(--gold); }
+    .tabs button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .board { max-width: 980px; min-height: 300px; margin: 18px auto; }
+    .state { padding: 80px 0; color: var(--gold-dim); font-size: 19px; font-style: italic; text-align: center; }
+    .hint { text-align: center; }
+    table { width: 100%; border-collapse: collapse; font-family: var(--serif); }
+    tbody tr { --tone: var(--gold-dim); border-bottom: 1px solid #f5cf7a2b; }
+    tbody tr.top1 { --tone: var(--gold); }
+    tbody tr.top2 { --tone: #dfe3e8; }
+    tbody tr.top3 { --tone: #c98048; }
+    td { padding: 10px 8px; }
+    .rank { width: 56px; color: var(--tone); font-size: 21px; font-weight: 700; text-align: center; }
+    .top1 .rank, .top2 .rank, .top3 .rank { font-size: 27px; }
+    .player { display: flex; align-items: center; gap: 14px; font-size: 20px; overflow-wrap: anywhere; }
+    .initial { flex: none; width: 40px; height: 40px; border: 1px solid var(--tone); border-radius: 50%; background: #120d08; color: var(--tone); font-weight: 700; line-height: 38px; text-align: center; }
+    .score { color: var(--tone); font-size: 19px; font-weight: 700; text-align: right; }
+    .time { width: 130px; color: var(--gold-dim); text-align: right; white-space: nowrap; }
+    .hidden-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    @media (max-width: 640px) {
+      .tabs { gap: 2px 8px; }
+      .tabs button { font-size: 15px; }
+      .tabs.boards button { font-size: 14px; }
+      td { padding: 9px 4px; }
+      .rank { width: 34px; }
+      .initial { display: none; }
+      .player, .score { font-size: 16px; }
+      .time { width: auto; font-size: 13px; }
+    }
   `,
   template: `
-    <header class="wrap page-head">
-      <p class="eyebrow">The Anvil of Fate</p>
-      <h1 class="page-title">{{ 'leaderboard.title' | t }}</h1>
+    <header class="wrap">
+      <h1>{{ 'leaderboard.title' | t }}</h1>
+      <div class="rule" aria-hidden="true">◆</div>
       <p class="lede">{{ 'leaderboard.lede' | t }}</p>
     </header>
     <div class="wrap">
-      <div class="choices" role="group" [attr.aria-label]="'leaderboard.period' | t">
+      <div class="tabs" role="group" [attr.aria-label]="'leaderboard.period' | t">
         @for (p of periods; track p) {
           <button type="button" [attr.aria-pressed]="p === period()" (click)="period.set(p)">{{ periodKeys[p] | t }}</button>
         }
       </div>
-      <div class="choices" role="group" [attr.aria-label]="'leaderboard.board' | t">
+      <div class="tabs boards" role="group" [attr.aria-label]="'leaderboard.board' | t">
         @for (b of boards; track b) {
           <button type="button" [attr.aria-pressed]="b === board()" (click)="board.set(b)">{{ boardKeys[b] | t }}</button>
         }
       </div>
-      <p class="muted">{{ ruleKeys[board()] | t }}</p>
 
-      <div aria-live="polite">
+      <div class="board" aria-live="polite">
         @let current = state();
-        @if (current.kind === 'loading') { <p class="muted">{{ 'common.loading' | t }}</p> }
-        @else if (current.kind === 'error') { <p class="muted">{{ 'leaderboard.offline' | t }}</p> }
-        @else if (current.rows.length === 0) { <p class="muted">{{ 'leaderboard.empty' | t }}</p> }
+        @if (current.kind === 'loading') { <p class="state">{{ 'common.loading' | t }}</p> }
+        @else if (current.kind === 'error') { <p class="state">{{ 'leaderboard.offline' | t }}</p> }
+        @else if (current.rows.length === 0) { <p class="state">{{ 'leaderboard.empty' | t }}</p> }
         @else {
-          <div class="table">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">{{ 'leaderboard.rank' | t }}</th>
-                  <th scope="col">{{ 'leaderboard.player' | t }}</th>
-                  @switch (board()) {
-                    @case ('planets') { <th scope="col" class="number">{{ 'leaderboard.planets' | t }}</th> }
-                    @case ('kills') { <th scope="col" class="number">{{ 'leaderboard.kills' | t }}</th> }
-                    @case ('gold') { <th scope="col" class="number">{{ 'leaderboard.gold' | t }}</th> }
-                    @case ('champions') {
-                      <th scope="col" class="number">{{ 'leaderboard.bestPlanet' | t }}</th>
-                      <th scope="col" class="number">{{ 'leaderboard.champions' | t }}</th>
-                    }
-                  }
-                  <th scope="col" class="number">{{ 'leaderboard.time' | t }}</th>
+          <table>
+            <thead class="hidden-head">
+              <tr>
+                <th scope="col">{{ 'leaderboard.rank' | t }}</th>
+                <th scope="col">{{ 'leaderboard.player' | t }}</th>
+                <th scope="col">{{ boardKeys[board()] | t }}</th>
+                <th scope="col">{{ 'leaderboard.time' | t }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of current.rows; track row.rank) {
+                <tr [class]="'top' + row.rank">
+                  <td class="rank">{{ row.rank }}</td>
+                  <td><div class="player"><span class="initial" aria-hidden="true">{{ initial(row.pseudo) }}</span>{{ row.pseudo }}</div></td>
+                  <td class="score">{{ score(row) }}</td>
+                  <td class="time">{{ time(row.seconds) }}</td>
                 </tr>
-              </thead>
-              <tbody>
-                @for (row of current.rows; track row.rank) {
-                  <tr [class.podium]="row.rank <= 3">
-                    <td>{{ row.rank }}</td>
-                    <td class="player">{{ row.pseudo }}</td>
-                    @switch (board()) {
-                      @case ('planets') { <td class="number">{{ row.planets | num }}</td> }
-                      @case ('kills') { <td class="number">{{ row.kills | num }}</td> }
-                      @case ('gold') { <td class="number">{{ row.gold | num }}</td> }
-                      @case ('champions') {
-                        <td class="number">{{ row.bestPlanet | num }}</td>
-                        <td class="number">{{ row.characters.length }}</td>
-                      }
-                    }
-                    <td class="number">{{ time(row.seconds) }}</td>
-                  </tr>
-                }
-              </tbody>
-            </table>
-          </div>
+              }
+            </tbody>
+          </table>
         }
       </div>
-      <p class="muted">{{ 'leaderboard.utc' | t }} <a [routerLink]="['/', i18n.lang(), 'privacy']">{{ 'privacy.title' | t }}</a></p>
+      <p class="muted hint">{{ ruleKeys[board()] | t }}<br>{{ 'leaderboard.utc' | t }} <a [routerLink]="['/', i18n.lang(), 'privacy']">{{ 'privacy.title' | t }}</a></p>
     </div>`,
 })
 export class LeaderboardPage {
@@ -116,6 +128,22 @@ export class LeaderboardPage {
     ),
     { initialValue: { kind: 'loading', rows: [] } as State },
   );
+
+  /** Résultat de la ligne, avec son unité, comme dans le jeu. */
+  protected score(row: LeaderboardRow): string {
+    const unit = (count: number, one: Unit, many: Unit) => `${this.i18n.num(count)} ${this.i18n.t(count === 1 ? one : many)}`;
+    switch (this.board()) {
+      case 'planets': return unit(row.planets, 'leaderboard.planetOne', 'leaderboard.planetMany');
+      case 'kills': return unit(row.kills, 'leaderboard.killOne', 'leaderboard.killMany');
+      case 'gold': return `${this.i18n.num(row.gold)} ${this.i18n.t('leaderboard.goldUnit')}`;
+      case 'champions': return `${this.i18n.t('leaderboard.planetNumber')} ${this.i18n.num(row.bestPlanet)} · `
+        + unit(row.characters.length, 'leaderboard.championOne', 'leaderboard.championMany');
+    }
+  }
+
+  protected initial(pseudo: string): string {
+    return (Array.from(pseudo)[0] ?? '').toUpperCase();
+  }
 
   protected time(seconds: number): string {
     const minutes = Math.floor(seconds / 60);

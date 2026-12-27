@@ -6,6 +6,8 @@ Pour l'instant, tout reste sur ce PC : le service n'écoute que sur `127.0.0.1`.
 
 ## Démarrer
 
+Le plus simple : `.\lancer-local.ps1` à la racine du dépôt lance aussi le site. Pour le service seul :
+
 Depuis `backend/`, avec Java 25, Maven et PostgreSQL 19 installés :
 
 ```powershell
