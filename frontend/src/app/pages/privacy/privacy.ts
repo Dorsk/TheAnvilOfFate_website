@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { TPipe } from '../../i18n/i18n';
 
-/** Données du classement en ligne. Texte à faire valider avant toute mise en ligne. */
+/** Données du classement en ligne et statistiques du jeu (docs/APTABASE.md dans le dépôt du jeu). */
 @Component({
   selector: 'aof-privacy',
   imports: [TPipe],
@@ -24,5 +24,6 @@ export class PrivacyPage {
     { title: 'privacy.public', text: 'privacy.publicText' },
     { title: 'privacy.keep', text: 'privacy.keepText' },
     { title: 'privacy.address', text: 'privacy.addressText' },
+    { title: 'privacy.stats', text: 'privacy.statsText' },
   ] as const;
 }
