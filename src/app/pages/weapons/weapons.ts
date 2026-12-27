@@ -6,7 +6,7 @@ import { GameDataService, Weapon } from '../../data/game-data';
 const LOOKS: Record<string, [string, string]> = {
   'Blaster': ['🔫', '#4fd8ff'], 'Lance laser': ['🔦', '#ff4fa3'], 'Canon plasma': ['🟣', '#b06bff'], 'Arc électrique': ['⚡', '#4f8dff'],
   'Épée longue': ['🗡️', '#c9d6e8'], 'Anneau thermique': ['⭕', '#ff7a2a'], 'Disques orbitaux': ['💿', '#ff5fd2'], 'Pic de glace': ['❄️', '#8fe9ff'],
-  'Boule de feu': ['🔥', '#ff5a1f'], 'Tourelle à flammes': ['🗼', '#ff9d2a'], 'Arc perforant': ['🏹', '#7be35b'], 'Marteau sismique': ['🔨', '#d9a05b'],
+  'Boule de feu': ['🔥', '#ff5a1f'], 'Tourelle à flammes': ['🗼', '#ff9d2a'], 'Flèche perforante': ['🏹', '#7be35b'], 'Marteau sismique': ['🔨', '#d9a05b'],
   'Gantelets à piston': ['🥊', '#ff4d4d'], 'Dagues de phase': ['🔪', '#a98bff'], 'Harpon gravitationnel': ['🔱', '#35d0c0'],
   'Javelots de jade': ['🐍', '#38d68a'], 'Lame sombre': ['🌑', '#8a4dff'], 'Nova cryogénique': ['🧊', '#63c8ff'], 'Grenade gravitique': ['💣', '#e05bff'],
 };

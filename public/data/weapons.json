@@ -241,8 +241,8 @@
  },
  {
   "name": {
-   "fr": "Arc perforant",
-   "en": "Piercing Bow"
+   "fr": "Flèche perforante",
+   "en": "Piercing Arrow"
   },
   "owner": {
    "fr": "Archer",
@@ -255,8 +255,8 @@
   },
   "supportPrice": 200,
   "evolution": {
-   "fr": "Arc aux mille rebonds",
-   "en": "Bow of a Thousand Bounces"
+   "fr": "Flèche aux mille rebonds",
+   "en": "Arrow of a Thousand Bounces"
   },
   "effect": {
    "fr": "Traverse tout et ricoche sur les bords de l'écran",
