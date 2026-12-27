@@ -47,3 +47,5 @@ a { color: var(--cyan); }
 .muted { color: var(--ink-faint); }
 .journal-body h3 { color: var(--ember-2); font-size: 17px; }
 .journal-body li { margin: 3px 0; color: var(--ink-dim); }
+/* Accueil : le menu laisse deviner l'illustration de fond. */
+.site-header:has(~ #contenu aof-home) { background: #07090d99; border-bottom-color: #262f3f66; }
