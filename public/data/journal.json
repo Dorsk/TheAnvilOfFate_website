@@ -1,6 +1,138 @@
 [
  {
   "version": "Non publié",
+  "title": "Équipement gardé au portail et Péril (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Franchir le portail conserve tout : armes, évolutions, supports, raretés, niveau et expérience. Les relances et bannissements déjà utilisés le restent.</li>\n<li>Chaque portail franchi monte le Péril : ennemis plus résistants et plus dangereux, vagues plus avancées, davantage de monstres spéciaux, mais 15 % d&#39;Or en plus.</li>\n<li>Un support s&#39;arrête au niveau 8.</li>\n<li>Mourir ou quitter fait perdre l&#39;équipement. Les territoires conquis restent acquis. « Choisir un territoire » remplace « Rejouer ».</li>\n<li>Seuls les niveaux gagnés sur le territoire rapportent de l&#39;Or.</li>\n<li>Menu Tab : un support montre ses 8 niveaux.</li>\n</ul>\n<p><strong>Ajouté</strong></p>\n<ul>\n<li>Menu pause : « Quitter la partie », avec confirmation. Le territoire en cours rapporte l&#39;Or déjà mérité.</li>\n<li>Après une conquête, retour possible au menu sans perdre le territoire ni son Or.</li>\n<li>Récapitulatif de fin : territoires joués, résultat, Or de chacun, butin et total.</li>\n<li>Devant le portail, un écran montre la route de la planète, l&#39;Or et les ennemis tués pendant la sortie (normaux, spéciaux, rares), le conquérant et son équipement. « Continuer » garde tout, « Rentrer » ramène au menu avec l&#39;Or gagné, « Rester ici » referme l&#39;écran.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Effets d'attaque réalistes, deuxième lot (27/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Rayon prismatique : grand cristal à facettes irisées, rayon blanc entrant, rayons colorés qui descendent sur les créatures, étincelles à l&#39;impact.</li>\n<li>Canon plasma : noyau dans une coque veinée d&#39;arcs, lueur sur le sable.</li>\n<li>Nova cryogénique et Pic de glace : lames et pic de glace fissurée et givrée, brume, ligne de givre.</li>\n<li>Arc aux mille rebonds : flèche de jade dont le trajet reste tracé, avec une gerbe à chaque ricochet.</li>\n<li>Matières de glace et de rayon enrichies (aussi visibles sur le Zéro absolu et la Comète). Dégâts, zones et trajectoires inchangés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Effets d'attaque réalistes (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Le Météore est une vraie roche à veines de lave qui tombe de 50 m, suivie de flammes et de fumée noire. Le sol brûle à l&#39;impact.</li>\n<li>La Singularité devient un trou noir à bras fibreux et se voit dès le départ du tir.</li>\n<li>Les Gantelets soulèvent trois voûtes d&#39;air ambré, du sable et un jet de vapeur. Le Poing du colosse est un gantelet de laiton qui se plante au sol avant de se dissoudre.</li>\n<li>Boule de feu, Anneau thermique, Couronne solaire, Tourelle et Forge solaire brûlent avec de vraies flammes. Le Soleil artificiel a une surface de plasma et une couronne bleutée.</li>\n<li>L&#39;Éclipse trace un anneau noir à liseré bleu, l&#39;Essaim de scies des lames dentées et incandescentes, le Zéro absolu une couronne de givre et de cristaux.</li>\n<li>La Comète boréale lance de vrais éclats de glace. Dagues, Grenade gravitique et Harpon sont redessinés.</li>\n</ul>\n<p>Technique : <code>AAttackFxActor</code> crée ses couches à la demande et utilise les matériaux de <code>build_attack_fx.py</code> et les modèles de <code>make_meteor.py</code>, <code>make_colossus_fist.py</code> et <code>make_fx_props.py</code>. Dégâts, zones, cadences et trajectoires inchangés.</p>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Coups du Catcheur et du Pilleur (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Les effets tenus en main (Dagues, Gantelets, traînée de Dark, rayon prismatique, chaîne du harpon, serpents de jade) s’affichent plus haut, à 2,50 m, à hauteur des mains. Trajectoires et zones touchées inchangées.</li>\n<li>Le Catcheur arme son poing et frappe ; le Pilleur plante une dague devant et l’autre derrière. Le corps se tourne vers la cible, à l’arrêt comme en course.</li>\n</ul>\n<p>Technique : <code>punch_anim.py</code> écrit les quatre animations et met à jour le catalogue ; <code>FireSignatureMelee</code> déclenche le geste. Le double de la Danse des mirages l’utilise aussi. Dégâts, zones et cadences inchangés.</p>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Départ de tir (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Le Blaster et le Canon rotatif produisent un bref éclair ambré accompagné d’une bouffée de fumée. Les salves multiples gardent un seul éclair.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Évolutions des attaques (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Au troisième coup des Poings du colosse, un poing spectral s’abat et une onde circulaire matérialise la portée du choc.</li>\n<li>Le Serpent de jade accompagne chaque javelot d’une traînée ondulante. Les mâchoires s’ouvrent au retour.</li>\n<li>Le Météore laisse un cratère incandescent temporaire. La Singularité enroule quatre spirales et des débris autour d’un noyau sombre avant de s’effondrer.</li>\n<li>Les marques au sol et les débris sont visuels. Ils ne prolongent pas les dégâts et ne déplacent aucune cible.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Effets des tirs et de la gravité (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Le Rayon prismatique sépare ses tirs en faisceaux cyan, or pâle et magenta. Chaque faisceau suit son projectile jusqu’à l’impact ou la fin du trajet.</li>\n<li>La chaîne violette du Harpon gravitationnel apparaît dès le départ. Un anneau révèle la zone de regroupement des ennemis.</li>\n<li>La Grenade gravitique suit une courbe visuelle vers un repère de visée. Les anneaux convergent sur le point réellement touché avant le dernier éclat. La trajectoire de collision reste inchangée.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Effets de mêlée (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Les Dagues de phase dessinent deux croissants violets opposés, y compris au point de départ du Flash.</li>\n<li>La Danse des mirages laisse une copie violette du conquérant. Elle se tourne vers sa cible, frappe et se dissipe. Un nouveau mouvement la replace sans relancer sa cadence.</li>\n<li>Les Gantelets à piston projettent trois fronts ambrés. Après le Saut écrasant, ils restent dans le couloir du coup renforcé.</li>\n<li>Les dégâts et leur instant d’application restent inchangés. Les effets utilisent les acteurs recyclés, les bandes de la Lame sombre et le système de particules existant.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Jardin de la Cité aztèque (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les sept jardins flottants du lac, les deux fontaines au serpent et les massifs de fougères du parvis ont leur modèle, d&#39;après les images du propriétaire.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Palmiers du parvis aztèque (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les palmiers au bord des canaux du parvis sont ceux de la Baie des Pirates. Ceux de la jungle ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Rambardes-serpents de la Cité aztèque (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les rambardes en serpent des escaliers sont refaites : têtes à écailles de pierre, crocs, collerette de plumes turquoise et rouges, socle à grecques, corps écaillé à crinière de plumes et borne sculptée portant le brasero en haut.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Danse des mirages avec tous les mouvements (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Danse des mirages, l&#39;évolution des Dagues de phase : le Dash, le Pas de côté et le Saut écrasant laissent aussi un double qui attaque pendant 3 secondes, et plus seulement le Flash.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Neuf conquérants refaits (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li><p>Paramètres &gt; Graphismes : deux curseurs, « Intensité des couleurs » (50 à 150 %) et « Luminosité » (70 à 130 %). Ils agissent sur le menu et en partie, pas sur l&#39;interface.</p>\n</li>\n<li><p>Menu : lumière de face plus douce, couleurs plus vives et contraste relevé. Les visages et les blancs ne sont plus délavés.</p>\n</li>\n<li><p>Nouvelle apparence pour l&#39;Éclaireuse, l&#39;Artificier, le Pilleur, la Lancière du lac, Dark, le Puisatier, le Catcheur, la Technomancienne et la Guerrière.</p>\n</li>\n<li><p>Leurs mains se referment vraiment sur leur arme. L&#39;Éclaireuse épaule son fusil, l&#39;Artificier tient son canon au flanc, la Technomancienne et la Lancière portent leur arme droite, avant-bras levé.</p>\n</li>\n<li><p>Capes, manteaux, tabards, nattes et queue de cheval bougent avec la course.</p>\n</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Évolutions de toutes les armes et supports à débloquer (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Sept évolutions : Forge solaire, Cœur de la montagne, Poings du colosse, Danse des mirages, Éclipse, Ancre du néant et Serpent de jade. Les dix-neuf armes ont désormais la leur.</li>\n<li>Écran Équipement : dix supports s&#39;achètent avec de l&#39;Or. La fiche d&#39;une arme indique le support de son évolution.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Sur une nouvelle sauvegarde, les supports payants ne sortent pas tant qu&#39;ils ne sont pas débloqués. Les sauvegardes existantes gardent tout.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouveau Hall of Fame et conquérants (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Hall of Fame : onglets « Vos conquérants », « Jour », « Semaine » et « Mois ». Le premier est un panthéon : les trois meilleurs en 3D sur leur socle, les autres en médaillons, avec leurs victoires, sorties, ennemis abattus, niveau, survie et planètes.</li>\n<li>Le menu « Équipage » s&#39;appelle désormais « Conquérants ».</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Les quatre derniers boss de territoire (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Plaine, le Gardien des rivières : fouet de queue, raz-de-marée qui ralentit, plongeon. Loin de l&#39;eau il se dessèche et encaisse davantage.</li>\n<li>Collines, le Gardien d&#39;écorce : charge, racines en file, brame. Une charge dans une falaise le sonne.</li>\n<li>Cité aztèque, le Serpent à plumes : piqué, plumes en éventail, anneau solaire à brèche. Briser un miroir pendant son piqué l&#39;abat.</li>\n<li>Désert, le Ver des sables : il s&#39;enfouit (intouchable) et surgit sous vos pieds, crache, balaie. Surgir sur un cristal amorcé le renverse.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le Roi hanté et le Forgeron de lave (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Le boss du Château, le Roi hanté (environ 7 m) : un spectre qui traverse les murs. Couloir de la Sentence (trois à mi-vie), Chaînes royales en croix, Cour d&#39;armures. Le lustre et les catapultes le rendent tangible et vulnérable.</li>\n<li>Le boss des Cols, le Forgeron de lave (environ 7,5 m) : coup d&#39;enclume suivi d&#39;une couronne de braises, coulée de lave qui reste au sol, pluie de scories. Trois cuves de trempe arrivent avec lui : en briser une près de lui le fige.</li>\n<li>Les deux boss s&#39;effondrent à leur mort. Ni le recul ni le harpon ne les déplacent.</li>\n<li>Une barre de vie portant le nom du boss s&#39;affiche en haut de l&#39;écran tant qu&#39;il vit (tous les territoires, Capitaine compris).</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Les éliminations et la vague sont désormais à droite du chrono.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "La Baie des Pirates et le Capitaine fantôme (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Septième territoire, la Baie des Pirates : une île de 600 × 520 m au couchant, avec ses épaves, son village, son phare, son fort et ses îlots au large.</li>\n<li>Son boss, le Capitaine fantôme, haut d&#39;environ 7,5 m : coup de sabre, salve de canons et appel de son équipage.</li>\n<li>À explorer sur l&#39;île : coffres d&#39;or, phare, bannière et canon du fort, carte au trésor et coffre maudit.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Conquérir une planète demande désormais sept territoires. Les planètes déjà conquises le restent.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Équilibrage de l'Or et des planètes (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les trois premiers personnages coûtent 100, 150 et 250 Or, puis 3 000, 4 500 et enfin 5 500 pour chacun des suivants.</li>\n<li>Les parties rapportent moins d&#39;Or, les premières conquêtes davantage (100 par territoire, 400 par planète), et la récompense monte moins vite d&#39;une planète à l&#39;autre (+5 %).</li>\n<li>Les ennemis gagnent 10 % de PV par planète, au lieu de 20 %.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Cartes de mouvement (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Trois cartes de niveau allongent le mouvement équipé : « Dash prolongé », « Flash lointain » et « Saut prolongé ». Le gain dépend de la rareté, et chaque carte se prend trois fois au plus. Seule la carte de votre mouvement peut sortir.</li>\n<li>Après trois cartes « Saut prolongé », le Saut écrasant peut évoluer. « Saut titanesque » saute 10 m plus loin. « Saut du prédateur » bondit sur l&#39;ennemi le plus proche. Une seule évolution par partie, et vous pouvez la refuser.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>La vitesse de recharge (carte « Refroidissement », Forge, bonus de personnage) accélère aussi le mouvement équipé, et plus seulement les sorts.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Slam devient Saut écrasant (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le mouvement « Slam » s&#39;appelle désormais « Saut écrasant » (« Leap Slam » en anglais), avec un nom dans chacune des dix langues. Son effet et les sauvegardes ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Le jeu en dix langues (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Tout le jeu existe en français, anglais, allemand, espagnol, polonais, portugais du Brésil, russe, chinois simplifié, japonais et coréen. Choisissez la langue dans le menu déroulant de l&#39;accueil ou dans Paramètres, onglet Gameplay. Le changement est immédiat, même en pleine partie.</li>\n<li>Au premier lancement, le jeu prend la langue de Windows, ou l&#39;anglais si elle n&#39;est pas proposée.</li>\n<li>Hors du français, les touches de déplacement par défaut sont WASD. Vos touches déjà enregistrées ne changent pas.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Les quantités s&#39;accordent : « +1 projectile », « +3 relances par partie ».</li>\n<li>La date de la dernière partie s&#39;écrit selon la langue.</li>\n<li>Un nom de touche long tient dans sa case, sous les sorts. Les noms longs de l&#39;équipement rétrécissent au lieu de déborder.</li>\n<li>Le panneau du portail reprend la police du jeu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Le Château, refait au soleil couchant (25/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Le château se voit enfin en grand : donjon, tours, toits d&#39;ardoise, meurtrières et murailles hautes derrière le jardin. De l&#39;autre côté, un village avec son église et ses moulins.</li>\n<li>Jardin à la française : haies taillées, buissons ronds, massifs de fleurs, lierre, lanternes allumées.</li>\n<li>Salles décorées : rosace et vitraux, tapis, bannières, portraits, poutres et lustres, sphère armillaire et livres volants à la bibliothèque.</li>\n<li>Lustres : tirez sur un treuil et le lustre du banquet écrase les ennemis dessous. Il vous épargne, puis remonte en une minute.</li>\n<li>Herses : un levier ferme la porte 12 secondes. La horde fait le tour, vos tirs passent.</li>\n<li>Fontaine royale : rend 30 % de votre vie quand vous êtes blessé, toutes les 90 secondes.</li>\n<li>Armures hantées : cinq des dix armures s&#39;animent à votre approche. Dures à battre, elles rapportent beaucoup d&#39;expérience.</li>\n<li>Cloche : toutes les deux minutes, elle annonce une salve de boulets du village. Quittez les cercles au sol, attirez-y la horde.</li>\n<li>Trésor royal : allumez les quatre braseros pour l&#39;ouvrir. Il donne un niveau et deux bonus.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Nouvelle image du Château sur l&#39;écran de choix du territoire.</li>\n</ul>\n"
