@@ -44,13 +44,13 @@ import { GameDataService } from '../../data/game-data';
 export class CharactersPage {
   protected readonly i18n = inject(I18n);
   protected readonly data = inject(GameDataService);
-  // Variantes de couleur, les mêmes pour tous les survivants (ProgressionSubsystem.cpp du jeu).
+  // Palette commune des variantes de couleur (ProgressionSubsystem.cpp du jeu).
   protected readonly skins = [
     { name: 'Origine', color: 'linear-gradient(135deg,#8a8f99,#e8e8e8)', cost: 0 },
-    { name: 'Écarlate', color: '#d91f1a', cost: 60 },
-    { name: 'Arctique', color: '#bfebff', cost: 60 },
-    { name: 'Jade', color: '#1ab373', cost: 90 },
-    { name: 'Ombre', color: '#14141f', cost: 120 },
-    { name: 'Or forgé', color: '#ffb82e', cost: 250 },
+    { name: 'Écarlate', color: '#b32c27', cost: 60 },
+    { name: 'Arctique', color: '#c4dded', cost: 60 },
+    { name: 'Jade', color: '#217c61', cost: 90 },
+    { name: 'Ombre', color: '#30303f', cost: 120 },
+    { name: 'Or forgé', color: '#c49535', cost: 250 },
   ];
 }

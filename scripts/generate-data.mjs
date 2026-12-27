@@ -46,7 +46,9 @@ const journal = parts.map((part, i) => {
     date: '',
     html: marked.parse(forPlayers(rest.join('\n')).trim()),
   };
-});
+})
+  // Un lot purement technique n'a plus de texte : il n'est pas publié.
+  .filter((entry) => entry.html.trim());
 fs.writeFileSync(path.join(out, 'journal.json'), JSON.stringify(journal, null, 1));
 
 const creditsPath = path.join(docs, 'CREDITS.md');

@@ -1,6 +1,72 @@
 [
  {
   "version": "Non publié",
+  "title": "Losanges de sélection des conquérants (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Accueil et choix du conquérant : sept losanges plus petits au lieu d&#39;un par conquérant. Celui du milieu est le conquérant affiché ; les trois de chaque côté mènent à ses voisins, en boucle.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Variantes de couleur fidèles aux conquérants (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les variantes de couleur ne recouvrent plus tout le personnage. Seuls les tissus, des pièces d&#39;armure ou des détails changent : visage, peau, cheveux, métal et cuir gardent leurs couleurs, les plis et les ombres restent.</li>\n<li>Les conquérants en rouge ont un Écarlate vermillon ; le Puisatier un Or bronze et la Lancière du lac un Jade émeraude, pour se distinguer de leur tenue d&#39;origine. Prix et achats inchangés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Réglages des ombres et de la lumière, décor allégé (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Paramètres &gt; Graphismes : le niveau le plus bas s&#39;appelle désormais « Désactivées » pour les ombres et « Désactivé » pour l&#39;éclairage indirect. Il les coupait déjà, sans le dire.</li>\n<li>Collines : les éboulis, les petits objets et les falaises de bordure n&#39;ont plus d&#39;ombre propre.</li>\n<li>Collines, Cité aztèque et Baie des Pirates : les petits objets sont masqués au loin : 150 m en Épique, 120 m en Élevée, moins en dessous (réglage « Distance d&#39;affichage »). Les grands repères restent visibles.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouvel affichage de combat : le médaillon (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le niveau passe en bas à gauche, dans un médaillon doré que l&#39;expérience entoure peu à peu.</li>\n<li>La barre de vie est bien plus épaisse, graduée tous les 10 %. Elle vire au rouge vif sous 30 % de vie.</li>\n<li>Les compétences sont en bas à droite, dans des hexagones qui se remplissent pendant la recharge et luisent une fois prêtes. Leurs noms n&#39;encombrent plus l&#39;écran.</li>\n<li>Les synergies actives s&#39;affichent au-dessus de la barre de vie, les bonus temporaires tout en bas.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Le compteur d&#39;expérience chiffré.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Projectiles multiples en éventail plus ouvert (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les projectiles d&#39;une même salve sont espacés d&#39;au moins 35° au lieu de se partager un éventail de 15° : avec 4 projectiles, 105° d&#39;ouverture au lieu de 15° (180° au plus). Les projectiles de côté touchent moins souvent une cible unique, comme un boss.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Des monstres à thème sur chaque carte (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les sept cartes ont chacune leurs quatre monstres de horde et leurs archers : momies au Désert, forbans à la Baie des Pirates, chevaliers au Château, etc. Le Château a aussi son arbalétrier.</li>\n<li>Ces monstres sont 50 % plus grands que leur première version.</li>\n<li>Ils marchent : jambes et bras qui balancent, pattes qui s&#39;agitent, ailes qui battent.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les quatre anciens monstres communs.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Flèche aux mille rebonds : nouveau nom et traînée plus courte (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>L&#39;Arc perforant devient la <strong>Flèche perforante</strong> et l&#39;Arc aux mille rebonds la <strong>Flèche aux mille rebonds</strong>, pour ne plus les confondre avec l&#39;Arc électrique du Technomancien.</li>\n<li>Flèche aux mille rebonds : le tracé derrière chaque flèche ne couvre plus qu&#39;environ 1 seconde de vol (au lieu de 3), pour un écran moins chargé. Durée de vie et dégâts des flèches inchangés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Bonus au sol plus rares (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les ennemis laissent bien moins de bonus (aimant, dégâts, cadence, vitesse) : au plus un toutes les 30 secondes. Les coffres et les événements de carte ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Petits défauts de combat et coût du HUD (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Corrigé</strong></p>\n<ul>\n<li>Un ennemi qui réapparaît n&#39;hérite plus de l&#39;immunité du précédent face aux tirs, aux lames et aux ondes de la tourelle (BG10).</li>\n<li>Deux synergies qui ajoutent des éléments différents à une même arme les appliquent désormais tous les deux (BG15).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Plus de mort après le boss (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Corrigé</strong></p>\n<ul>\n<li>Après la mort du boss, un tir en vol ou une zone au sol (acide, lave) pouvait encore tuer le conquérant : il restait figé devant le portail, sans écran de fin. Tirs et zones disparaissent désormais, et le conquérant ne peut plus mourir jusqu&#39;au portail.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Ennemis sans flash blanc (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Retiré</strong></p>\n<ul>\n<li>Les ennemis touchés ne virent plus au blanc : en horde, ils restaient des silhouettes blanches. Ils gardent leur léger écrasement à l&#39;impact, la teinte des éléments et les chiffres de dégâts. Le clignotement d&#39;alerte du Sac de braises ne change pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Équipement gardé au portail et Péril (27/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Franchir le portail conserve tout : armes, évolutions, supports, raretés, niveau et expérience. Les relances et bannissements déjà utilisés le restent.</li>\n<li>Chaque portail franchi monte le Péril : ennemis plus résistants et plus dangereux, vagues plus avancées, davantage de monstres spéciaux, mais 15 % d&#39;Or en plus.</li>\n<li>Un support s&#39;arrête au niveau 8.</li>\n<li>Mourir ou quitter fait perdre l&#39;équipement. Les territoires conquis restent acquis. « Choisir un territoire » remplace « Rejouer ».</li>\n<li>Seuls les niveaux gagnés sur le territoire rapportent de l&#39;Or.</li>\n<li>Menu Tab : un support montre ses 8 niveaux.</li>\n</ul>\n<p><strong>Ajouté</strong></p>\n<ul>\n<li>Menu pause : « Quitter la partie », avec confirmation. Le territoire en cours rapporte l&#39;Or déjà mérité.</li>\n<li>Après une conquête, retour possible au menu sans perdre le territoire ni son Or.</li>\n<li>Récapitulatif de fin : territoires joués, résultat, Or de chacun, butin et total.</li>\n<li>Devant le portail, un écran montre la route de la planète, l&#39;Or et les ennemis tués pendant la sortie (normaux, spéciaux, rares), le conquérant et son équipement. « Continuer » garde tout, « Rentrer » ramène au menu avec l&#39;Or gagné, « Rester ici » referme l&#39;écran.</li>\n</ul>\n"
@@ -136,12 +202,6 @@
   "title": "Le Château, refait au soleil couchant (25/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Le château se voit enfin en grand : donjon, tours, toits d&#39;ardoise, meurtrières et murailles hautes derrière le jardin. De l&#39;autre côté, un village avec son église et ses moulins.</li>\n<li>Jardin à la française : haies taillées, buissons ronds, massifs de fleurs, lierre, lanternes allumées.</li>\n<li>Salles décorées : rosace et vitraux, tapis, bannières, portraits, poutres et lustres, sphère armillaire et livres volants à la bibliothèque.</li>\n<li>Lustres : tirez sur un treuil et le lustre du banquet écrase les ennemis dessous. Il vous épargne, puis remonte en une minute.</li>\n<li>Herses : un levier ferme la porte 12 secondes. La horde fait le tour, vos tirs passent.</li>\n<li>Fontaine royale : rend 30 % de votre vie quand vous êtes blessé, toutes les 90 secondes.</li>\n<li>Armures hantées : cinq des dix armures s&#39;animent à votre approche. Dures à battre, elles rapportent beaucoup d&#39;expérience.</li>\n<li>Cloche : toutes les deux minutes, elle annonce une salve de boulets du village. Quittez les cercles au sol, attirez-y la horde.</li>\n<li>Trésor royal : allumez les quatre braseros pour l&#39;ouvrir. Il donne un niveau et deux bonus.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Nouvelle image du Château sur l&#39;écran de choix du territoire.</li>\n</ul>\n"
- },
- {
-  "version": "Non publié",
-  "title": "Outil image3d (24/12/2026)",
-  "date": "",
-  "html": ""
  },
  {
   "version": "Non publié",
@@ -322,12 +382,6 @@
   "title": "Cols de pierre — La Forge du col (20/12/2026)",
   "date": "",
   "html": "<h3>Modifié</h3>\n<ul>\n<li>Au nord des Cols de pierre, deux grands treuils et un four incandescent se détachent sur les crêtes bleutées. Cette forge lointaine sert de repère dans le paysage.</li>\n<li>Les trois ponts ont un tablier de bois, des ferrures et quatre lanternes chacun. Des colonnes de basalte et une brume bleue donnent de la profondeur aux crevasses.</li>\n<li>Une étendue d’eau bleu profond apparaît au fond des crevasses.</li>\n<li>Des clochettes ambrées, des herbes sèches et des éboulis parsèment le sol d&#39;ardoise. Les chemins et les emplacements des ponts restent les mêmes.</li>\n</ul>\n"
- },
- {
-  "version": "Non publié",
-  "title": "Reprise du développement — 20/12/2026",
-  "date": "",
-  "html": ""
  },
  {
   "version": "Non publié",
