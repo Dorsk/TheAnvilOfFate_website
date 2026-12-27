@@ -19,6 +19,15 @@ Les scripts demandent le mot de passe ; il n'est écrit nulle part. Les tables s
 
 Vérification rapide : <http://localhost:8080/v1/leaderboards?board=kills&period=day>
 
+## Créer la base à la main
+
+Facultatif : `create-db.ps1` et le premier lancement font déjà tout. Sinon, avec pgAdmin ou psql, exécuter dans l'ordre les deux scripts de `src/main/resources/sql/` :
+
+1. `1-creer-base.sql`, connecté à `postgres` (mettre votre mot de passe à la place de `A_CHANGER`) ;
+2. `2-creer-tables.sql`, connecté à `anvil_leaderboard`.
+
+Le service reconnaît ces tables à son premier lancement. Pour changer une table ensuite, ajouter une migration `V4__...sql` dans `db/migration`, sans toucher à ces scripts.
+
 ## Tester
 
 ```powershell

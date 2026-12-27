@@ -7,7 +7,7 @@ declare const ngDevMode: unknown;
 
 /**
  * Adresse du service de classement (dossier backend/).
- * Version publiée : vide tant que le service n'est pas hébergé, ce qui cache la page et son lien.
+ * Version publiée : vide tant que le service n'est pas hébergé, la page annonce alors l'ouverture prochaine.
  */
 export const SERVICE_URL: string = typeof ngDevMode === 'undefined' || ngDevMode ? 'http://localhost:8080' : '';
 export const LEADERBOARD_ENABLED = SERVICE_URL !== '';

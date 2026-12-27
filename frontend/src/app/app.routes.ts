@@ -1,6 +1,5 @@
 import { inject } from '@angular/core';
 import { CanActivateFn, Router, Routes } from '@angular/router';
-import { LEADERBOARD_ENABLED } from './data/leaderboard';
 import { I18n, isLang } from './i18n/i18n';
 
 /** Le premier segment d'URL fixe la langue ; une langue inconnue renvoie vers la langue préférée. */
@@ -31,8 +30,8 @@ export const routes: Routes = [
       { path: 'journal', loadComponent: () => import('./pages/journal/journal').then(m => m.JournalPage) },
       { path: 'roadmap', loadComponent: () => import('./pages/roadmap/roadmap').then(m => m.RoadmapPage) },
       { path: 'media', loadComponent: () => import('./pages/media/media').then(m => m.MediaPage) },
-      { path: 'leaderboard', canMatch: [() => LEADERBOARD_ENABLED], loadComponent: () => import('./pages/leaderboard/leaderboard').then(m => m.LeaderboardPage) },
-      { path: 'privacy', canMatch: [() => LEADERBOARD_ENABLED], loadComponent: () => import('./pages/privacy/privacy').then(m => m.PrivacyPage) },
+      { path: 'leaderboard', loadComponent: () => import('./pages/leaderboard/leaderboard').then(m => m.LeaderboardPage) },
+      { path: 'privacy', loadComponent: () => import('./pages/privacy/privacy').then(m => m.PrivacyPage) },
       { path: 'credits', loadComponent: () => import('./pages/credits/credits').then(m => m.CreditsPage) },
       { path: '**', loadComponent: () => import('./pages/not-found/not-found').then(m => m.NotFoundPage) },
     ],

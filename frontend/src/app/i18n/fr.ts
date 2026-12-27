@@ -35,6 +35,7 @@ export const FR = {
   'leaderboard.planetNumber': 'Planète',
   'leaderboard.time': 'Temps de jeu',
   'leaderboard.offline': 'Le classement ne répond pas. Réessayez plus tard.',
+  'leaderboard.soon': 'Le classement mondial ouvrira bientôt. Préparez vos conquérants.',
   'leaderboard.empty': 'Personne encore. La première place est à prendre.',
   'leaderboard.utc': 'Les périodes changent à minuit UTC, la semaine le lundi.',
   'privacy.title': 'Confidentialité',

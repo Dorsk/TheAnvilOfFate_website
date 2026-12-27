@@ -2,10 +2,10 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { catchError, map, of, startWith, switchMap } from 'rxjs';
-import { BOARDS, Board, LeaderboardRow, LeaderboardService, PERIODS, Period } from '../../data/leaderboard';
+import { LEADERBOARD_ENABLED, BOARDS, Board, LeaderboardRow, LeaderboardService, PERIODS, Period } from '../../data/leaderboard';
 import { I18n, TPipe } from '../../i18n/i18n';
 
-interface State { kind: 'loading' | 'error' | 'ready'; rows: LeaderboardRow[]; }
+interface State { kind: 'loading' | 'error' | 'ready' | 'soon'; rows: LeaderboardRow[]; }
 
 type Unit = 'leaderboard.planetOne' | 'leaderboard.planetMany' | 'leaderboard.killOne' | 'leaderboard.killMany' | 'leaderboard.championOne' | 'leaderboard.championMany';
 
@@ -75,6 +75,7 @@ type Unit = 'leaderboard.planetOne' | 'leaderboard.planetMany' | 'leaderboard.ki
       <div class="board" aria-live="polite">
         @let current = state();
         @if (current.kind === 'loading') { <p class="state">{{ 'common.loading' | t }}</p> }
+        @else if (current.kind === 'soon') { <p class="state">{{ 'leaderboard.soon' | t }}</p> }
         @else if (current.kind === 'error') { <p class="state">{{ 'leaderboard.offline' | t }}</p> }
         @else if (current.rows.length === 0) { <p class="state">{{ 'leaderboard.empty' | t }}</p> }
         @else {
@@ -118,7 +119,7 @@ export class LeaderboardPage {
   private readonly choice = computed(() => ({ board: this.board(), period: this.period() }));
   protected readonly state = toSignal(
     toObservable(this.choice).pipe(
-      switchMap(({ board, period }) =>
+      switchMap(({ board, period }) => !LEADERBOARD_ENABLED ? of<State>({ kind: 'soon', rows: [] }) :
         this.service.read(board, period).pipe(
           map((page): State => ({ kind: 'ready', rows: page.rows })),
           catchError(() => of<State>({ kind: 'error', rows: [] })),

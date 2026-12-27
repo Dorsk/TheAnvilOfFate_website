@@ -37,6 +37,7 @@ export const EN: Record<TKey, string> = {
   'leaderboard.planetNumber': 'Planet',
   'leaderboard.time': 'Play time',
   'leaderboard.offline': 'The leaderboard is not responding. Please try again later.',
+  'leaderboard.soon': 'The worldwide leaderboard opens soon. Get your conquerors ready.',
   'leaderboard.empty': 'Nobody yet. First place is up for grabs.',
   'leaderboard.utc': 'Periods change at midnight UTC, weeks on Monday.',
   'privacy.title': 'Privacy',
