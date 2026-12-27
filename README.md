@@ -42,4 +42,9 @@ Contenu réel aujourd'hui : accueil, personnages, journal, feuille de route, cr�
 
 1. Dépôt GitHub nommé `TheAnvilOfFate_website` (sinon, changer `--base-href` dans `build:gh`).
 2. Settings > Pages > Source : **GitHub Actions**.
-3. Ajouter `public/favicon.ico`, `public/favicon.png` et `public/images/panorama.jpg` (image de partage).
+
+## Image et logo officiels
+
+Dans `public/images/brand/` : `artwork` (accueil, Médias et image de partage) et `logo` (barre de menu, pied de page).
+Les icônes d'onglet `public/favicon.*` et `public/apple-touch-icon.png` viennent du même logo.
+Sources, dans le dépôt du jeu : `docs/img/promo/The anvil of FATE - screen Art 5.png` et `docs/img/logo/logo-jeu.png`.

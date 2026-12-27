@@ -13,6 +13,16 @@ import { SHOTS, STILLS } from '../../shared/shots';
       <p class="lede">{{ 'media.lede' | t }}</p>
     </header>
     <div class="wrap gallery">
+      <figure class="wide">
+        <img src="images/brand/artwork.webp" width="1672" height="941" [alt]="'media.artwork' | t" />
+        <figcaption>
+          <span>{{ 'media.artwork' | t }}</span>
+          <span class="links">
+            <a href="images/brand/artwork.jpg" download="anvil-of-fate-artwork.jpg">{{ 'media.artworkFile' | t }}</a>
+            <a href="images/brand/logo.png" download="anvil-of-fate-logo.png">{{ 'media.logoFile' | t }}</a>
+          </span>
+        </figcaption>
+      </figure>
       @for (shot of shots; track shot.id) {
         <figure>
           <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.jpg'"

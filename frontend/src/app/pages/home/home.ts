@@ -6,11 +6,11 @@ import { Features } from '../../shared/features';
 @Component({
   selector: 'aof-home',
   imports: [TPipe, Features],
-  styles: [`.hero{padding:56px 20px 40px;text-align:center}.hero h1{margin:6px 0 14px;font:800 clamp(34px,7vw,68px)/1.05 var(--f-display)}.hero h1 b{color:var(--ember)}.hero .lede{margin:0 auto}h2.sec{text-align:center;font:600 26px var(--f-display);margin:0 0 20px}aof-features{margin-top:56px}.grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}`],
+  styles: [`.hero{padding:28px 20px 40px;text-align:center}.hero h1{margin:0 0 22px}.hero h1 img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}.hero .lede{margin:0 auto}h2.sec{text-align:center;font:600 26px var(--f-display);margin:0 0 20px}aof-features{margin-top:56px}.grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}`],
   template: `
     <section class="hero wrap">
+      <h1><img src="images/brand/artwork.webp" width="1672" height="941" fetchpriority="high" alt="The Anvil of Fate" /></h1>
       <p class="eyebrow">{{ 'home.eyebrow' | t }}</p>
-      <h1>THE ANVIL <b>OF FATE</b></h1>
       <p class="lede">{{ 'home.lede' | t }}</p>
     </section>
     <section class="wrap">
