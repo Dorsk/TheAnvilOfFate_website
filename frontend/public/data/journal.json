@@ -1,6 +1,18 @@
 [
  {
   "version": "Non publié",
+  "title": "Nouvel écran des paramètres (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Paramètres : nouvel écran, identique depuis l&#39;accueil et depuis la pause. Catégories à gauche, illustration officielle au centre, réglages plus grands à droite. La ligne visée s&#39;allume et son effet est expliqué en bas à gauche.</li>\n<li>Pause : même style en lames, à gauche de l&#39;écran. La partie reste visible à droite. La confirmation avant de quitter suit le même modèle.</li>\n<li>Interrupteurs pour les choix oui / non, quatre crans cliquables pour chaque qualité, barres en segments pour les volumes et les tailles.</li>\n<li>Luminosité et couleurs : l&#39;illustration s&#39;efface un instant pendant le réglage, pour juger sur la scène.</li>\n<li>Clavier : Page haut et Page bas changent de catégorie. Manette : LB et RB. Gauche et droite règlent aussitôt une barre.</li>\n</ul>\n<p><strong>Ajouté</strong></p>\n<ul>\n<li>Recherche d&#39;un réglage dans toutes les catégories, sans tenir compte des accents ni des majuscules. Elle disparaît quand on joue à la manette.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouveau tonneau, kits Quaternius et Kenney retirés (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Baie des Pirates : les tonneaux ont un nouveau modèle, en bois cerclé de fer, assorti aux canons.</li>\n<li>Crédits : la rubrique « Modèles 3D » disparaît, plus aucun modèle du jeu ne vient de ces kits.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Le jeu s'appelle « Anvil of Fate » (27/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le jeu prend le nom « Anvil of Fate » : accueil, conquête, crédits et fenêtre Windows, dans les dix langues.</li>\n</ul>\n"
