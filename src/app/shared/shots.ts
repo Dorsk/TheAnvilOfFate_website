@@ -12,7 +12,7 @@ export const STILLS: readonly { id: string; title: TKey }[] = [
 ];
 
 export const SHOTS: readonly Shot[] = [
-  { id: 'desert-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
+  { id: 'chateau-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
   { id: 'pyromane', title: 'shot.fire.title', text: 'shot.fire.text' },
   { id: 'drones', title: 'shot.drones.title', text: 'shot.drones.text' },
   { id: 'collines-tps', title: 'shot.spin.title', text: 'shot.spin.text' },
