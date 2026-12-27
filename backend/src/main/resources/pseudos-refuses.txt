@@ -1,0 +1,31 @@
+# Un mot par ligne, en minuscules et sans accent. Refusé n'importe où dans le pseudo
+# à partir de six lettres, seulement comme mot entier en dessous.
+# Liste de départ courte : à compléter. « POST /admin/players/{id}/hide » masque le reste.
+admin
+moderateur
+moderator
+anviloffate
+connard
+connasse
+encule
+salope
+putain
+batard
+negre
+bougnoul
+pedophil
+hitler
+nazi
+fuck
+nigger
+nigga
+faggot
+bitch
+cunt
+rapist
+whore
+puta
+maricon
+hurensohn
+fotze
+kurwa

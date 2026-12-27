@@ -1,5 +1,12 @@
 # Site officiel de The Anvil of Fate
 
+| Dossier | Contenu |
+|---|---|
+| `frontend/` | le site (Angular), publié sur GitHub Pages à chaque push sur `main` |
+| `backend/` | le service du classement en ligne (Spring Boot), voir son [README](backend/README.md) |
+
+La suite concerne le site. Lancer les commandes et lire les chemins depuis `frontend/`.
+
 Squelette Angular 22 (composants autonomes, signaux), en français et en anglais, prévu pour GitHub Pages.
 Même technique que le site de StellarForge.
 
@@ -9,7 +16,7 @@ Même technique que le site de StellarForge.
 |---|---|
 | `npm install` | installer les dépendances (une fois) |
 | `npm start` | serveur de développement sur http://localhost:4200 |
-| `npm run data` | régénérer le journal et les crédits depuis le jeu (`../TheAnvilOfFate/docs`) |
+| `npm run data` | régénérer le journal et les crédits depuis le jeu (`../../TheAnvilOfFate/docs`) |
 | `npm run data -- C:/chemin/TheAnvilOfFate` | idem, avec un autre chemin vers le jeu |
 | `npm run build:gh` | build de production pour GitHub Pages |
 
@@ -25,7 +32,8 @@ Les personnages (`public/data/characters.json`) sont écrits à la main pour l'i
 
 ## Pages
 
-URL avec la langue en premier (`/fr/...`, `/en/...`) : accueil, `game`, `characters`, `forge`, `territories`, `galaxy`, `journal`, `roadmap`, `media`, `credits`.
+URL avec la langue en premier (`/fr/...`, `/en/...`) : accueil, `game`, `characters`, `forge`, `territories`, `galaxy`, `journal`, `roadmap`, `media`, `credits`, `leaderboard`, `privacy`.
+La page `leaderboard` lit `http://localhost:8080` en développement. En production, elle et son lien restent masqués tant qu'aucune adresse n'est réglée dans `src/app/data/leaderboard.ts`.
 Contenu réel aujourd'hui : accueil, personnages, journal, feuille de route, crédits. Les autres pages sont des gabarits « Bientôt ».
 
 ## À faire pour publier

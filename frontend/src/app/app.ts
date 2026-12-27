@@ -5,6 +5,7 @@ import { filter, map } from 'rxjs';
 import { I18n, Lang, TPipe } from './i18n/i18n';
 import { TKey } from './i18n/fr';
 import { GameDataService } from './data/game-data';
+import { LEADERBOARD_ENABLED } from './data/leaderboard';
 
 interface NavLink { path: string; key: TKey; }
 
@@ -28,6 +29,7 @@ export class App {
     { path: 'forge', key: 'nav.forge' },
     { path: 'territories', key: 'nav.territories' },
     { path: 'galaxy', key: 'nav.galaxy' },
+    ...(LEADERBOARD_ENABLED ? [{ path: 'leaderboard', key: 'nav.leaderboard' } as const] : []),
     { path: 'journal', key: 'nav.journal' },
     { path: 'roadmap', key: 'nav.roadmap' },
     { path: 'media', key: 'nav.media' },

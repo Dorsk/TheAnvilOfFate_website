@@ -1,0 +1,13 @@
+# Sorties de build et caches Angular
+/dist
+/tmp
+/out-tsc
+/bazel-out
+/node_modules
+/.angular/cache
+/coverage
+/typings
+npm-debug.log
+yarn-error.log
+testem.log
+__screenshots__/

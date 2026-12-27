@@ -5,6 +5,8 @@ name: Déploiement GitHub Pages
 on:
   push:
     branches: [main]
+    # Le service (backend/) n'est pas publié ici.
+    paths: ['frontend/**', '.github/workflows/**']
   workflow_dispatch:
 
 permissions:
@@ -19,18 +21,22 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: frontend/package-lock.json
       - run: npm ci
       # Les données du jeu (public/data) sont générées en local avec « npm run data » et versionnées.
       - run: npm run build:gh
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/anvil-of-fate-website/browser
+          path: frontend/dist/anvil-of-fate-website/browser
 
   deploy:
     needs: build

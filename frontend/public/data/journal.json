@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Classement en ligne et temps de jeu (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Hall of Fame : classements entre joueurs par jour, semaine, mois et depuis toujours. Quatre tableaux : planètes conquises, ennemis abattus (tous types, boss compris), conquérants et Or gagné. Votre rang s&#39;affiche sous les dix premiers.</li>\n<li>La participation est facultative et désactivée au départ. Vous choisissez un pseudo, et pouvez arrêter ou effacer vos données à tout moment.</li>\n<li>Temps de jeu cumulé de chaque conquérant et de toute l&#39;équipe, parties gagnées ou perdues. Il part de zéro : les parties d&#39;avant n&#39;étaient pas mesurées.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Fermer le jeu en pleine partie ne fait plus perdre le temps joué ni les ennemis abattus. Ces parties ne donnent pas d&#39;Or.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Losanges de sélection des conquérants (27/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Accueil et choix du conquérant : sept losanges plus petits au lieu d&#39;un par conquérant. Celui du milieu est le conquérant affiché ; les trois de chaque côté mènent à ses voisins, en boucle.</li>\n</ul>\n"

@@ -1,6 +1,6 @@
 // Régénère les données du site à partir du dépôt du jeu.
 //
-//   npm run data                         (jeu dans ../TheAnvilOfFate)
+//   npm run data                         (jeu dans ../../TheAnvilOfFate)
 //   npm run data -- C:/chemin/TheAnvilOfFate
 //
 // Produit :
@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
 
 const siteRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const gameRoot = path.resolve(process.argv[2] || process.env.ANVIL_PATH || path.join(siteRoot, '..', 'TheAnvilOfFate'));
+const gameRoot = path.resolve(process.argv[2] || process.env.ANVIL_PATH || path.join(siteRoot, '..', '..', 'TheAnvilOfFate'));
 const docs = path.join(gameRoot, 'docs');
 if (!fs.existsSync(path.join(docs, 'CHANGELOG.md'))) {
   console.error(`Dépôt du jeu introuvable : ${gameRoot}\nPassez son chemin en argument : npm run data -- <chemin>`);
