@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Nouvel écran de conquête (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Choix du territoire : même style en lames que les paramètres et la pause. Les planètes sont à gauche, le territoire choisi remplit l&#39;écran, le bouton « Déployer » est en orange braise.</li>\n<li>Les images des territoires sont toujours montrées en entier, au format 16/9. Sur un écran très large, le bord gauche se fond dans le noir.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Nouvel écran des paramètres (28/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Paramètres : nouvel écran, identique depuis l&#39;accueil et depuis la pause. Catégories à gauche, illustration officielle au centre, réglages plus grands à droite. La ligne visée s&#39;allume et son effet est expliqué en bas à gauche.</li>\n<li>Pause : même style en lames, à gauche de l&#39;écran. La partie reste visible à droite. La confirmation avant de quitter suit le même modèle.</li>\n<li>Interrupteurs pour les choix oui / non, quatre crans cliquables pour chaque qualité, barres en segments pour les volumes et les tailles.</li>\n<li>Luminosité et couleurs : l&#39;illustration s&#39;efface un instant pendant le réglage, pour juger sur la scène.</li>\n<li>Clavier : Page haut et Page bas changent de catégorie. Manette : LB et RB. Gauche et droite règlent aussitôt une barre.</li>\n</ul>\n<p><strong>Ajouté</strong></p>\n<ul>\n<li>Recherche d&#39;un réglage dans toutes les catégories, sans tenir compte des accents ni des majuscules. Elle disparaît quand on joue à la manette.</li>\n</ul>\n"
