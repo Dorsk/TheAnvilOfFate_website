@@ -6,7 +6,7 @@ import { Features } from '../../shared/features';
 @Component({
   selector: 'aof-home',
   imports: [TPipe, Features],
-  styles: [`.hero{padding:56px 20px 40px;text-align:center}.hero h1{margin:6px 0 14px;font:800 clamp(34px,7vw,68px)/1.05 var(--f-display)}.hero h1 b{color:var(--ember)}.hero .lede{margin:0 auto}h2.sec{text-align:center;font:600 26px var(--f-display);margin:0 0 20px}aof-features{margin-top:56px}`],
+  styles: [`.hero{padding:56px 20px 40px;text-align:center}.hero h1{margin:6px 0 14px;font:800 clamp(34px,7vw,68px)/1.05 var(--f-display)}.hero h1 b{color:var(--ember)}.hero .lede{margin:0 auto}h2.sec{text-align:center;font:600 26px var(--f-display);margin:0 0 20px}aof-features{margin-top:56px}.grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}`],
   template: `
     <section class="hero wrap">
       <p class="eyebrow">{{ 'home.eyebrow' | t }}</p>
