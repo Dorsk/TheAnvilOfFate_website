@@ -34,7 +34,7 @@ Les personnages (`public/data/characters.json`) sont écrits à la main pour l'i
 
 ## Pages
 
-URL avec la langue en premier (`/fr/...`, `/en/...`) : accueil, `game`, `characters`, `forge`, `territories`, `galaxy`, `journal`, `roadmap`, `media`, `credits`, `leaderboard`, `privacy`.
+URL avec la langue en premier (`/fr/...`, `/en/...`) : accueil, `game`, `characters`, `forge`, `territories`, `journal`, `roadmap`, `media`, `credits`, `leaderboard`, `privacy`.
 La page `leaderboard` lit `http://localhost:8080` en développement. En production, elle et son lien restent masqués tant qu'aucune adresse n'est réglée dans `src/app/data/leaderboard.ts`.
 Contenu réel aujourd'hui : accueil, personnages, journal, feuille de route, crédits. Les autres pages sont des gabarits « Bientôt ».
 

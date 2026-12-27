@@ -26,7 +26,8 @@ export const routes: Routes = [
       { path: 'weapons', loadComponent: () => import('./pages/weapons/weapons').then(m => m.WeaponsPage) },
       { path: 'forge', loadComponent: () => import('./pages/forge/forge').then(m => m.ForgePage) },
       { path: 'territories', loadComponent: () => import('./pages/territories/territories').then(m => m.TerritoriesPage) },
-      { path: 'galaxy', loadComponent: () => import('./pages/galaxy/galaxy').then(m => m.GalaxyPage) },
+      // Ancienne page, désormais présentée au bas de Médias.
+      { path: 'galaxy', redirectTo: 'media' },
       { path: 'journal', loadComponent: () => import('./pages/journal/journal').then(m => m.JournalPage) },
       { path: 'roadmap', loadComponent: () => import('./pages/roadmap/roadmap').then(m => m.RoadmapPage) },
       { path: 'media', loadComponent: () => import('./pages/media/media').then(m => m.MediaPage) },

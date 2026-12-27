@@ -8,7 +8,6 @@ export const EN: Record<TKey, string> = {
   'nav.weapons': 'Weapons',
   'nav.forge': 'The Forge',
   'nav.territories': 'Territories',
-  'nav.galaxy': 'Galaxy',
   'nav.leaderboard': 'Hall of Fame',
   'leaderboard.title': 'Hall of Fame',
   'leaderboard.lede': 'Conquerors from around the world, by day, week, month and all time. You choose to take part in the game, in the Hall of Fame.',

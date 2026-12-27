@@ -6,7 +6,6 @@ export const FR = {
   'nav.weapons': 'Armes',
   'nav.forge': 'La Forge',
   'nav.territories': 'Territoires',
-  'nav.galaxy': 'Galaxie',
   'nav.leaderboard': 'Hall of Fame',
   'leaderboard.title': 'Hall of Fame',
   'leaderboard.lede': 'Les conquérants du monde entier, par jour, par semaine, par mois et depuis toujours. La participation se choisit dans le jeu, au Hall of Fame.',

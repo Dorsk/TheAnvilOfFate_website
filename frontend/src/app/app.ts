@@ -28,7 +28,6 @@ export class App {
     { path: 'weapons', key: 'nav.weapons' },
     { path: 'forge', key: 'nav.forge' },
     { path: 'territories', key: 'nav.territories' },
-    { path: 'galaxy', key: 'nav.galaxy' },
     ...(LEADERBOARD_ENABLED ? [{ path: 'leaderboard', key: 'nav.leaderboard' } as const] : []),
     { path: 'journal', key: 'nav.journal' },
     { path: 'roadmap', key: 'nav.roadmap' },

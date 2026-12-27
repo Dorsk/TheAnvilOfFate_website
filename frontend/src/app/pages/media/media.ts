@@ -37,10 +37,26 @@ import { SHOTS, STILLS } from '../../shared/shots';
           </figcaption>
         </figure>
       }
+      <figure class="wide">
+        <div class="intro">
+          <h2>{{ 'galaxy.title' | t }}</h2>
+          <p class="lede">{{ 'galaxy.lede' | t }}</p>
+        </div>
+        <img src="images/screens/galaxy.jpg" width="1600" height="900" loading="lazy" [alt]="'galaxy.title' | t" />
+        <figcaption>
+          <span>{{ 'galaxy.title' | t }}</span>
+          <span class="links">
+            <a href="images/screens/galaxy.jpg" download="anvil-of-fate-galaxy.jpg">{{ 'media.still' | t }}</a>
+          </span>
+        </figcaption>
+      </figure>
     </div>`,
   styles: `
     .gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); }
     figure { margin: 0; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: var(--hull); }
+    .wide { grid-column: 1 / -1; }
+    .intro { padding: 22px 24px; }
+    .intro h2 { margin: 0 0 8px; font: 800 clamp(22px, 3.5vw, 32px)/1.15 var(--f-display); letter-spacing: .02em; }
     video, img { display: block; width: 100%; height: auto; }
     figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 10px 14px; color: var(--ink-dim); }
     .links { display: flex; gap: 14px; }
