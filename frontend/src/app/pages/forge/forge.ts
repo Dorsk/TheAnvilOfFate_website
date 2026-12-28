@@ -1,6 +1,6 @@
-import { HttpClient } from '@angular/common/http';
 import { Component, computed, inject, signal } from '@angular/core';
-import { toSignal } from '@angular/core/rxjs-interop';
+// Intégrées à la page : un ancien fichier gardé en cache ne peut plus décaler l'arbre.
+import forgeData from '../../../../public/data/forge.json';
 import { I18n, TPipe } from '../../i18n/i18n';
 
 interface Node {
@@ -149,7 +149,7 @@ export class ForgePage {
   protected readonly i18n = inject(I18n);
   protected readonly width = WIDTH;
   protected readonly height = HEIGHT;
-  protected readonly nodes = toSignal(inject(HttpClient).get<Node[]>('data/forge.json'), { initialValue: [] });
+  protected readonly nodes = signal<Node[]>(forgeData);
   protected readonly active = signal<Node | null>(null);
 
   /** Lumière du foyer jusqu'au bout de chaque branche. */
