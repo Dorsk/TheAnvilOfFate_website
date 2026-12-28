@@ -140,6 +140,12 @@ class LeaderboardTest {
     }
 
     @Test
+    void acceptsVictoryWithBossCalledEarly() throws Exception {
+        assertEquals(List.of("accepted"), send(join("Audace"), run("Soldier", 1, 400, 4000, true, 0)));
+        assertEquals(List.of("refused"), send(join("Triche"), run("Soldier", 1, 300, 1000, true, 0)));
+    }
+
+    @Test
     void countsWonAndLostTimeWithoutTenMinuteCap() throws Exception {
         Player player = join("Dorsk");
         assertEquals(List.of("accepted", "accepted"), send(player, run("Soldier", 1, 840, 500, true, 1000), run("Soldier", 1, 120, 20, false, 0)));
@@ -223,13 +229,13 @@ class LeaderboardTest {
 
         join("Déclare", 50);
         Player fast = join("Rapide", 1);
-        send(fast, run("Soldier", 1, 600, 20_000, false, 0));
+        send(fast, run("Soldier", 1, 600, 30_000, false, 0));
         Player copy = join("Copie", 1);
         send(copy, run("Soldier", 1, 700, 900, false, 9000, 50), run("Soldier", 1, 700, 900, false, 6000, 50), run("Soldier", 1, 700, 900, false, 3000, 50));
         Player refused = join("Refusé", 1);
         send(refused, run("Soldier", 5, 700, 1, true, 9000), run("Soldier", 6, 700, 1, true, 6000), run("Soldier", 7, 700, 1, true, 3000));
         String found = suspects();
-        for (String expected : List.of("planète 50", "33.3 ennemis par seconde", "parties identiques", "3 parties refusées", "planète précédente non conquise")) {
+        for (String expected : List.of("planète 50", "50.0 ennemis par seconde", "parties identiques", "3 parties refusées", "planète précédente non conquise")) {
             assertTrue(found.contains(expected), expected + " : " + found);
         }
         assertTrue(!found.contains("Honnête"), found);
