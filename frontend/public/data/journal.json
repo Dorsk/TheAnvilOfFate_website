@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Nouvelles images des territoires (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Écran de conquête : nouvelles images des sept territoires, en 1920 x 1080, avec la Pyromane dans chaque décor.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Nouvel écran de conquête (28/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Choix du territoire : même style en lames que les paramètres et la pause. Les planètes sont à gauche, le territoire choisi remplit l&#39;écran, le bouton « Déployer » est en orange braise.</li>\n<li>Les images des territoires sont toujours montrées en entier, au format 16/9. Sur un écran très large, le bord gauche se fond dans le noir.</li>\n</ul>\n"
