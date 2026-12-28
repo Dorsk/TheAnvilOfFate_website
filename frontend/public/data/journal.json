@@ -1,6 +1,18 @@
 [
  {
   "version": "Non publié",
+  "title": "La Forge devient l'arbre-monde (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Forge : les améliorations poussent maintenant sur Yggdrasil, un arbre immense dont le tronc cache le foyer. Chaque spécialisation est une branche au feuillage de sa couleur : Destin, Blindage, Arsenal, Fureur, Propulsion, Éléments et Drone.</li>\n<li>Une lumière monte du foyer le long des branches, jusqu&#39;à la dernière amélioration forgée. Le feu respire et des braises s&#39;envolent.</li>\n<li>L&#39;amélioration visée est décrite dans une fiche fixe en bas à gauche : effet, rang, total actuel et prix. Les bulles d&#39;aide disparaissent.</li>\n<li>Les prix, les effets et les améliorations déjà achetées ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Page Conquérants plus claire (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Page Conquérants : les deux cadres dorés du bas disparaissent. À gauche, le nom en grand, l&#39;arme et les variantes avec leur prix en dessous. À droite, les six statistiques sur deux colonnes : en vert ce qui dépasse la base, en rouge ce qui est en dessous.</li>\n<li>Le bouton Acheter / Équiper s&#39;allume en orange braise quand l&#39;action est possible.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Les bonus d&#39;un conquérant (recharge, durée des effets) ne débordent plus de leur cadre.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Fonds animés à l'accueil (28/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Accueil : cinq décors animés remplacent la carte derrière les conquérants (Baie des Pirates, château au clair de lune, cité aztèque au couchant, vallée aux cerisiers, éclipse). Un nouveau décor est tiré au hasard à chaque retour sur l&#39;accueil, jamais deux fois de suite le même.</li>\n<li>La lumière des conquérants s&#39;accorde au décor.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Page Conquérants : même décor animé, et tous les conquérants visibles, en un grand V avec un petit V derrière.</li>\n<li>Les conquérants se tiennent directement sur le sol : l&#39;anneau et le disque sous leurs pieds disparaissent.</li>\n</ul>\n"

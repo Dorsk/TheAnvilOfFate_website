@@ -8,22 +8,48 @@ interface Node {
   tier: number; requires: string; requiredRank: number; doubles: boolean; x: number; y: number; keystone: boolean;
 }
 
-/** Même décalage que dans le jeu : la rangée des noms de branches reste libre au-dessus de l'arbre. */
-const DROP = 50;
-/** La branche Destin déborde à gauche de la toile (x négatif dans le jeu). */
-const LEFT = -100;
-const WIDTH = 1600;
-const HEIGHT = 800;
+/** Image du jeu : les positions des améliorations sont exprimées dans ses pixels. */
+const WIDTH = 1920;
+const HEIGHT = 1080;
 
-const BRANCHES: Record<string, { name: string; tag: string; color: string }> = {
-  Survival: { name: 'BLINDAGE', tag: 'Tenir face aux hordes', color: '#f99589' },
-  Arsenal: { name: 'ARSENAL', tag: 'Abattre plus vite', color: '#ffdd7c' },
-  Fury: { name: 'FUREUR', tag: 'Frapper plus fort, plus vite', color: '#ffad60' },
-  Mobility: { name: 'PROPULSION', tag: 'Bouger, relancer', color: '#59e1ff' },
-  Elemental: { name: 'ÉLÉMENTS', tag: 'Feu, gel, foudre, séisme', color: '#ddaaff' },
-  Drone: { name: 'DRONE', tag: "Ramasser l'XP", color: '#95ffe1' },
-  Fate: { name: 'DESTIN', tag: 'Choisir ses dons', color: '#ffa0d3' },
-  Core: { name: 'TRONC COMMUN', tag: '', color: '#ffefc4' },
+type Point = [number, number];
+const FORK: Point = [965, 510];
+/** Place du nom de chaque branche et trajet du bois jusqu'à sa première amélioration (comme `Limbs` dans le jeu). */
+const LIMBS: Record<string, { label: Point; wood: Point[] }> = {
+  Fate: { label: [158, 322], wood: [FORK, [880, 495], [785, 508]] },
+  Survival: { label: [432, 124], wood: [FORK, [900, 478], [820, 463]] },
+  Arsenal: { label: [700, 86], wood: [FORK, [922, 455]] },
+  Fury: { label: [960, 36], wood: [FORK] },
+  Mobility: { label: [1214, 84], wood: [FORK, [1008, 455]] },
+  Elemental: { label: [1490, 124], wood: [FORK, [1030, 478], [1110, 463]] },
+  Drone: { label: [1768, 322], wood: [FORK, [1050, 495], [1145, 508]] },
+};
+/** Tronc et racines : du foyer à la fourche, puis vers les trois améliorations du bas. */
+const TRUNK: Point[][] = [
+  [[966, 770], [984, 690], [962, 612], [950, 562], FORK],
+  [[966, 770], [850, 806], [722, 765]],
+  [[966, 770], [1090, 822], [1225, 812], [1350, 868], [1482, 902]],
+];
+
+/** Courbe passant par tous les points (Catmull-Rom converti en Bézier). */
+function smooth(p: Point[]): string {
+  let d = `M${p[0].join(' ')}`;
+  for (let i = 0; i + 1 < p.length; i++) {
+    const a = p[Math.max(0, i - 1)], b = p[i], c = p[i + 1], e = p[Math.min(p.length - 1, i + 2)];
+    d += `C${b[0] + (c[0] - a[0]) / 6} ${b[1] + (c[1] - a[1]) / 6} ${c[0] - (e[0] - b[0]) / 6} ${c[1] - (e[1] - b[1]) / 6} ${c[0]} ${c[1]}`;
+  }
+  return d;
+}
+
+const BRANCHES: Record<string, { name: string; color: string }> = {
+  Survival: { name: 'BLINDAGE', color: '#f99589' },
+  Arsenal: { name: 'ARSENAL', color: '#ffdd7c' },
+  Fury: { name: 'FUREUR', color: '#ffad60' },
+  Mobility: { name: 'PROPULSION', color: '#59e1ff' },
+  Elemental: { name: 'ÉLÉMENTS', color: '#ddaaff' },
+  Drone: { name: 'DRONE', color: '#95ffe1' },
+  Fate: { name: 'DESTIN', color: '#ffa0d3' },
+  Core: { name: 'TRONC COMMUN', color: '#ffa348' },
 };
 
 /** Icônes au trait (boîte 24 × 24), choisies comme dans le jeu selon la statistique du nœud. */
@@ -61,28 +87,27 @@ const STAT_ICONS: Record<string, string> = {
     </header>
     @if (i18n.lang() === 'en') { <p class="wrap note">{{ 'common.frenchOnly' | t }}</p> }
     <div class="wrap">
-      <div class="scroll" style="background-image: url(images/forge-bg.jpg)">
+      <div class="scroll">
         <div class="tree" (mouseleave)="active.set(null)">
-          <svg [attr.viewBox]="left + ' 0 ' + width + ' ' + height" role="group" [attr.aria-label]="'forge.title' | t">
-            @for (link of links(); track link.id) {
-              <line [attr.x1]="link.x1" [attr.y1]="link.y1" [attr.x2]="link.x2" [attr.y2]="link.y2" [attr.stroke]="link.color" />
+          <svg [attr.viewBox]="'0 0 ' + width + ' ' + height" role="group" [attr.aria-label]="'forge.title' | t">
+            <image href="images/forge-yggdrasil.jpg" [attr.width]="width" [attr.height]="height" />
+            @for (flow of flows(); track flow.d) {
+              <g class="sap" [style.color]="flow.color"><path class="glow" [attr.d]="flow.d" /><path [attr.d]="flow.d" /><path class="pearl" [attr.d]="flow.d" /></g>
             }
             @for (title of titles(); track title.name) {
-              <text class="branch" [attr.x]="title.x" y="24" [attr.fill]="title.color">{{ title.name }}</text>
-              <text class="tag" [attr.x]="title.x" y="44">{{ title.tag }}</text>
+              <text class="branch" [attr.x]="title.label[0]" [attr.y]="title.label[1]" [attr.fill]="title.color">{{ title.name }}</text>
             }
             @for (n of nodes(); track n.id) {
               <g class="node" tabindex="0" role="button" [attr.aria-label]="n.name" [style.color]="color(n)"
                 [class.on]="active()?.id === n.id" (mouseenter)="active.set(n)" (focus)="active.set(n)" (click)="active.set(n)">
-                <circle [attr.cx]="n.x" [attr.cy]="n.y + drop" [attr.r]="n.keystone ? 40 : 28" />
+                <circle [attr.cx]="n.x" [attr.cy]="n.y" [attr.r]="n.keystone ? 39 : 28" />
                 <path [attr.d]="icon(n)" [attr.transform]="iconPlace(n)" />
-                <text class="name" [attr.x]="n.x" [attr.y]="n.y + drop + (n.keystone ? 58 : 45)">{{ n.name }}</text>
               </g>
             }
           </svg>
           @if (active(); as n) {
-            <div class="tip" role="status" [style.left.%]="(n.x - left) / width * 100" [style.top.%]="(n.y + drop) / height * 100"
-              [class.above]="n.y + drop > height / 2" [class.left]="n.x - left < 260" [class.right]="n.x - left > width - 260" [style.borderColor]="color(n)">
+            <div class="tip" role="status" [style.left.%]="n.x / width * 100" [style.top.%]="n.y / height * 100"
+              [class.above]="n.y > height / 2" [class.left]="n.x < 400" [class.right]="n.x > width - 400" [style.borderColor]="color(n)">
               <p class="kicker" [style.color]="color(n)">{{ branch(n).name }} · {{ 'forge.tier' | t: { n: n.tier + 1 } }}</p>
               <h3>{{ n.name }}</h3>
               <p>{{ n.description }}</p>
@@ -95,18 +120,20 @@ const STAT_ICONS: Record<string, string> = {
       </div>
     </div>`,
   styles: `
-    .scroll { overflow-x: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background-color: var(--hull); background-position: center; background-size: cover; }
-    .tree { position: relative; min-width: 900px; background: #05070c99; }
+    .scroll { overflow-x: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background-color: var(--hull); }
+    .tree { position: relative; min-width: 900px; }
     svg { display: block; width: 100%; height: auto; }
-    line { stroke-width: 4; opacity: .7; }
+    .sap path { fill: none; stroke: color-mix(in srgb, currentColor 60%, #fff); stroke-width: 4; stroke-linecap: round; }
+    .sap .glow { stroke: currentColor; stroke-width: 16; opacity: .22; }
+    .sap .pearl { stroke: #fff6dc; stroke-width: 9; stroke-dasharray: .1 190; animation: rise 3.2s linear infinite; }
+    @keyframes rise { from { stroke-dashoffset: 190.1; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .sap .pearl { animation: none; } }
     text { text-anchor: middle; }
-    .branch { font: 600 20px var(--f-display); letter-spacing: .18em; }
-    .tag { fill: var(--ink-dim); font-size: 13px; }
+    .branch { font: 600 25px var(--f-display); letter-spacing: .1em; paint-order: stroke; stroke: #000c; stroke-width: 5px; }
     .node { cursor: pointer; outline: none; }
-    .node circle { fill: #090c13; stroke: currentColor; stroke-width: 3; transition: fill .15s; }
+    .node circle { fill: #170f0bf5; stroke: currentColor; stroke-width: 3; transition: fill .15s; }
     .node path { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .node.on circle, .node:focus-visible circle { fill: color-mix(in srgb, currentColor 45%, #090c13); stroke: #fff; stroke-width: 4; }
-    .name { fill: #fff; font-size: 14px; paint-order: stroke; stroke: #000c; stroke-width: 4px; }
     .tip { position: absolute; z-index: 2; width: 270px; transform: translate(-50%, 40px); padding: 12px 14px; border: 1px solid; border-radius: 10px; background: #0b0f17f5; pointer-events: none; }
     .tip.above { transform: translate(-50%, calc(-100% - 40px)); }
     .tip.left { translate: 35% 0; }
@@ -120,34 +147,28 @@ const STAT_ICONS: Record<string, string> = {
 })
 export class ForgePage {
   protected readonly i18n = inject(I18n);
-  protected readonly left = LEFT;
   protected readonly width = WIDTH;
   protected readonly height = HEIGHT;
-  protected readonly drop = DROP;
   protected readonly nodes = toSignal(inject(HttpClient).get<Node[]>('data/forge.json'), { initialValue: [] });
   protected readonly active = signal<Node | null>(null);
 
-  protected readonly links = computed(() => {
-    const byId = new Map(this.nodes().map(n => [n.id, n]));
-    return this.nodes().flatMap(n => {
-      const p = byId.get(n.requires);
-      return p ? [{ id: n.id, x1: p.x, y1: p.y + DROP, x2: n.x, y2: n.y + DROP, color: this.color(n) }] : [];
-    });
-  });
+  /** Lumière du foyer jusqu'au bout de chaque branche. */
+  protected readonly flows = computed(() => this.nodes().length ? [
+    ...TRUNK.map(path => ({ d: smooth(path), color: BRANCHES['Core'].color })),
+    ...Object.entries(LIMBS).map(([id, limb]) => ({
+      d: smooth([...limb.wood, ...this.nodes().filter(n => n.branch === id).sort((a, b) => a.tier - b.tier).map((n): Point => [n.x, n.y])]),
+      color: BRANCHES[id].color,
+    })),
+  ] : []);
 
-  protected readonly titles = computed(() => Object.entries(BRANCHES)
-    .filter(([id]) => id !== 'Core')
-    .flatMap(([id, b]) => {
-      const own = this.nodes().filter(n => n.branch === id);
-      return own.length ? [{ ...b, x: own.reduce((sum, n) => sum + n.x, 0) / own.length }] : [];
-    }));
+  protected readonly titles = computed(() => Object.entries(LIMBS).map(([id, limb]) => ({ ...BRANCHES[id], label: limb.label })));
 
   protected branch(n: Node) { return BRANCHES[n.branch]; }
   protected color(n: Node) { return BRANCHES[n.branch].color; }
   protected icon(n: Node) { return ICONS[n.branch === 'Core' && n.tier === 0 ? 'anvil' : (STAT_ICONS[n.stat] ?? 'shock')]; }
   protected iconPlace(n: Node) {
     const size = n.keystone ? 1.9 : 1.35;
-    return `translate(${n.x - 12 * size} ${n.y + DROP - 12 * size}) scale(${size})`;
+    return `translate(${n.x - 12 * size} ${n.y - 12 * size}) scale(${size})`;
   }
   protected required(n: Node) { return this.nodes().find(p => p.id === n.requires)?.name; }
 }

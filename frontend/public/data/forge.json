@@ -11,8 +11,8 @@
   "requires": "",
   "requiredRank": 1,
   "doubles": false,
-  "x": 650,
-  "y": 690,
+  "x": 966,
+  "y": 770,
   "keystone": true
  },
  {
@@ -27,8 +27,8 @@
   "requires": "Spark",
   "requiredRank": 1,
   "doubles": false,
-  "x": 650,
-  "y": 595,
+  "x": 962,
+  "y": 612,
   "keystone": false
  },
  {
@@ -43,8 +43,8 @@
   "requires": "Foundation",
   "requiredRank": 1,
   "doubles": false,
-  "x": 650,
-  "y": 505,
+  "x": 965,
+  "y": 510,
   "keystone": false
  },
  {
@@ -59,8 +59,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 215,
-  "y": 420,
+  "x": 726,
+  "y": 458,
   "keystone": true
  },
  {
@@ -75,8 +75,8 @@
   "requires": "Hull",
   "requiredRank": 3,
   "doubles": false,
-  "x": 130,
-  "y": 310,
+  "x": 604,
+  "y": 440,
   "keystone": false
  },
  {
@@ -91,8 +91,8 @@
   "requires": "Plating",
   "requiredRank": 1,
   "doubles": false,
-  "x": 215,
-  "y": 210,
+  "x": 510,
+  "y": 392,
   "keystone": false
  },
  {
@@ -107,8 +107,8 @@
   "requires": "Magnet",
   "requiredRank": 2,
   "doubles": false,
-  "x": 130,
-  "y": 110,
+  "x": 452,
+  "y": 298,
   "keystone": true
  },
  {
@@ -123,8 +123,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 445,
-  "y": 400,
+  "x": 856,
+  "y": 408,
   "keystone": true
  },
  {
@@ -139,8 +139,8 @@
   "requires": "Rounds",
   "requiredRank": 2,
   "doubles": false,
-  "x": 385,
-  "y": 300,
+  "x": 768,
+  "y": 370,
   "keystone": false
  },
  {
@@ -155,8 +155,8 @@
   "requires": "Mechanisms",
   "requiredRank": 3,
   "doubles": false,
-  "x": 470,
-  "y": 205,
+  "x": 708,
+  "y": 314,
   "keystone": false
  },
  {
@@ -171,8 +171,8 @@
   "requires": "Piercing",
   "requiredRank": 1,
   "doubles": false,
-  "x": 395,
-  "y": 110,
+  "x": 694,
+  "y": 232,
   "keystone": true
  },
  {
@@ -187,8 +187,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 855,
-  "y": 400,
+  "x": 1070,
+  "y": 408,
   "keystone": true
  },
  {
@@ -203,8 +203,8 @@
   "requires": "Servos",
   "requiredRank": 2,
   "doubles": false,
-  "x": 915,
-  "y": 300,
+  "x": 1158,
+  "y": 370,
   "keystone": false
  },
  {
@@ -219,8 +219,8 @@
   "requires": "Capacitors",
   "requiredRank": 2,
   "doubles": false,
-  "x": 830,
-  "y": 205,
+  "x": 1212,
+  "y": 312,
   "keystone": false
  },
  {
@@ -235,8 +235,8 @@
   "requires": "Optics",
   "requiredRank": 2,
   "doubles": false,
-  "x": 905,
-  "y": 110,
+  "x": 1222,
+  "y": 230,
   "keystone": true
  },
  {
@@ -251,8 +251,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1085,
-  "y": 420,
+  "x": 1200,
+  "y": 458,
   "keystone": true
  },
  {
@@ -267,8 +267,8 @@
   "requires": "Catalyst",
   "requiredRank": 2,
   "doubles": false,
-  "x": 1170,
-  "y": 310,
+  "x": 1322,
+  "y": 440,
   "keystone": false
  },
  {
@@ -283,8 +283,8 @@
   "requires": "SlowFusion",
   "requiredRank": 2,
   "doubles": false,
-  "x": 1085,
-  "y": 210,
+  "x": 1412,
+  "y": 385,
   "keystone": false
  },
  {
@@ -299,8 +299,8 @@
   "requires": "UnstableCore",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1170,
-  "y": 110,
+  "x": 1466,
+  "y": 294,
   "keystone": true
  },
  {
@@ -315,8 +315,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 650,
-  "y": 380,
+  "x": 962,
+  "y": 402,
   "keystone": true
  },
  {
@@ -331,8 +331,8 @@
   "requires": "Brasier",
   "requiredRank": 2,
   "doubles": false,
-  "x": 610,
-  "y": 290,
+  "x": 955,
+  "y": 324,
   "keystone": false
  },
  {
@@ -347,8 +347,8 @@
   "requires": "Bellows",
   "requiredRank": 2,
   "doubles": false,
-  "x": 690,
-  "y": 200,
+  "x": 940,
+  "y": 256,
   "keystone": false
  },
  {
@@ -363,8 +363,8 @@
   "requires": "WhiteHot",
   "requiredRank": 2,
   "doubles": false,
-  "x": 650,
-  "y": 110,
+  "x": 944,
+  "y": 176,
   "keystone": true
  },
  {
@@ -379,8 +379,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1420,
-  "y": 545,
+  "x": 1262,
+  "y": 544,
   "keystone": true
  },
  {
@@ -395,8 +395,8 @@
   "requires": "DroneCore",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1420,
-  "y": 420,
+  "x": 1374,
+  "y": 574,
   "keystone": false
  },
  {
@@ -411,8 +411,8 @@
   "requires": "DroneHold",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1420,
-  "y": 300,
+  "x": 1506,
+  "y": 586,
   "keystone": false
  },
  {
@@ -427,8 +427,8 @@
   "requires": "DroneThrusters",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1420,
-  "y": 180,
+  "x": 1638,
+  "y": 550,
   "keystone": false
  },
  {
@@ -443,8 +443,8 @@
   "requires": "DroneFleet",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1420,
-  "y": 55,
+  "x": 1744,
+  "y": 430,
   "keystone": false
  },
  {
@@ -459,8 +459,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": -30,
-  "y": 600,
+  "x": 664,
+  "y": 546,
   "keystone": true
  },
  {
@@ -475,8 +475,8 @@
   "requires": "FateReroll1",
   "requiredRank": 1,
   "doubles": false,
-  "x": -30,
-  "y": 500,
+  "x": 562,
+  "y": 578,
   "keystone": false
  },
  {
@@ -491,8 +491,8 @@
   "requires": "FateBan1",
   "requiredRank": 1,
   "doubles": false,
-  "x": -30,
-  "y": 400,
+  "x": 455,
+  "y": 588,
   "keystone": false
  },
  {
@@ -507,8 +507,8 @@
   "requires": "FateReroll2",
   "requiredRank": 1,
   "doubles": false,
-  "x": -30,
-  "y": 300,
+  "x": 340,
+  "y": 566,
   "keystone": false
  },
  {
@@ -523,8 +523,8 @@
   "requires": "FateBan2",
   "requiredRank": 1,
   "doubles": false,
-  "x": -30,
-  "y": 200,
+  "x": 240,
+  "y": 512,
   "keystone": false
  },
  {
@@ -539,8 +539,8 @@
   "requires": "FateSkip",
   "requiredRank": 1,
   "doubles": false,
-  "x": -30,
-  "y": 100,
+  "x": 172,
+  "y": 418,
   "keystone": true
  },
  {
@@ -555,8 +555,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 1070,
-  "y": 640,
+  "x": 1482,
+  "y": 902,
   "keystone": false
  },
  {
@@ -571,8 +571,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 450,
-  "y": 640,
+  "x": 722,
+  "y": 765,
   "keystone": true
  },
  {
@@ -587,8 +587,8 @@
   "requires": "Tempering",
   "requiredRank": 1,
   "doubles": false,
-  "x": 850,
-  "y": 640,
+  "x": 1225,
+  "y": 800,
   "keystone": true
  },
  {
@@ -603,8 +603,8 @@
   "requires": "AnvilHeart",
   "requiredRank": 1,
   "doubles": true,
-  "x": 245,
-  "y": 55,
+  "x": 432,
+  "y": 192,
   "keystone": false
  },
  {
@@ -619,8 +619,8 @@
   "requires": "TwinSalvo",
   "requiredRank": 1,
   "doubles": true,
-  "x": 515,
-  "y": 55,
+  "x": 710,
+  "y": 144,
   "keystone": false
  },
  {
@@ -635,8 +635,8 @@
   "requires": "ForgeFrenzy",
   "requiredRank": 1,
   "doubles": true,
-  "x": 770,
-  "y": 55,
+  "x": 960,
+  "y": 92,
   "keystone": false
  },
  {
@@ -651,8 +651,8 @@
   "requires": "Overdrive",
   "requiredRank": 1,
   "doubles": true,
-  "x": 1025,
-  "y": 55,
+  "x": 1214,
+  "y": 142,
   "keystone": false
  },
  {
@@ -667,8 +667,8 @@
   "requires": "ElementHeart",
   "requiredRank": 1,
   "doubles": true,
-  "x": 1275,
-  "y": 55,
+  "x": 1490,
+  "y": 192,
   "keystone": false
  }
 ]
