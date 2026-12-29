@@ -1,6 +1,36 @@
 [
  {
   "version": "Non publié",
+  "title": "Vingt-trois monstres refaits (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Vingt-trois monstres ont un nouveau modèle, plus détaillé, sur les sept territoires : les sept colosses (Ogre fermier, Colosse sarcophage, Ours-souche, Yéti de roche, Brute jaguar, Chevalier déchu, Forban-tonneau), les archers, l&#39;Arbalétrier de garde, la Gargouille et les fantassins de chaque horde. Vie, vitesse et dégâts ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Les sept boss refaits (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les sept boss ont un nouveau modèle, plus détaillé : Roi hanté, Forgeron de lave, Gardien des rivières, Gardien d&#39;écorce, Serpent à plumes, Ver des sables et Capitaine fantôme. Ceux qui ont des jambes marchent d&#39;un pas plus naturel. Leurs attaques gardent la même portée et le même rythme.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Le Gardien d&#39;écorce ne galope plus sur place après sa charge.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Seize conquérants refaits (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Seize conquérants ont un nouveau modèle : visages, armures et tissus redessinés. Le Catcheur garde le sien pour l&#39;instant. Animations, armes et variantes de couleur restent disponibles.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Dark et le Disquaire refaits (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Dark et le Disquaire ont un nouveau modèle, plus détaillé : visage, cheveux, cape et dorures pour Dark ; visage, torsades, casque et blouson pour le Disquaire. Leurs variantes de couleur restent disponibles.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Hauts faits (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li><strong>77 hauts faits</strong> à débloquer : conquête, combat, boss, arsenal, conquérants, Forge, Or, et six secrets.</li>\n<li>Dans le Hall of Fame, un <strong>trophée</strong> à côté du titre (touche T, ou X à la manette) ouvre la liste : les hauts faits débloqués d&#39;abord, les autres en dessous avec leur progression.</li>\n<li>En partie, un bandeau en haut à gauche annonce chaque haut fait débloqué, sans mettre le jeu en pause.</li>\n<li>Les conquérants, les armes, les rangs de Forge et les conquêtes déjà obtenus comptent. Les ennemis abattus, l&#39;Or, les records et les exploits partent de zéro.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Trois conquérants refaits (29/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>La Guerrière, la Technomancienne et la Lancière du lac ont un nouveau modèle : visage, cheveux, armure et vêtements plus fidèles et plus détaillés. Leurs variantes de couleur restent disponibles.</li>\n<li>La natte de la Lancière du lac ne s&#39;enfonce plus dans son dos quand elle court.</li>\n</ul>\n"

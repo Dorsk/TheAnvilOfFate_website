@@ -143,6 +143,8 @@ export const EN: Record<TKey, string> = {
   'credits.lede': 'Third-party resources used by the game and their licenses.',
   'notfound.title': 'Page not found',
   'notfound.back': 'Back to home',
+  'shot.boss.title': 'Seven territories, seven bosses',
+  'shot.boss.text': 'Every territory has its master. To conquer it, you must defeat its final boss.',
   'shot.horde.title': 'Hordes by the hundreds',
   'shot.horde.text': 'Four automatic weapons, extra projectiles and ricochets: hold your ground in the middle of the tide.',
   'shot.fire.title': 'Fire and a thousand ricochets',

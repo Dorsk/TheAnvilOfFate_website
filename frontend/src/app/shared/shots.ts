@@ -11,6 +11,9 @@ export const STILLS: readonly { id: string; title: TKey }[] = [
   { id: 'portail-azteque', title: 'still.portal.title' },
 ];
 
+/** Les sept boss, une seconde chacun (jeu : `capture_videos_site.ps1 -Only boss`). En grand sur l'accueil. */
+export const BOSS_SHOT: Shot = { id: 'boss', title: 'shot.boss.title', text: 'shot.boss.text' };
+
 export const SHOTS: readonly Shot[] = [
   { id: 'chateau-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
   { id: 'chateau-vues', title: 'shot.view.title', text: 'shot.view.text' },

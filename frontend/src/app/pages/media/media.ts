@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { I18n, TPipe } from '../../i18n/i18n';
 import { LazyVideo } from '../../shared/lazy-video';
-import { SHOTS, STILLS } from '../../shared/shots';
+import { BOSS_SHOT, SHOTS, STILLS } from '../../shared/shots';
 
 @Component({
   selector: 'aof-media',
@@ -74,6 +74,6 @@ import { SHOTS, STILLS } from '../../shared/shots';
 })
 export class MediaPage {
   protected readonly i18n = inject(I18n);
-  protected readonly shots = SHOTS;
+  protected readonly shots = [BOSS_SHOT, ...SHOTS];
   protected readonly stills = STILLS;
 }

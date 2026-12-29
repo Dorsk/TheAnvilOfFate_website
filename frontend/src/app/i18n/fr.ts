@@ -141,6 +141,8 @@ export const FR = {
   'credits.lede': 'Les ressources tierces utilisées par le jeu et leurs licences.',
   'notfound.title': 'Page introuvable',
   'notfound.back': 'Retour à l\'accueil',
+  'shot.boss.title': 'Sept territoires, sept boss',
+  'shot.boss.text': 'Chaque territoire a son maître. Pour le conquérir, il faut battre son boss final.',
   'shot.horde.title': 'Des hordes par centaines',
   'shot.horde.text': 'Quatre armes automatiques, des projectiles en plus et des ricochets : tenez bon au milieu de la marée.',
   'shot.fire.title': 'Feu et mille rebonds',

@@ -2,10 +2,12 @@ import { Component, signal } from '@angular/core';
 import { TPipe } from '../../i18n/i18n';
 import { TKey } from '../../i18n/fr';
 import { Features } from '../../shared/features';
+import { LazyVideo } from '../../shared/lazy-video';
+import { BOSS_SHOT } from '../../shared/shots';
 
 @Component({
   selector: 'aof-home',
-  imports: [TPipe, Features],
+  imports: [TPipe, Features, LazyVideo],
   host: { '(window:scroll)': 'updateScroll()', '(window:resize)': 'updateScroll()' },
   styles: `
     /* L'illustration commence sous le menu, pour ne pas couper le titre doré. */
@@ -18,6 +20,10 @@ import { Features } from '../../shared/features';
     .hero .lede { margin: 0 auto; color: var(--ink); }
     h2.sec { text-align: center; font: 600 26px var(--f-display); margin: 0 0 20px; }
     aof-features { margin-top: 56px; }
+    .boss { margin-top: 56px; text-align: center; text-shadow: 0 0 6px var(--void), 0 1px 14px var(--void); }
+    .boss h2.sec { margin-bottom: 8px; }
+    .boss p { margin: 0 auto 20px; color: var(--ink-dim); font-size: 18px; }
+    .boss video { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background: var(--hull); }
     .grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
     .card { background: #131821cc; }
     /* Téléphone : illustration entière en largeur, jamais recadrée. */
@@ -45,6 +51,12 @@ import { Features } from '../../shared/features';
         }
       </div>
     </section>
+    <section class="wrap boss">
+      <h2 class="sec">{{ boss.title | t }}</h2>
+      <p>{{ boss.text | t }}</p>
+      <video [aofLazyVideo]="'images/screens/' + boss.id + '.mp4'" [poster]="'images/screens/' + boss.id + '.jpg'"
+        width="1280" height="720" [attr.aria-label]="boss.title | t"></video>
+    </section>
     <section class="wrap">
       <aof-features [downloadUrl]="downloadUrl" />
     </section>`,
@@ -57,6 +69,7 @@ export class HomePage {
 
   /** Zip de la bêta, hébergé sur Google Drive (à remplacer à chaque nouvelle version). */
   protected readonly downloadUrl = 'https://drive.google.com/uc?export=download&id=1lyp7bgTK220jaQFA_D7SeboQTaKT3Rc6';
+  protected readonly boss = BOSS_SHOT;
   protected readonly pillars: { title: TKey; text: TKey }[] = [
     { title: 'home.p3.title', text: 'home.p3.text' },
     { title: 'home.p2.title', text: 'home.p2.text' },
