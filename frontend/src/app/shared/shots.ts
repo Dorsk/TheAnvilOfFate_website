@@ -5,6 +5,7 @@ export interface Shot { id: string; title: TKey; text: TKey }
 
 /** Une image fixe, montrée seulement dans la galerie : `images/screens/<id>.jpg`. */
 export const STILLS: readonly { id: string; title: TKey }[] = [
+  { id: 'mine-panorama', title: 'still.mine.title' },
   { id: 'chateau-trone', title: 'still.throne.title' },
   { id: 'chateau-banquet', title: 'still.banquet.title' },
   { id: 'chateau-village', title: 'still.village.title' },

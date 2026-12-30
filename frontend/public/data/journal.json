@@ -1,6 +1,84 @@
 [
  {
   "version": "Non publié",
+  "title": "Archers qui visent et lumières de la Mine (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les archers de toutes les cartes, et l&#39;arbalétrier de garde du Château, lèvent leur arme avant de tirer, puis encaissent le recul.</li>\n<li>Les flèches et les carreaux ennemis partent de l&#39;arc ou de l&#39;arbalète.</li>\n<li>Le Bélier de mine laisse un sillage de braises au lieu du givre. Il ralentit toujours autant.</li>\n<li>Mine des Nains : les grandes arcades s&#39;ouvrent sur de vraies salles éclairées. Fenêtres et lanternes ont une lumière plus douce.</li>\n<li>Écran de conquête : nouvelle image de la Mine des Nains.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Les tirs partent de l'arme (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les tirs sortent du bout de l&#39;arme : canon, haut du bâton ou du sceptre, corde de l&#39;arc, pointe de la lance ou du harpon. Une petite étincelle marque le départ.</li>\n<li>Les armes flottantes tirent depuis leur propre pointe.</li>\n<li>La chaîne du harpon reste accrochée à l&#39;arme, l&#39;éclair au bâton, et les javelots reviennent dans la main.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Les conquérants visent leur cible (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Les conquérants se tournent vers l&#39;ennemi qu&#39;ils attaquent. En course, le buste vise pendant que les jambes suivent la direction du joueur. Si l&#39;ennemi est derrière, ils courent à reculons.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>L&#39;Épée longue ne fait plus tourner sur lui-même un conquérant qui n&#39;est pas la Guerrière. Les lames et leurs effets tournent toujours autour de lui.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Saut écrasant animé (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Saut écrasant : les dix-huit conquérants ont enfin une animation. Ils se jettent en avant, lèvent leur arme au-dessus de la tête et frappent le sol, un genou à terre. Mains nues, ils frappent des deux poings.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Le conquérant se tourne toujours dans la direction de son saut. Ses coups d&#39;arme animés attendent l&#39;atterrissage ; les attaques elles-mêmes ne s&#39;arrêtent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Halo de la Forge (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Forge : quand une amélioration est achetée, son halo clignote deux fois, puis reste allumé. Avec « Réduire les flashs », il s&#39;éclaire une seule fois, plus doucement.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouvel écran de montée de niveau (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Écran de montée de niveau refait : cartes teintées par la rareté, qui s&#39;effacent vers le bas pour laisser voir la partie, avec le bonus en grand.</li>\n<li>Chaque carte montre le total avant et après (« Total +24 % → +54 % ») et le niveau (« Niveau 1 → 2 »). Ce total compte les cartes de la partie, pas les bonus de la Forge.</li>\n<li>La rareté se lit aussi par un à quatre points, sans dépendre de la couleur.</li>\n<li>« Choisir » apparaît sur la carte visée. Pendant un bannissement, le bouton Bannir devient « Retour ».</li>\n<li>Descriptions de Perforation, Rebonds et Refroidissement reformulées. Leurs effets ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Monstres de la Mine des Nains (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Six monstres propres à la Mine : Mineur maudit, Croque-charbon, Chauve-souris des galeries, Troll des profondeurs, Arbalétrier du clan perdu et Bélier de mine.</li>\n<li>L&#39;arbalétrier épaule et vise avant de tirer, puis encaisse le recul. Le bélier baisse la tête avant de charger.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Démarche plus naturelle pour ces monstres. Leur vie, leur vitesse et leurs dégâts restent ceux des anciens.</li>\n<li>Le Bélier des glaciers devient le Bélier de la mine.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Mine des Nains, à la place des Cols de pierre (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Mine des Nains : une cité creusée dans les deux falaises d&#39;un torrent souterrain. On y trouve la Grande Forge et ses fourneaux, la Salle des Rois, la place des Artisans, les galeries des Mineurs, une taverne, des maisons à colombages, une roue à eau et une grande cascade.</li>\n<li>Plusieurs ponts traversent le torrent, dont le Grand Pont. Neuf escaliers relient les quais, les places et les terrasses.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Le territoire est plus compact : 300 m sur 450. Les conquêtes déjà enregistrées aux Cols de pierre restent acquises.</li>\n<li>Le torrent apparaît sur la minicarte.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les Cols de pierre et leurs crevasses.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Kalo, le nain cobolist (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Nouveau conquérant à débloquer : Kalo. PV +20, dégâts +10 %, vitesse −10 %. Six variantes de couleur.</li>\n<li>Nouvelle arme : la Pioche du Commit. Elle frappe devant vous et grave une rune sur chaque ennemi touché, cinq au plus par ennemi. Au cinquième coup, le Push fait exploser toutes les runes.</li>\n<li>Son évolution, la Grande Fusion (avec le Catalyseur) : les runes qui explosent se gravent sur les ennemis voisins.</li>\n<li>Nouveau sort, propre à Kalo : Retour arrière. Il vous ramène là où vous étiez 3 s plus tôt et rend les PV perdus depuis. Recharge 18 s. Il remplace le troisième sort équipé.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Réglages graphiques : confort visuel et affichage (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Mode daltonien (rouge, vert ou bleu), avec une force réglable.</li>\n<li>Intensité des effets, de 30 à 100 % : vos attaques deviennent plus discrètes. Les attaques ennemies et les zones de danger gardent leur éclat. La portée et les dégâts ne changent pas.</li>\n<li>Réduire les flashs : les éclairs ne scintillent plus et l&#39;écran ne rougit plus quand vous êtes touché.</li>\n<li>Densité de l&#39;environnement, sur quatre niveaux : herbe, fleurs et petits détails. Les bâtiments, les arbres et les obstacles restent en place.</li>\n<li>Limites à 75, 165 et 180 images par seconde.</li>\n<li>Après un changement de résolution ou de mode d&#39;affichage, le jeu demande de confirmer. Sans réponse, l&#39;affichage précédent revient au bout de 15 secondes.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Quand une autre fenêtre est au premier plan, le jeu se limite à 30 images par seconde.</li>\n<li>« Réinitialiser » adapte de nouveau la qualité à l&#39;ordinateur.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>La résolution est grisée en « Fenêtré sans bordure », où elle n&#39;avait aucun effet.</li>\n<li>« Qualité globale » ne modifie plus l&#39;échelle de rendu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Hall of Fame refait (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Hall of Fame : même style que Conquête et l&#39;historique, sur les fonds animés de l&#39;accueil. Le fond change à chaque ouverture.</li>\n<li>Les périodes sont à gauche, avec « Historique » et « Hauts faits » en dessous. Le podium, le classement et le panneau de participation sont redessinés.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Hall of Fame et historique : les flèches et la croix de la manette pouvaient déplacer la sélection entre les boutons au lieu de changer de période, de conquérant ou de partie.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Historique des parties (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Hall of Fame : un bouton « Historique » (touche H, ou View à la manette) montre les 50 dernières parties. Pour chacune : résultat, durée, ennemis éliminés, niveau, Or gagné, territoires traversés, armes avec leur part des dégâts, et améliorations.</li>\n<li>Une partie qui enchaîne plusieurs territoires par les portails tient sur une seule ligne.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>L&#39;ancienne page Galaxie et son bouton dans l&#39;écran de conquête. Le choix de la planète se fait dans la liste à gauche de cet écran.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "La Plaine aux rivières refaite de zéro : l'Île du Moulin (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>La Plaine aux rivières est une nouvelle carte, plus petite et bien plus dense (480 m de côté au lieu de 2 km). Un village médiéval occupe une île : place de marché, église, moulin à vent, moulin à eau, pontons. Autour : fermes, blé, lavande, vignes, potagers et vergers.</li>\n<li>La rivière ne se traverse que par sept ponts.</li>\n<li>Les maisons et les arbres s&#39;ouvrent quand ils cachent le conquérant.</li>\n<li>Minicarte de la Plaine : les bâtiments sont en brun, la rivière en bleu.</li>\n<li>Le Gardien des rivières ne s&#39;affaiblit plus loin de l&#39;eau.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Images des territoires à jour (29/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Écran de conquête : les images des sept territoires montrent la nouvelle Pyromane.</li>\n</ul>\n"
@@ -22,6 +100,12 @@
   "title": "Seize conquérants refaits (29/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Seize conquérants ont un nouveau modèle : visages, armures et tissus redessinés. Le Catcheur garde le sien pour l&#39;instant. Animations, armes et variantes de couleur restent disponibles.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouveaux réglages graphiques (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Paramètres &gt; Graphismes : <strong>Netteté</strong>, <strong>Flou de mouvement</strong>, <strong>Textures</strong> et <strong>Post-traitement</strong>. L&#39;image par défaut ne change pas.</li>\n</ul>\n"
  },
  {
   "version": "Non publié",
