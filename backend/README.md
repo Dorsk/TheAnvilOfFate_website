@@ -65,7 +65,7 @@ Le jeu s'identifie avec `Authorization: Bearer <id>.<secret>`. Pour chaque parti
 .\scripts\suspects.ps1 -Valider <id>    # rien à signaler
 ```
 
-Sont signalés : inscription à une planète élevée, refus répétés, trop d'ennemis par seconde, parties identiques, trop d'heures en un jour. Un signalement n'est pas une preuve et ne masque personne. Seuils : `anvil.suspicious-*` dans `application.properties`, à ajuster avec de vraies parties.
+Sont signalés : inscription à une planète élevée, refus répétés, trop d'ennemis par seconde, parties identiques, trop d'heures en un jour, conquérant ou territoire inconnu du jeu. Un signalement n'est pas une preuve et ne masque personne. Seuils : `anvil.suspicious-*` dans `application.properties`, à ajuster avec de vraies parties.
 
 Une planète est refusée si la précédente n'a pas été conquise. À l'inscription, et quand on rejoint de nouveau le classement, le jeu déclare la planète déjà atteinte : le service ne peut pas la vérifier, il la signale à partir de la planète 10.
 
@@ -83,7 +83,7 @@ Une planète est refusée si la précédente n'a pas été conquise. À l'inscri
 
 ## Régler
 
-Les limites (durée, ennemis par seconde, envois par minute) sont dans `src/main/resources/application.properties`. Si `RunDuration` change dans le jeu, adapter `anvil.min-victory-seconds`, sinon les victoires seront refusées. De même, `anvil.gold-per-planet` suit `DifficultyFragmentsPerPlanet`, et `anvil.max-bonus-gold` couvre les primes et le butin. Les pseudos interdits sont dans `pseudos-refuses.txt`.
+Les limites (durée, ennemis par seconde, envois par minute) sont dans `src/main/resources/application.properties`. Si `RunDuration` change dans le jeu, adapter `anvil.min-victory-seconds`, sinon les victoires seront refusées. De même, `anvil.gold-per-planet` suit `DifficultyFragmentsPerPlanet`, et `anvil.max-bonus-gold` couvre les primes et le butin. À chaque nouveau conquérant ou territoire du jeu, compléter `anvil.known-characters` ou `anvil.known-territories`. Les pseudos interdits sont dans `pseudos-refuses.txt`.
 
 Variables : `ANVIL_DB_URL`, `ANVIL_DB_USER`, `ANVIL_DB_PASSWORD`, `ANVIL_ADDRESS`, `ANVIL_PORT`, `ANVIL_ORIGINS`, `ANVIL_ADMIN_TOKEN`, `ANVIL_CACHE_SECONDS`.
 

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr" data-v="a">
+<head>
+<meta charset="utf-8">
+<title>Maquette : fond de l'accueil</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Chakra+Petch:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../frontend/src/styles.css">
+<style>
+/* --- Repris du site --- */
+.site-header{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--rule);background:#07090dee;backdrop-filter:blur(8px)}
+.bar{max-width:var(--wrap);height:54px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:800 17px var(--f-display);letter-spacing:.06em;white-space:nowrap}
+.brand b{color:var(--ember)}
+.main-nav{display:flex;gap:2px;margin-left:auto}
+.main-nav span{padding:6px;font-size:15px;white-space:nowrap;color:var(--ink-dim);font-weight:500}
+@media(max-width:1190px){.main-nav{display:none}}
+main{position:relative;z-index:1;padding-bottom:140px}
+.hero{padding:28px 20px 40px;text-align:center}
+.hero .lede{margin:0 auto}
+.framed{display:block;width:100%;height:auto;margin-bottom:22px;border:1px solid var(--rule);border-radius:12px}
+.grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+h2.sec{text-align:center;font:600 26px var(--f-display);margin:0 0 20px}
+.features{display:grid;gap:40px;margin-top:56px}
+.feature{display:grid;grid-template-columns:1.7fr 1fr;gap:28px;align-items:center}
+.feature:nth-child(even) img{order:2}
+.feature:nth-child(even){grid-template-columns:1fr 1.7fr}
+.feature img{display:block;width:100%;border:1px solid var(--rule-strong);border-radius:12px}
+.feature h3{margin:0 0 8px;font:600 24px var(--f-display)}
+.feature p{margin:0;color:var(--ink-dim);font-size:18px}
+@media(max-width:800px){.feature,.feature:nth-child(even){grid-template-columns:1fr}.feature:nth-child(even) img{order:0}}
+
+/* --- Fond : l'image commence sous le menu pour ne pas couper le titre doré --- */
+:root{--top:40px;--art-h:min(56.28vw,calc(100vh - var(--top)))}
+.bg{display:none;left:0;right:0;top:var(--top);z-index:0;pointer-events:none;overflow:hidden}
+.bg img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.bg i{position:absolute;inset:0}
+html:not([data-v=now]) .framed{display:none}
+html:not([data-v=now]) .site-header{background:#07090d99;border-bottom-color:#262f3f66}
+html:not([data-v=now]) .hero :is(.eyebrow,.lede){text-shadow:0 0 6px #07090d,0 1px 14px #07090d}
+html:not([data-v=now]) .hero .lede{color:var(--ink)}
+
+/* A : défile avec la page et se fond dans le noir */
+[data-v=a] .bg{display:block;position:absolute;height:var(--art-h);
+  -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 62%,transparent);mask-image:linear-gradient(transparent,#000 5%,#000 62%,transparent)}
+[data-v=a] .hero,[data-v=c] .hero{padding-top:calc(var(--art-h) - 160px)}
+
+/* B et C : image fixe derrière la page */
+:is([data-v=b],[data-v=c]) .bg{display:block;position:fixed;bottom:0}
+:is([data-v=b],[data-v=c]) .bg img{opacity:var(--art,1)}
+[data-v=c] .bg i{background:linear-gradient(transparent 55%,#07090d 97%);opacity:var(--veil,1)}
+[data-v=b] .hero{padding-top:36vh;padding-bottom:12vh}
+:is([data-v=b],[data-v=c]) .card{background:#131821cc;backdrop-filter:blur(6px)}
+:is([data-v=b],[data-v=c]) :is(.feature p,h2.sec,.feature h3){text-shadow:0 0 6px #07090d,0 1px 12px #07090d}
+:is([data-v=b],[data-v=c]) .feature p{color:#c9d1e0}
+
+/* Téléphone : image entière en largeur, jamais recadrée */
+@media(max-width:800px){
+  .demo{flex-direction:row;flex-wrap:wrap;right:10px;left:10px;width:auto}
+  .bg{bottom:auto!important;height:56.28vw!important;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+  :root{--top:54px}
+  html:not([data-v=now]) .hero{padding-top:calc(56.28vw + 8px);padding-bottom:40px}
+}
+
+/* --- Barre de la maquette --- */
+.demo{position:fixed;z-index:50;right:16px;bottom:16px;display:flex;flex-direction:column;align-items:stretch;gap:8px;width:max-content;max-width:calc(100vw - 20px);padding:10px 12px;border:1px solid var(--rule-strong);border-radius:12px;background:#0c0f15f5;box-shadow:0 8px 30px #000a}
+.demo button{padding:8px 14px;border:1px solid var(--rule-strong);border-radius:8px;background:var(--hull-2);color:var(--ink);font:600 15px var(--f-body);cursor:pointer}
+.demo button[aria-pressed=true]{border-color:var(--ember);background:#d94a12;color:#fff}
+.demo label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;font-size:14px;color:var(--ink-dim)}
+.demo input{accent-color:var(--ember);width:130px}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><img src="../frontend/public/images/brand/artwork.webp" alt=""><i></i></div>
+<header class="site-header"><div class="bar">
+  <span class="brand"><img src="../frontend/public/images/brand/logo-96.webp" width="32" height="32" alt=""><span>ANVIL <b>OF FATE</b></span></span>
+  <div class="main-nav"><span>Le jeu</span><span>Personnages</span><span>Armes</span><span>La Forge</span><span>Territoires</span><span>Hall of Fame</span><span>Journal de bord</span><span>Feuille de route</span><span>Médias</span></div>
+</div></header>
+<main>
+  <section class="hero wrap">
+    <img class="framed" src="../frontend/public/images/brand/artwork.webp" alt="Anvil of Fate">
+    <p class="eyebrow">Survie · Forge · Conquête</p>
+    <p class="lede">Nous sommes les Conquérants. Affrontez les hordes, forgez vos améliorations et partez à la conquête de la galaxie, planète par planète.</p>
+  </section>
+  <section class="wrap">
+    <h2 class="sec">Les trois piliers</h2>
+    <div class="grid">
+      <article class="card"><h3>Survivre</h3><p>Dix minutes par partie, des vagues qui durcissent, des armes et des compétences à combiner.</p></article>
+      <article class="card"><h3>Forger</h3><p>L’Or gagné nourrit la Forge : un arbre d’améliorations permanentes à plusieurs branches.</p></article>
+      <article class="card"><h3>Conquérir</h3><p>Conquérez les sept territoires d’une planète, puis passez à la suivante, sans fin.</p></article>
+    </div>
+  </section>
+  <section class="wrap features">
+    <article class="feature"><img src="../frontend/public/images/screens/chateau-iso.jpg" alt=""><div><h3>Des hordes par centaines</h3><p>Quatre armes automatiques, des projectiles en plus et des ricochets : tenez bon au milieu de la marée.</p><p style="margin-top:22px"><span class="btn primary">Télécharger la bêta 0.5.0</span></p></div></article>
+    <article class="feature"><img src="../frontend/public/images/screens/chateau-vues.jpg" alt=""><div><h3>Deux façons de voir</h3><p>Vue isométrique ou troisième personne : changez à tout moment, d’une seule touche, même au cœur de la horde.</p></div></article>
+    <article class="feature"><img src="../frontend/public/images/screens/pyromane.jpg" alt=""><div><h3>Feu et mille rebonds</h3><p>La Pyromane décoche des Flèches aux mille rebonds, au milieu de ses boules de feu.</p></div></article>
+  </section>
+</main>
+<div class="demo" role="group" aria-label="Choix de la proposition">
+  <button data-set="now">Actuel</button>
+  <button data-set="a">A · Fondu</button>
+  <button data-set="b">B · Fond fixe</button>
+  <button data-set="c">C · Combiné</button>
+  <label id="dose"><span>Intensité</span><output>30 %</output><input type="range" min="10" max="70" value="30"></label>
+</div>
+<script>
+const root = document.documentElement, dose = document.getElementById('dose');
+const range = dose.querySelector('input'), out = dose.querySelector('output');
+function paint() {
+  const v = root.dataset.v, low = range.value / 100;
+  // C : de pleine intensité à l'intensité choisie sur les 70 premiers % d'écran défilés
+  const t = v === 'c' ? Math.min(1, scrollY / (innerHeight * .7)) : 1;
+  root.style.setProperty('--art', 1 + (low - 1) * t);
+  root.style.setProperty('--veil', 1 - t);
+  out.value = range.value + ' %';
+}
+function choose(v) {
+  root.dataset.v = v;
+  dose.hidden = v !== 'b' && v !== 'c';
+  document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === v));
+  history.replaceState(null, '', '#' + v);
+  scrollTo(0, 0); paint();
+}
+document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => choose(b.dataset.set));
+range.oninput = paint; addEventListener('scroll', paint, { passive: true }); addEventListener('resize', paint);
+const start = location.hash.slice(1);
+choose(['now', 'a', 'b', 'c'].includes(start) ? start : 'a');
+</script>
+</body>
+</html>

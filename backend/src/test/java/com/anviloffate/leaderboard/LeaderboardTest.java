@@ -141,14 +141,14 @@ class LeaderboardTest {
 
     @Test
     void acceptsVictoryWithBossCalledEarly() throws Exception {
-        assertEquals(List.of("accepted"), send(join("Audace"), run("Soldier", 1, 400, 4000, true, 0)));
-        assertEquals(List.of("refused"), send(join("Triche"), run("Soldier", 1, 300, 1000, true, 0)));
+        assertEquals(List.of("accepted"), send(join("Audace"), run("Recruit", 1, 400, 4000, true, 0)));
+        assertEquals(List.of("refused"), send(join("Triche"), run("Recruit", 1, 300, 1000, true, 0)));
     }
 
     @Test
     void countsWonAndLostTimeWithoutTenMinuteCap() throws Exception {
         Player player = join("Dorsk");
-        assertEquals(List.of("accepted", "accepted"), send(player, run("Soldier", 1, 840, 500, true, 1000), run("Soldier", 1, 120, 20, false, 0)));
+        assertEquals(List.of("accepted", "accepted"), send(player, run("Recruit", 1, 840, 500, true, 1000), run("Recruit", 1, 120, 20, false, 0)));
         JsonNode me = board("planets", "day", player).get("me");
         assertEquals(960, me.get("seconds").asLong());
         assertEquals(520, me.get("kills").asLong());
@@ -160,9 +160,9 @@ class LeaderboardTest {
         Player slow = join("Lent");
         Player fast = join("Rapide");
         Player farmer = join("Fermier");
-        send(slow, run("Soldier", 1, 900, 1, true, 5000), run("Soldier", 2, 900, 1, true, 0));
-        send(fast, run("Soldier", 1, 700, 1, true, 5000), run("Soldier", 2, 700, 1, true, 0));
-        send(farmer, run("Soldier", 1, 600, 1, true, 5000), run("Mage", 1, 600, 1, true, 3000), run("Soldier", 1, 600, 1, true, 0));
+        send(slow, run("Recruit", 1, 900, 1, true, 5000), run("Recruit", 2, 900, 1, true, 0));
+        send(fast, run("Recruit", 1, 700, 1, true, 5000), run("Recruit", 2, 700, 1, true, 0));
+        send(farmer, run("Recruit", 1, 600, 1, true, 5000), run("Technomancer", 1, 600, 1, true, 3000), run("Recruit", 1, 600, 1, true, 0));
         assertEquals(List.of("Rapide", "Lent", "Fermier"), names(board("planets", "day", null)));
         assertEquals(1, board("planets", "day", farmer).get("me").get("planets").asInt());
     }
@@ -185,9 +185,9 @@ class LeaderboardTest {
         Player rich = join("Riche");
         Player poor = join("Pauvre");
         assertEquals(List.of("accepted", "accepted"),
-                send(rich, run("Soldier", 1, 600, 500, true, 5000, 700), run("Mage", 1, 120, 20, false, 0, 40)));
-        assertEquals(List.of("accepted", "refused", "refused"), send(poor, run("Soldier", 1, 600, 900, false, 5000, 300),
-                run("Soldier", 1, 60, 10, false, 3000, 1_000_000), run("Soldier", 1, 60, 10, false, 0, -5)));
+                send(rich, run("Recruit", 1, 600, 500, true, 5000, 700), run("Technomancer", 1, 120, 20, false, 0, 40)));
+        assertEquals(List.of("accepted", "refused", "refused"), send(poor, run("Recruit", 1, 600, 900, false, 5000, 300),
+                run("Recruit", 1, 60, 10, false, 3000, 1_000_000), run("Recruit", 1, 60, 10, false, 0, -5)));
         assertEquals(List.of("Riche", "Pauvre"), names(board("gold", "week", null)));
         assertEquals(740, board("gold", "all", rich).get("me").get("gold").asLong());
         assertEquals(List.of("Pauvre", "Riche"), names(board("kills", "day", null)));
@@ -197,21 +197,21 @@ class LeaderboardTest {
     void refusesAPlanetBeforeThePreviousOneIsConquered() throws Exception {
         Player player = join("Dorsk", 1);
         assertEquals(List.of("refused", "accepted", "refused", "accepted", "accepted", "refused"), send(player,
-                run("Soldier", 2, 700, 1, true, 20_000), // la 1 n'est pas prise
-                run("Soldier", 1, 300, 1, false, 18_000),
-                run("Soldier", 2, 300, 1, false, 16_000), // la 1 est jouée, pas prise
-                run("Soldier", 1, 700, 1, true, 14_000),
-                run("Soldier", 2, 700, 1, true, 12_000),
-                run("Soldier", 4, 700, 1, true, 10_000)));
+                run("Recruit", 2, 700, 1, true, 20_000), // la 1 n'est pas prise
+                run("Recruit", 1, 300, 1, false, 18_000),
+                run("Recruit", 2, 300, 1, false, 16_000), // la 1 est jouée, pas prise
+                run("Recruit", 1, 700, 1, true, 14_000),
+                run("Recruit", 2, 700, 1, true, 12_000),
+                run("Recruit", 4, 700, 1, true, 10_000)));
         Player veteran = join("Vétéran", 8);
-        assertEquals(List.of("accepted", "accepted", "refused"), send(veteran, run("Soldier", 8, 700, 1, true, 9000),
-                run("Soldier", 9, 700, 1, false, 5000), run("Soldier", 10, 700, 1, false, 1000)));
+        assertEquals(List.of("accepted", "accepted", "refused"), send(veteran, run("Recruit", 8, 700, 1, true, 9000),
+                run("Recruit", 9, 700, 1, false, 5000), run("Recruit", 10, 700, 1, false, 1000)));
         // De retour après une pause : le jeu déclare sa nouvelle avance.
         assertEquals(204, call("PATCH", "/v1/players/me", veteran.auth(), "{\"pseudo\":\"Vétéran\",\"startPlanet\":12}").statusCode());
-        assertEquals(List.of("accepted"), send(veteran, run("Soldier", 12, 200, 1, false, 0)));
+        assertEquals(List.of("accepted"), send(veteran, run("Recruit", 12, 200, 1, false, 0)));
         // Inscrit avant ce contrôle.
         db.sql("update players set start_planet = null").update();
-        assertEquals(List.of("accepted"), send(player, run("Soldier", 30, 200, 1, false, 0)));
+        assertEquals(List.of("accepted"), send(player, run("Recruit", 30, 200, 1, false, 0)));
     }
 
     String suspects() throws Exception {
@@ -224,18 +224,20 @@ class LeaderboardTest {
     @Test
     void reportsSuspectsUntilReviewed() throws Exception {
         Player honest = join("Honnête", 3);
-        send(honest, run("Soldier", 1, 700, 1500, true, 9000, 90), run("Soldier", 1, 650, 1400, true, 0, 80));
+        send(honest, run("Recruit", 1, 700, 1500, true, 9000, 90), run("Recruit", 1, 650, 1400, true, 0, 80));
         assertEquals("[]", suspects());
 
         join("Déclare", 50);
         Player fast = join("Rapide", 1);
-        send(fast, run("Soldier", 1, 600, 30_000, false, 0));
+        send(fast, run("Recruit", 1, 600, 30_000, false, 0));
         Player copy = join("Copie", 1);
-        send(copy, run("Soldier", 1, 700, 900, false, 9000, 50), run("Soldier", 1, 700, 900, false, 6000, 50), run("Soldier", 1, 700, 900, false, 3000, 50));
+        send(copy, run("Recruit", 1, 700, 900, false, 9000, 50), run("Recruit", 1, 700, 900, false, 6000, 50), run("Recruit", 1, 700, 900, false, 3000, 50));
         Player refused = join("Refusé", 1);
-        send(refused, run("Soldier", 5, 700, 1, true, 9000), run("Soldier", 6, 700, 1, true, 6000), run("Soldier", 7, 700, 1, true, 3000));
+        send(refused, run("Recruit", 5, 700, 1, true, 9000), run("Recruit", 6, 700, 1, true, 6000), run("Recruit", 7, 700, 1, true, 3000));
+        Player inventor = join("Inventeur", 1);
+        assertEquals(List.of("accepted"), send(inventor, run("Imaginaire", 1, 300, 10, false, 0)));
         String found = suspects();
-        for (String expected : List.of("planète 50", "50.0 ennemis par seconde", "parties identiques", "3 parties refusées", "planète précédente non conquise")) {
+        for (String expected : List.of("planète 50", "50.0 ennemis par seconde", "parties identiques", "3 parties refusées", "nom inconnu du jeu (Imaginaire)", "planète précédente non conquise")) {
             assertTrue(found.contains(expected), expected + " : " + found);
         }
         assertTrue(!found.contains("Honnête"), found);
@@ -251,7 +253,7 @@ class LeaderboardTest {
     void reportsTooManyHoursInADay() throws Exception {
         Player player = join("Insomniaque", 1);
         clock.now = Instant.parse("2026-12-30T23:59:00Z");
-        send(player, run("Soldier", 1, 36_100, 5000, false, 0), run("Soldier", 1, 36_200, 4000, false, 37_000));
+        send(player, run("Recruit", 1, 36_100, 5000, false, 0), run("Recruit", 1, 36_200, 4000, false, 37_000));
         assertTrue(suspects().contains("plus de 20 h"), suspects());
     }
 
@@ -260,7 +262,7 @@ class LeaderboardTest {
         Player player = join("Dorsk");
         // Lundi 1er février 2027, 00:10 UTC : partie finie dimanche 31 janvier à 23:50.
         clock.now = Instant.parse("2027-02-01T00:10:00Z");
-        send(player, run("Soldier", 1, 300, 10, false, 1200), run("Soldier", 1, 300, 5, false, 0));
+        send(player, run("Recruit", 1, 300, 10, false, 1200), run("Recruit", 1, 300, 5, false, 0));
         for (String period : List.of("day", "week", "month")) {
             assertEquals(5, board("kills", period, player).get("me").get("kills").asInt(), period);
         }
@@ -273,14 +275,14 @@ class LeaderboardTest {
     @Test
     void countsVeryLateRunsAtReception() throws Exception {
         Player player = join("Dorsk");
-        send(player, run("Soldier", 1, 300, 10, false, Duration.ofDays(20).toSeconds()));
+        send(player, run("Recruit", 1, 300, 10, false, Duration.ofDays(20).toSeconds()));
         assertEquals(10, board("kills", "day", player).get("me").get("kills").asInt());
     }
 
     @Test
     void countsTheSameRunOnce() throws Exception {
         Player player = join("Dorsk");
-        RunService.Run run = run("Soldier", 1, 300, 10, false, 0);
+        RunService.Run run = run("Recruit", 1, 300, 10, false, 0);
         assertEquals(List.of("accepted"), send(player, run));
         assertEquals(List.of("duplicate"), send(player, run));
         assertEquals(10, board("kills", "day", player).get("me").get("kills").asInt());
@@ -291,19 +293,19 @@ class LeaderboardTest {
         Player player = join("Dorsk");
         UUID id = UUID.randomUUID();
         assertEquals(List.of("refused", "refused", "refused", "refused", "accepted", "refused"), send(player,
-                run("Soldier", 1, 100, 1, true, 50_000), // victoire avant le boss
-                run("Soldier", 1, 10, 100_000, false, 40_000),
+                run("Recruit", 1, 100, 1, true, 50_000), // victoire avant le boss
+                run("Recruit", 1, 10, 100_000, false, 40_000),
                 new RunService.Run(id, "x'; drop", "Plain", 1, 1, 0, 60, false, false, false, false, false, 30_000),
-                new RunService.Run(id, "Soldier", "Plain", 1, 1, 0, 600, false, false, false, true, false, 30_000), // prise sans victoire
-                run("Soldier", 1, 600, 1, false, 100),
-                run("Soldier", 1, 600, 1, false, 300))); // chevauche la précédente
+                new RunService.Run(id, "Recruit", "Plain", 1, 1, 0, 600, false, false, false, true, false, 30_000), // prise sans victoire
+                run("Recruit", 1, 600, 1, false, 100),
+                run("Recruit", 1, 600, 1, false, 300))); // chevauche la précédente
     }
 
     @Test
     void acceptsRunsPlayedBackToBack() throws Exception {
         Player player = join("Dorsk");
         assertEquals(List.of("accepted", "accepted", "accepted"),
-                send(player, run("Soldier", 1, 700, 1, false, 1405), run("Soldier", 1, 700, 1, false, 703), run("Soldier", 1, 700, 1, false, 0)));
+                send(player, run("Recruit", 1, 700, 1, false, 1405), run("Recruit", 1, 700, 1, false, 703), run("Recruit", 1, 700, 1, false, 0)));
     }
 
     @Test
@@ -319,7 +321,7 @@ class LeaderboardTest {
     @Test
     void protectsRenamesAndErases() throws Exception {
         Player player = join("Dorsk");
-        send(player, run("Soldier", 1, 300, 10, false, 0));
+        send(player, run("Recruit", 1, 300, 10, false, 0));
         assertEquals(401, call("PATCH", "/v1/players/me", "Bearer " + player.id() + ".faux", "{\"pseudo\":\"Voleur\"}").statusCode());
         assertEquals(401, call("POST", "/v1/runs", null, "{\"runs\":[]}").statusCode());
         assertEquals(204, call("PATCH", "/v1/players/me", player.auth(), "{\"pseudo\":\"Nouveau\"}").statusCode());
@@ -333,7 +335,7 @@ class LeaderboardTest {
     @Test
     void hidesPlayersAndRebuildsTotals() throws Exception {
         Player cheater = join("Tricheur");
-        send(cheater, run("Soldier", 1, 300, 10, false, 0));
+        send(cheater, run("Recruit", 1, 300, 10, false, 0));
         String path = "/admin/players/" + cheater.id() + "/hide";
         assertEquals(404, call("POST", path, null, null).statusCode());
         assertEquals(204, call("POST", path, null, null, "X-Admin-Token", "test-admin").statusCode());
@@ -349,7 +351,7 @@ class LeaderboardTest {
         Player last = null;
         for (int index = 1; index <= 12; ++index) {
             last = join("Joueur " + index);
-            send(last, run("Soldier", 1, 300, 100 - index, false, 0));
+            send(last, run("Recruit", 1, 300, 100 - index, false, 0));
         }
         JsonNode page = board("kills", "month", last);
         assertEquals(10, page.get("rows").size());

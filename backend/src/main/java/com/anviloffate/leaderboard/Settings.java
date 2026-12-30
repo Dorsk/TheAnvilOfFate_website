@@ -22,5 +22,7 @@ public record Settings(
         int suspiciousKillsPerSecond,
         int suspiciousRefusals,
         int suspiciousRepeats,
-        int suspiciousHoursPerDay) {
+        int suspiciousHoursPerDay,
+        List<String> knownCharacters,
+        List<String> knownTerritories) {
 }
