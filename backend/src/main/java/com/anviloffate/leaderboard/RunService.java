@@ -78,14 +78,20 @@ public class RunService {
                 continue;
             }
             Instant counted = run.ageSeconds() > settings.lateHours() * 3600L ? now : ended;
-            db.sql("""
+            // L'identifiant peut arriver au même instant par un autre joueur : le premier enregistré compte.
+            int added = db.sql("""
                     insert into runs (id, player_id, character_id, planet, territory, victory, abandoned, interrupted, planet_taken,
                                       third_person, seconds, kills, gold, started_at, ended_at, received_at, counted_at, game_version)
-                    values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""")
+                    values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    on conflict (id) do nothing""")
                     .params(run.id(), player, run.character(), run.planet(), run.territory(), run.victory(), run.abandoned(), run.interrupted(),
                             run.planetTaken(), run.thirdPerson(), run.seconds(), run.kills(), run.gold(), Timestamp.from(started), Timestamp.from(ended),
                             Timestamp.from(now), Timestamp.from(counted), version)
                     .update();
+            if (added == 0) {
+                results.add(new Result(run.id(), "duplicate", null));
+                continue;
+            }
             for (Period period : Period.values()) {
                 touched.add(new Slot(period, period.startOf(counted)));
             }

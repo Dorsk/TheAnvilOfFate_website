@@ -36,6 +36,15 @@ Le service reconnaît ces tables à son premier lancement. Pour changer une tabl
 
 Crée une base jetable à part, lance les tests puis l'efface. La vraie base n'est pas touchée.
 
+## Essai de charge
+
+```powershell
+.\scripts\stress.ps1            # environ une minute
+.\scripts\stress.ps1 -Garder    # laisse le site ouvert avec les faux joueurs
+```
+
+Lance une base jetable, le service et le site, puis envoie des parties comme le jeu : 1 000 joueurs, jusqu'à 600 demandes simultanées, parties truquées et doublons. Vérifie ensuite chaque total. La vraie base n'est pas touchée et tout est effacé à la fin. Les faux joueurs tournent sur le même PC : les débits ne valent que pour comparer.
+
 ## Routes
 
 | Route | Rôle |
