@@ -3,7 +3,7 @@
   "version": "Non publié",
   "title": "Archers qui visent et lumières de la Mine (30/12/2026)",
   "date": "",
-  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les archers de toutes les cartes, et l&#39;arbalétrier de garde du Château, lèvent leur arme avant de tirer, puis encaissent le recul.</li>\n<li>Les flèches et les carreaux ennemis partent de l&#39;arc ou de l&#39;arbalète.</li>\n<li>Le Bélier de mine laisse un sillage de braises au lieu du givre. Il ralentit toujours autant.</li>\n<li>Mine des Nains : les grandes arcades s&#39;ouvrent sur de vraies salles éclairées. Fenêtres et lanternes ont une lumière plus douce.</li>\n<li>Écran de conquête : nouvelles images de la Mine des Nains et de la Plaine aux rivières.</li>\n</ul>\n"
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les archers de toutes les cartes, et l&#39;arbalétrier de garde du Château, lèvent leur arme avant de tirer, puis encaissent le recul.</li>\n<li>Les flèches et les carreaux ennemis partent de l&#39;arc ou de l&#39;arbalète.</li>\n<li>Le Bélier de mine laisse un sillage de braises au lieu du givre. Il ralentit toujours autant.</li>\n<li>Mine : les grandes arcades s&#39;ouvrent sur de vraies salles éclairées. Fenêtres et lanternes ont une lumière plus douce.</li>\n<li>Écran de conquête : nouvelles images de la Mine et de la Plaine aux rivières.</li>\n</ul>\n"
  },
  {
   "version": "Non publié",
@@ -37,15 +37,15 @@
  },
  {
   "version": "Non publié",
-  "title": "Monstres de la Mine des Nains (29/12/2026)",
+  "title": "Monstres de la Mine (29/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Six monstres propres à la Mine : Mineur maudit, Croque-charbon, Chauve-souris des galeries, Troll des profondeurs, Arbalétrier du clan perdu et Bélier de mine.</li>\n<li>L&#39;arbalétrier épaule et vise avant de tirer, puis encaisse le recul. Le bélier baisse la tête avant de charger.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Démarche plus naturelle pour ces monstres. Leur vie, leur vitesse et leurs dégâts restent ceux des anciens.</li>\n<li>Le Bélier des glaciers devient le Bélier de la mine.</li>\n</ul>\n"
  },
  {
   "version": "Non publié",
-  "title": "Mine des Nains, à la place des Cols de pierre (29/12/2026)",
+  "title": "Mine, à la place des Cols de pierre (29/12/2026)",
   "date": "",
-  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Mine des Nains : une cité creusée dans les deux falaises d&#39;un torrent souterrain. On y trouve la Grande Forge et ses fourneaux, la Salle des Rois, la place des Artisans, les galeries des Mineurs, une taverne, des maisons à colombages, une roue à eau et une grande cascade.</li>\n<li>Plusieurs ponts traversent le torrent, dont le Grand Pont. Neuf escaliers relient les quais, les places et les terrasses.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Le territoire est plus compact : 300 m sur 450. Les conquêtes déjà enregistrées aux Cols de pierre restent acquises.</li>\n<li>Le torrent apparaît sur la minicarte.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les Cols de pierre et leurs crevasses.</li>\n</ul>\n"
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Mine : une cité creusée dans les deux falaises d&#39;un torrent souterrain. On y trouve la Grande Forge et ses fourneaux, la Salle des Rois, la place des Artisans, les galeries des Mineurs, une taverne, des maisons à colombages, une roue à eau et une grande cascade.</li>\n<li>Plusieurs ponts traversent le torrent, dont le Grand Pont. Neuf escaliers relient les quais, les places et les terrasses.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Le territoire est plus compact : 300 m sur 450. Les conquêtes déjà enregistrées aux Cols de pierre restent acquises.</li>\n<li>Le torrent apparaît sur la minicarte.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les Cols de pierre et leurs crevasses.</li>\n</ul>\n"
  },
  {
   "version": "Non publié",

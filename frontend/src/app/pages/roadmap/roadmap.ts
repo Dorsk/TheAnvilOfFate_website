@@ -27,7 +27,7 @@ export class RoadmapPage {
   protected readonly phases = [
     { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Effets d’attaque réalistes', 'Armes en lévitation autour du conquérant', 'Vue isométrique ou à la troisième personne'] },
     { title: 'Progression et Forge', state: 'Fait', items: ['Arbre de la Forge : spécialisations, Drone et Destin', 'Améliorations sans rang maximal', 'Conquérants, supports et couleurs à débloquer', 'Hall of Fame : records et planètes conquises'] },
-    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Sept territoires : Désert, Collines, Plaine aux rivières, Mine des Nains, Cité aztèque, Château et Baie des Pirates', 'Équipement gardé d’un portail à l’autre, avec un Péril qui monte'] },
+    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Sept territoires : Désert, Collines, Plaine aux rivières, Mine, Cité aztèque, Château et Baie des Pirates', 'Équipement gardé d’un portail à l’autre, avec un Péril qui monte'] },
     { title: 'Monstres et boss', state: 'Fait', items: ['Un boss à la fin de chacun des sept territoires', 'Des monstres à thème sur chaque carte', 'Des monstres spéciaux, plus durs'] },
     { title: 'Art et animations', state: 'En cours', items: ['Conquérants refaits en 3D, avec des couleurs pièce par pièce', 'Décors des territoires retravaillés', 'Animations de tirs, lancers et incantations à venir'] },
     { title: 'Équilibrage', state: 'En cours', items: ['Difficulté par planète et force du Péril', 'Gains d’Or et prix de la Forge'] },
