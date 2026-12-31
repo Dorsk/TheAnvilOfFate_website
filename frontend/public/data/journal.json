@@ -1,6 +1,84 @@
 [
  {
   "version": "Non publié",
+  "title": "Écran de chargement (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Au lancement d&#39;une partie, l&#39;illustration de la guerrière reste à l&#39;écran avec « Chargement… », le temps que le décor arrive. La partie ne commence qu&#39;ensuite.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Ennemis plus grands (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Mine : un muret borde le pied de la montagne et prolonge les rambardes en haut des escaliers.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Tous les ennemis, les rares et les boss sont 50 % plus grands. Leur zone de collision grandit d&#39;autant ; vie, dégâts, vitesse et portée des attaques ne changent pas.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Fissure au sol : elle touche aussi les rares et les boss les plus grands.</li>\n<li>Mine : des trous dans le sol, surtout en haut des escaliers, faisaient tomber sous la carte. On ne passe plus non plus sous le sol à côté des escaliers. Un héros qui tomberait quand même sous une carte à relief est remis au sol.</li>\n<li>Mine : huit murets et piles qui flottaient en l&#39;air sont retirés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Protection du jeu et corrections (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Sauvegardes : un fichier sans signature est refusé et gardé de côté. Les sauvegardes d&#39;une ancienne bêta, jamais ouvertes avec une version récente, ne sont plus reprises.</li>\n<li>Cartes : seules les améliorations utiles à au moins une arme portée sont proposées.</li>\n<li>Boutique : si Steam ne répond pas dans les dix minutes, un message prévient et les autres achats redeviennent possibles. Une réponse tardive est prise en compte.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Mourir en plein saut : le conquérant retombe au sol au lieu de rester en l&#39;air.</li>\n<li>Portail et fin de territoire : l&#39;XP portée par les drones n&#39;est plus perdue.</li>\n<li>Boss vaincu par une attaque de zone : plus d&#39;ennemis comptés en trop après la victoire.</li>\n<li>Ralentissements : un ralentissement faible n&#39;annule plus un plus fort, et reprend quand celui-ci s&#39;arrête.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Corrections des écrans (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Corrigé</strong></p>\n<ul>\n<li>Conquérants : le prix annoncé pour le conquérant suivant est le vrai prix. Rien n&#39;est annoncé quand c&#39;est le dernier.</li>\n<li>Accueil : le bouton des sauvegardes s&#39;atteint au clavier et à la manette.</li>\n<li>Pause et paramètres en partie : un clic dans le vide ne bloque plus Échap, les flèches ni la manette.</li>\n<li>Boutique : la fenêtre d&#39;achat garde la sélection et n&#39;achète que l&#39;article qu&#39;elle affiche.</li>\n<li>Boutique : changer de collection garde la sélection et efface l&#39;ancien message.</li>\n<li>Sauvegardes : après « Supprimer », un second appui à la manette confirme au lieu d&#39;ouvrir la sauvegarde.</li>\n<li>Forge : la réinitialisation parle de pièces d&#39;or, plus de Fragments.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Écran Équipement refait (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Équipement : armes, passifs, sorts et mouvements tiennent sur un seul tableau, sans défilement, sur le décor de l&#39;accueil. La fiche de l&#39;objet choisi reste ouverte à droite.</li>\n<li>Les objets à débloquer sont gris, sur un fond presque transparent, avec un cadenas jaune. Chaque catégorie affiche le nombre d&#39;objets débloqués.</li>\n<li>La fiche d&#39;un passif indique les armes qu&#39;il fait évoluer, et celle d&#39;un sort son temps de recharge.</li>\n<li>Nouvelle icône pour Régénération, dans le style des autres.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Menus en verre (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Menus : les panneaux non sélectionnés sont transparents, avec un fin filet doré, comme la sauvegarde et la langue de l&#39;accueil. Le brun opaque disparaît.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Jardinier sauvage refait (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Tenue Jardinier sauvage refaite en volume : hibiscus, feuilles, lianes, salopette, chapeau de paille et plantes carnivores.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Sauvegardes protégées (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Une sauvegarde modifiée ou abîmée n&#39;est plus acceptée : le jeu reprend la copie de secours. Les sauvegardes existantes sont conservées.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Une coupure pendant l&#39;enregistrement n&#39;abîme plus la sauvegarde.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Treize nouvelles tenues (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>En boutique : Tapisserie et Gardien du jardin (Archer), Vitrail (Bastion), Champion masqué (Catcheur), Héritier paisible (Dark), Bois peint (Guerrier sismique), Mosaïque et Reine du jardin (Lancière du lac), Coach du champion, Jardinier tranquille et Jardinier sauvage (Puisatier), Archiviste et Archiviste en surcharge (Technomancienne).</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Boutique et tenue Lune (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Boutique, depuis l&#39;accueil : tenues par collection, conquérants, et bientôt armes et effets. Les tenues ne changent que l&#39;apparence.</li>\n<li>Un conquérant se débloque avec de l&#39;Or ou, plus vite, dans la boutique.</li>\n<li>Nouvelle tenue pour la Mage de glace : Lune.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Page Conquérants : les tenues non possédées ont un cadenas et un prix. Un clic ouvre la boutique dessus.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Mine : décors et obstacles pouvaient être décalés de leur place, selon la compilation du jeu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Accueil allégé (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Paramètres et Quitter sont maintenant deux petites icônes en haut à droite, à côté de la langue. Les paramètres ont un vrai engrenage.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Premières tenues (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Quatre tenues à choisir sur la page Conquérants : Soleil pour le Pyromane, Porcelaine pour la Mage de glace, Héritier déchaîné et Carnaval de Venise pour Dark. Elles remplacent leurs variantes de couleur.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Nouveau Catcheur (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Le Catcheur a un nouveau modèle, plus détaillé : plastron, ceinture de champion et gantelets à pistons. Ses coups et ses variantes de couleur sont conservés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Archers qui visent et lumières de la Mine (30/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les archers de toutes les cartes, et l&#39;arbalétrier de garde du Château, lèvent leur arme avant de tirer, puis encaissent le recul.</li>\n<li>Les flèches et les carreaux ennemis partent de l&#39;arc ou de l&#39;arbalète.</li>\n<li>Le Bélier de mine laisse un sillage de braises au lieu du givre. Il ralentit toujours autant.</li>\n<li>Mine : les grandes arcades s&#39;ouvrent sur de vraies salles éclairées. Fenêtres et lanternes ont une lumière plus douce.</li>\n<li>Écran de conquête : nouvelles images de la Mine et de la Plaine aux rivières.</li>\n</ul>\n"
