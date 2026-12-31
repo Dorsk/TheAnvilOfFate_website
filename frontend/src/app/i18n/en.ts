@@ -145,6 +145,8 @@ export const EN: Record<TKey, string> = {
   'notfound.back': 'Back to home',
   'shot.boss.title': 'Seven territories, seven bosses',
   'shot.boss.text': 'Every territory has its master. To conquer it, you must defeat its final boss.',
+  'shot.entrances.title': 'Set out to conquer the territories',
+  'shot.entrances.text': 'Celestial light, a tide of stars, an eclipse, a stone cathedral, golden threads or a tear in space: every run opens with a spectacular arrival.',
   'shot.horde.title': 'Hordes by the hundreds',
   'shot.horde.text': 'Four automatic weapons, extra projectiles and ricochets: hold your ground in the middle of the tide.',
   'shot.fire.title': 'Fire and a thousand ricochets',

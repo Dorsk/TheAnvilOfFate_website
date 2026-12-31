@@ -1,17 +1,17 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { TPipe } from '../i18n/i18n';
 import { LazyVideo } from './lazy-video';
-import { BOSS_SHOT } from './shots';
+import { BOSS_SHOT, Shot } from './shots';
 
-/** Les sept boss, une seconde chacun : le but de chaque territoire. Accueil et page Le jeu. */
+/** Une séquence en grand, titre au-dessus : les sept boss par défaut, ou les entrées en partie. Accueil et page Le jeu. */
 @Component({
   selector: 'aof-boss-reel',
   imports: [TPipe, LazyVideo],
   template: `
-    <h2>{{ boss.title | t }}</h2>
-    <p>{{ boss.text | t }}</p>
-    <video [aofLazyVideo]="'images/screens/' + boss.id + '.mp4'" [poster]="'images/screens/' + boss.id + '.jpg'"
-      width="1280" height="720" [attr.aria-label]="boss.title | t"></video>`,
+    <h2>{{ shot().title | t }}</h2>
+    <p>{{ shot().text | t }}</p>
+    <video [aofLazyVideo]="'images/screens/' + shot().id + '.mp4'" [poster]="'images/screens/' + shot().id + '.jpg'"
+      width="1280" height="720" [attr.aria-label]="shot().title | t"></video>`,
   styles: `
     :host { display: block; text-align: center; text-shadow: 0 0 6px var(--void), 0 1px 14px var(--void); }
     h2 { margin: 0 0 8px; font: 600 26px var(--f-display); }
@@ -20,5 +20,5 @@ import { BOSS_SHOT } from './shots';
   `,
 })
 export class BossReel {
-  protected readonly boss = BOSS_SHOT;
+  readonly shot = input<Shot>(BOSS_SHOT);
 }

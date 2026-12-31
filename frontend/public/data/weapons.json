@@ -34,8 +34,8 @@
   },
   "price": 0,
   "support": {
-   "fr": "Perforation",
-   "en": "Piercing"
+   "fr": "Rebonds",
+   "en": "Bounces"
   },
   "supportPrice": 200,
   "evolution": {
@@ -43,8 +43,8 @@
    "en": "Prismatic Beam"
   },
   "effect": {
-   "fr": "3 rayons qui traversent les rangs",
-   "en": "3 beams that cut through whole ranks"
+   "fr": "3 rayons qui ricochent 4 fois",
+   "en": "3 beams that bounce 4 times"
   }
  },
  {
@@ -241,8 +241,8 @@
  },
  {
   "name": {
-   "fr": "Flèche perforante",
-   "en": "Piercing Arrow"
+   "fr": "Flèche ricochante",
+   "en": "Ricochet Arrow"
   },
   "owner": {
    "fr": "Archer",
@@ -250,8 +250,8 @@
   },
   "price": 0,
   "support": {
-   "fr": "Perforation",
-   "en": "Piercing"
+   "fr": "Rebonds",
+   "en": "Bounces"
   },
   "supportPrice": 200,
   "evolution": {

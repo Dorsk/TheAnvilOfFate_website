@@ -3,6 +3,7 @@ import { TPipe } from '../../i18n/i18n';
 import { TKey } from '../../i18n/fr';
 import { Features } from '../../shared/features';
 import { BossReel } from '../../shared/boss-reel';
+import { ENTRANCES_SHOT } from '../../shared/shots';
 
 @Component({
   selector: 'aof-home',
@@ -48,11 +49,13 @@ import { BossReel } from '../../shared/boss-reel';
       </div>
     </section>
     <section class="wrap"><aof-boss-reel /></section>
+    <section class="wrap"><aof-boss-reel [shot]="entrances" /></section>
     <section class="wrap">
       <aof-features [downloadUrl]="downloadUrl" />
     </section>`,
 })
 export class HomePage {
+  protected readonly entrances = ENTRANCES_SHOT;
   /** Intensité de l'illustration une fois la page défilée. */
   protected readonly backdropOpacity = 0.1;
   /** De 0 (haut de page) à 1 (70 % d'un écran défilé). */

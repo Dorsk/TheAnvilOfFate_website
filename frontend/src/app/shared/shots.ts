@@ -16,6 +16,9 @@ export const STILLS: readonly { id: string; title: TKey }[] = [
 /** Les sept boss, une seconde chacun (jeu : `capture_videos_site.ps1 -Only boss`). En grand sur l'accueil. */
 export const BOSS_SHOT: Shot = { id: 'boss', title: 'shot.boss.title', text: 'shot.boss.text' };
 
+/** Les six entrées en partie à la suite, une carte et un conquérant par effet (jeu : `tools/trailer/entrees.py`). */
+export const ENTRANCES_SHOT: Shot = { id: 'entrees', title: 'shot.entrances.title', text: 'shot.entrances.text' };
+
 export const SHOTS: readonly Shot[] = [
   { id: 'chateau-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
   { id: 'chateau-vues', title: 'shot.view.title', text: 'shot.view.text' },

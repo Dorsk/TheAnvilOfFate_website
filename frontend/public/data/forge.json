@@ -145,9 +145,9 @@
  },
  {
   "id": "Piercing",
-  "name": "Pointes perforantes",
-  "description": "Les projectiles traversent un ennemi de plus par rang.",
-  "stat": "Pierce",
+  "name": "Pointe ricochante",
+  "description": "Les projectiles ricochent une fois de plus par rang.",
+  "stat": "Bounce",
   "maxRank": 2,
   "cost": 120,
   "branch": "Arsenal",

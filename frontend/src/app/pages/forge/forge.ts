@@ -70,7 +70,7 @@ const ICONS: Record<string, string> = {
   magnet: 'M6 4v8a6 6 0 0012 0V4h-4v8a2 2 0 01-4 0V4zM6 8h4M14 8h4',
 };
 const STAT_ICONS: Record<string, string> = {
-  MaxHealth: 'shield', Damage: 'bullet', FireRate: 'gear', Pierce: 'dash', ProjectileCount: 'fire', MoveSpeed: 'dash',
+  MaxHealth: 'shield', Damage: 'bullet', FireRate: 'gear', Bounce: 'dash', ProjectileCount: 'fire', MoveSpeed: 'dash',
   Cooldown: 'gear', Range: 'crosshair', Area: 'shock', EffectDuration: 'bolt', PickupRadius: 'magnet',
   DroneCount: 'magnet', DroneCapacity: 'magnet', DroneSpeed: 'dash',
   RerollCharges: 'reroll', BanCharges: 'ban', SkipUnlock: 'skip', ExtraChoice: 'cards',

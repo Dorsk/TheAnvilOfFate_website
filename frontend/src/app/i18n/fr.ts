@@ -143,6 +143,8 @@ export const FR = {
   'notfound.back': 'Retour à l\'accueil',
   'shot.boss.title': 'Sept territoires, sept boss',
   'shot.boss.text': 'Chaque territoire a son maître. Pour le conquérir, il faut battre son boss final.',
+  'shot.entrances.title': 'Partez à la conquête des territoires',
+  'shot.entrances.text': 'Lumière céleste, marée d\'étoiles, éclipse, cathédrale de pierre, fils d\'or ou déchirure de l\'espace : chaque partie s\'ouvre sur une arrivée spectaculaire.',
   'shot.horde.title': 'Des hordes par centaines',
   'shot.horde.text': 'Quatre armes automatiques, des projectiles en plus et des ricochets : tenez bon au milieu de la marée.',
   'shot.fire.title': 'Feu et mille rebonds',
