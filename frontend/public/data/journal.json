@@ -1,6 +1,18 @@
 [
  {
   "version": "Non publié",
+  "title": "Début de partie adouci (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les ennemis arrivent moins nombreux pendant les premières minutes. À partir de la cinquième minute, rien ne change.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Bâtons des mages (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Pyromane, Mage de glace et Technomancienne tiennent leur bâton au poing, coude plié, à côté du corps, y compris dans leurs tenues.</li>\n<li>Leurs tirs partent de la main qui tient le bâton et non plus de sa tête : boules de feu et éclats de glace filent plus à plat.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Écran de chargement (31/12/2026)",
   "date": "",
   "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Au lancement d&#39;une partie, l&#39;illustration de la guerrière reste à l&#39;écran avec « Chargement… », le temps que le décor arrive. La partie ne commence qu&#39;ensuite.</li>\n</ul>\n"
