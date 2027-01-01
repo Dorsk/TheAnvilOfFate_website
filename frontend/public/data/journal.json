@@ -1,6 +1,108 @@
 [
  {
   "version": "Non publié",
+  "title": "Les tirs ricochent, ils ne traversent plus (01/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Un tir qui touche un ennemi ricoche vers un autre au lieu de le traverser. Lance laser : 2 ricochets. Rayon prismatique : 4. Nova cryogénique et Zéro absolu : 1.</li>\n<li>La Flèche perforante de l&#39;Archer devient la <strong>Flèche ricochante</strong> : 1 ricochet, puis un de plus tous les trois niveaux.</li>\n<li><strong>Rebonds</strong> coûte 200 Or au lieu de 350 et fait évoluer la Lance laser et la Flèche ricochante.</li>\n<li>Dans la Forge, « Pointes perforantes » devient <strong>Pointe ricochante</strong> : +1 ricochet par rang. Les rangs achetés sont gardés.</li>\n<li>Chaque ricochet garde 85 % des dégâts du précédent. L&#39;Amplificateur augmente leur portée.</li>\n</ul>\n<h3>Corrigé</h3>\n<ul>\n<li>Un ricochet repart de l&#39;ennemi touché, et non un peu plus loin.</li>\n<li>Dans la horde, les ricochets ne s&#39;épuisent plus sur place : ils visent un ennemi un peu plus loin et le suivent s&#39;il marche.</li>\n<li>Les tirs d&#39;une même salve se répartissent entre plusieurs cibles.</li>\n</ul>\n<h3>Retiré</h3>\n<ul>\n<li>La carte <strong>Perforation</strong>. Si vous l&#39;aviez achetée, vous recevez Rebonds ; si vous aviez les deux, 200 Or vous sont rendus.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Quatre nouvelles entrées en partie (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Le Soleil noir</strong> : une éclipse projette l&#39;ombre du conquérant ; l&#39;ombre quitte le sol, prend corps, puis l&#39;éclipse s&#39;éteint.</li>\n<li><strong>La Cathédrale de pierre</strong> : le sol se fend, un monolithe gravé d&#39;or surgit et s&#39;ouvre comme une fleur autour du conquérant, avant de retourner sous terre.</li>\n<li><strong>Le Métier des Astres</strong> : deux navettes d&#39;or tissent la silhouette du conquérant, fil par fil, puis ses matières apparaissent.</li>\n<li><strong>La Marée inverse</strong> : une goutte ouvre un miroir d&#39;étoiles, le conquérant émerge de son reflet et une vague l&#39;enveloppe avant de s&#39;évaporer.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li>Une nouvelle partie tire son entrée au hasard parmi cinq, Verrière céleste comprise, jamais deux fois la même de suite. L&#39;arrivée par un portail garde le Pli du destin.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Arrivée par un portail : le Pli du destin (31/12/2026)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Après un portail, une porte s&#39;ouvre comme une étoffe brodée de constellations. Le conquérant sort de l&#39;univers étoilé, court jusqu&#39;au socle et s&#39;arrête ; la fissure se referme, puis le chrono et la horde démarrent.</li>\n<li>Derrière lui, l&#39;espace se fracture depuis la porte vers les deux côtés de l&#39;écran, et ses failles laissent voir une galaxie violette.</li>\n<li>À la troisième personne, la scène est d&#39;abord filmée en vue isométrique, puis la caméra pivote dans le dos du conquérant.</li>\n<li>Elle se passe avec les mêmes touches que l&#39;entrée en partie et respecte « Réduire les flashs ».</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Entrée en partie : la Verrière céleste (31/12/2026)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li>Au début de chaque partie, un rayon de lumière tombe du ciel, une rosace de vitrail s&#39;ouvre au sol et le conquérant descend dans la lumière. Le chrono et la horde ne démarrent qu&#39;une fois la lumière éteinte.</li>\n<li>Un socle de pierre au même dessin marque le départ sur chaque carte. La lumière l&#39;éclaire en s&#39;ouvrant par-dessus. Il remplace l&#39;étoile du Désert et la mosaïque de départ de la Cité aztèque.</li>\n<li>L&#39;entrée se passe avec Espace, Entrée, Échap, le clic gauche, ou A, B et Start à la manette. Elle respecte « Réduire les flashs ».</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Horde adoucie (31/12/2026)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>À partir de 3 minutes, la horde grossit beaucoup moins vite, et ses assauts sont moins violents : environ 30 % d&#39;ennemis en moins sur une partie.</li>\n<li>Chaque ennemi donne plus d&#39;expérience, et l&#39;Or demande moins d&#39;ennemis tués, pour garder à peu près la même progression.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Archer au repos et en mouvement (31/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>L’Archer porte l’arc en travers devant le bassin dans le menu et se déplace ainsi hors tir. Il redresse l’arc pour viser sans changer de prise.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Guerrier sismique (31/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Sur l’écran des personnages, le Guerrier sismique pose son marteau au sol et respire en gardant la main sur le manche.</li>\n<li>En partie, il porte le marteau sur l’épaule droite, même en mouvement. Il le reprend à deux mains pour frapper, puis le ramène sur l’épaule. La portée et le moment d’apparition des fissures restent inchangés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Mine des Nains : roche et sols (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>La montagne est en roche sombre et fendue, avec des veines claires et des coulures humides.</li>\n<li>De vraies parois rocheuses bordent les chemins.</li>\n<li>Le sol change selon l&#39;endroit : terre et gravier près des rails, pierre noircie à la forge, pavés moussus au bord de l&#39;eau.</li>\n<li>Les tas de minerai sont faits de vraies pierres brunes.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>À la troisième personne, la caméra ne traverse plus la montagne de la Mine.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Taille des ennemis (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Tous les ennemis, les rares et les boss sont 30 % plus petits, zone de collision comprise. Vie, dégâts, vitesse et portée ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Plaine aux rivières : le moulin à vent (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Moulin à vent refait : briques nues sous un enduit écaillé, socle de moellons, toit de tuiles posées une à une, deux portes de chêne ferrées et galerie de bois sur jambes de force.</li>\n<li>Ailes : treillis de bois ligaturé, toiles de lin nouées par des cordages, une voile à demi repliée. Le soleil traverse la toile.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Les ailes ne traversent plus le garde-corps de la galerie en tournant.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Plaine aux rivières : une campagne réaliste (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Quatre nouvelles façades de maisons : deux toits de chaume, un balcon fleuri, un enduit ocre usé. Des bûchers s&#39;adossent à une partie des maisons.</li>\n<li>Ronces et mûres, buissons fleuris, roseaux jeunes ou cassés, blé couché, coquelicots en bordure et sentes à travers les champs.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Herbe : de vrais brins, ras au bord des chemins, dressés ou couchés par le vent dans les prés.</li>\n<li>Rives : terre en surplomb avec racines à l&#39;extérieur des méandres, galets à l&#39;intérieur, vase entre les deux. L&#39;eau est moins bleue.</li>\n<li>Église : ardoises posées une à une, faîtage et rampants de pierre, lierre qui grimpe et tourne l&#39;angle de la tour.</li>\n<li>Rues : ornières, flaques, mousse et pavés manquants ; le motif ne se répète plus.</li>\n<li>Arbres : souches, branches tordues et ciel visible entre les bouquets de feuilles. La forêt continue derrière la lisière.</li>\n<li>Buissons regroupés en massifs. L&#39;enduit des maisons tombe par plaques sur la pierre.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Plaine aux rivières : le village en détail (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Lanternes : poteau sur socle de pierre, potence en fer forgé et cage à six pans où brûle une bougie.</li>\n<li>Ponts : pierre de taille, arches à claveaux, piles, parapets, chaussée pavée et réverbères.</li>\n<li>Fenêtres des maisons : on aperçoit une pièce éclairée, ses meubles et ses rideaux à la place d&#39;un aplat orange. L&#39;église a de vrais vitraux.</li>\n<li>Tonneaux, clôtures, meules, tombes, puits, charrettes et étals : formes arrondies et bois irrégulier.</li>\n<li>Fontaine de la place : l&#39;eau coule de quatre becs.</li>\n</ul>\n<p><strong>Corrigé</strong></p>\n<ul>\n<li>Les pontons étaient posés sur l&#39;herbe. Ils avancent maintenant dans la rivière, une barque le long de chacun, et on peut marcher jusqu&#39;au bout.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Une vraie eau sur toutes les cartes (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Rivières de la Plaine, torrent de la Mine, lac et canaux de la Cité aztèque, mer des Pirates, fontaines et lac du Château : vraies vagues, écume en dentelle et reflets du soleil, avec les couleurs propres à chaque lieu.</li>\n<li>Baie des Pirates : hauts-fonds clairs et vagues qui viennent mourir sur le sable.</li>\n<li>Collines : les deux blocs bleus deviennent de vraies chutes de 24 m, avec brume et bassin bordé de rochers.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Désert rouge : une vraie cascade à l'oasis (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>L&#39;oasis du Désert rouge : une cascade de 13 m tombe de la falaise dans le bassin, à la place des vasques en gradins. Brume et écume au pied, roche mouillée, filet d&#39;eau à côté.</li>\n<li>L&#39;eau du bassin : vraies vagues, fond de gravier visible, reflets du soleil au fond et écume sur les bords.</li>\n<li>Quand la source est tarie, la cascade s&#39;arrête aussi, puis repart avec l&#39;eau.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Désert rouge refait : Les Cinq Feux (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Une nouvelle carte du Désert rouge, plus compacte (500 m de côté) : une place marquée d&#39;une rosace, cinq larges pistes et une boucle qui relient cinq villages au pied de falaises rouges.</li>\n<li>Une source en gradins avec sa palmeraie, des cairns à fanion pour repérer chaque piste, des moulins à l&#39;horizon.</li>\n<li>Maisons-ruches en brique, maisons à escalier, échoppes, tours à vent plus hautes, yourtes à porte sculptée, étals colorés, tapis, ballots et vaisselle de laiton.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Coffres et cristaux peuvent apparaître dans les villages. Il y a jusqu&#39;à 24 cristaux au lieu de 36, sur une carte bien plus petite.</li>\n<li>Description et aperçu du Désert sur l&#39;écran de conquête.</li>\n</ul>\n<p><strong>Retiré</strong></p>\n<ul>\n<li>Les anciens grands lieux : arches, temple, squelette géant, épave, navire, cristal géant et camp de pillards.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Désert rouge plus réaliste et ses cinq villages (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Ajouté</strong></p>\n<ul>\n<li>Cinq villages à traverser dans le Désert rouge : un campement de yourtes près du départ, un village de terre à l&#39;oasis, un hameau de maisons-ruches, un grand bourg avec son marché et ses tours à vent, et un camp de tentes noires. Ils sont à l&#39;échelle des Conquérants. Les ennemis contournent les maisons, visibles sur la minicarte.</li>\n<li>Puits, étals, feux de camp, fours, jarres, tapis, figuiers de Barbarie et arbres à carquois.</li>\n</ul>\n<p><strong>Modifié</strong></p>\n<ul>\n<li>Palmiers, cactus, agaves, buissons, rochers et lanternes entièrement refaits, plus réalistes. Mesas, arche et sol ont une vraie matière de roche, de gravier et de terre craquelée.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Tir de l’Archer (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>L’Archer prend une flèche dans son carquois, arme son arc et décoche à l’arrêt comme en course. Le geste suit la cadence de l’arme. Les flèches et leur traînée sont rouges et légèrement transparentes, y compris après évolution.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Début de partie adouci (31/12/2026)",
   "date": "",
   "html": "<p><strong>Modifié</strong></p>\n<ul>\n<li>Les ennemis arrivent moins nombreux pendant les premières minutes. À partir de la cinquième minute, rien ne change.</li>\n</ul>\n"

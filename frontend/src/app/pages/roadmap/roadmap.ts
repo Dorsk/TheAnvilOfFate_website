@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { I18n, TPipe } from '../../i18n/i18n';
 
-/** Feuille de route choisie à la main (docs/Architecture.md du jeu). */
+/** Feuille de route choisie à la main (docs/CHANGELOG.md, DECISIONS.md et TODO.md du jeu). */
 @Component({
   selector: 'aof-roadmap',
   imports: [TPipe],
@@ -25,13 +25,16 @@ import { I18n, TPipe } from '../../i18n/i18n';
 export class RoadmapPage {
   protected readonly i18n = inject(I18n);
   protected readonly phases = [
-    { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Effets d’attaque réalistes', 'Armes en lévitation autour du conquérant', 'Vue isométrique ou à la troisième personne'] },
-    { title: 'Progression et Forge', state: 'Fait', items: ['Arbre de la Forge : spécialisations, Drone et Destin', 'Améliorations sans rang maximal', 'Conquérants, supports et couleurs à débloquer', 'Hall of Fame : records et planètes conquises'] },
-    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Sept territoires : Désert, Collines, Plaine aux rivières, Mine, Cité aztèque, Château et Baie des Pirates', 'Équipement gardé d’un portail à l’autre, avec un Péril qui monte'] },
-    { title: 'Monstres et boss', state: 'Fait', items: ['Un boss à la fin de chacun des sept territoires', 'Des monstres à thème sur chaque carte', 'Des monstres spéciaux, plus durs'] },
-    { title: 'Art et animations', state: 'En cours', items: ['Conquérants refaits en 3D, avec des couleurs pièce par pièce', 'Décors des territoires retravaillés', 'Animations de tirs, lancers et incantations à venir'] },
-    { title: 'Équilibrage', state: 'En cours', items: ['Difficulté par planète et force du Péril', 'Gains d’Or et prix de la Forge'] },
-    { title: 'Envisagé', state: 'À venir', items: ['Un second ingénieur et sa tourelle à aiguilles', 'Des monstres aux comportements nouveaux', 'Hauts faits', 'Classements en ligne'] },
-    { title: 'Finitions', state: 'À venir', items: ['Revue complète : performances, bugs et confort de jeu'] },
+    { title: 'Survie et combat', state: 'Fait', items: ['Armes, compétences, synergies et évolutions', 'Des tirs qui ricochent d’un ennemi à l’autre', 'Conquérants qui visent et tirent vraiment depuis leur arme', 'Saut écrasant animé pour chaque conquérant', 'Vue isométrique ou à la troisième personne'] },
+    { title: 'Progression et Forge', state: 'Fait', items: ['La Forge, arbre-monde : spécialisations, Drone et Destin', 'Améliorations sans rang maximal', '77 hauts faits à débloquer', 'Hall of Fame et historique des parties', 'Sauvegardes protégées contre la triche et la corruption'] },
+    { title: 'Conquête et Galaxie', state: 'Fait', items: ['Planètes à conquérir une par une, sans fin', 'Sept territoires : Désert rouge, Collines, Plaine aux rivières, Mine, Cité aztèque, Château et Baie des Pirates', 'Équipement gardé d’un portail à l’autre, avec un Péril qui monte', 'Six entrées en scène : cinq au départ, une à la sortie des portails'] },
+    { title: 'Conquérants, monstres et boss', state: 'Fait', items: ['Dix-huit conquérants, dont Kalo, le nain à la pioche runique', 'Conquérants, monstres et boss refaits en 3D', 'Un boss à la fin de chacun des sept territoires', 'Des monstres à thème sur chaque carte, et des monstres spéciaux plus durs'] },
+    { title: 'Confort de jeu', state: 'Fait', items: ['Menus refaits : Conquérants, Équipement, Forge, conquête et paramètres', 'Réglages graphiques : effets, flashs, mode daltonien, densité du décor', 'Jeu en dix langues'] },
+    { title: 'Territoires', state: 'En cours', items: ['Fait : Désert rouge et ses cinq villages, autour d’une oasis', 'Fait : Plaine aux rivières, son village et son moulin', 'Fait : Mine des Nains, roche et sols', 'À venir : suite des détails de la Mine et vie dans la Plaine'] },
+    { title: 'Équilibrage', state: 'En cours', items: ['Montée de la horde, minute après minute', 'Force du Péril et difficulté par planète', 'Gains d’Or et prix de la Forge'] },
+    { title: 'Tenues et boutique', state: 'En cours', items: ['Nouvelles tenues pour les conquérants', 'Écran de la boutique, pas encore ouvert aux achats'] },
+    { title: 'Classement en ligne', state: 'En cours', items: ['Scores partagés entre joueurs : développé, mise en service à venir'] },
+    { title: 'Avant la bêta', state: 'À venir', items: ['Parcours complet à la manette', 'Musiques et sons', 'Aide pour la première partie', 'Performances sur des PC plus modestes et derniers bugs'] },
+    { title: 'Envisagé', state: 'À l’étude', items: ['Coopération de un à trois joueurs', 'Un second ingénieur et sa tourelle à aiguilles', 'Des événements en cours de partie et de nouvelles synergies'] },
   ];
 }
