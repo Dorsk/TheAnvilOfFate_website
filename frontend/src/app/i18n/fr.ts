@@ -155,7 +155,7 @@ export const FR = {
   'shot.view.title': 'Deux façons de voir',
   'shot.view.text': 'Vue isométrique ou troisième personne : changez à tout moment, d’une seule touche, même au cœur de la horde. Ici, le Guerrier sismique devant le Château.',
   'shot.desert.title': 'Au cœur du Désert',
-  'shot.desert.text': 'À la troisième personne, la horde surgit de tous côtés sur le sable rouge.',
+  'shot.desert.text': 'À l’oasis, la Lancière du lac tient la horde à distance : un large anneau de feu et des javelots de jade.',
   'shot.city.title': 'La Cité aztèque',
   'shot.city.text': 'Des places, des escaliers et des pyramides à flanc de montagne.',
   'media.artwork': 'Illustration officielle du jeu',

@@ -157,7 +157,7 @@ export const EN: Record<TKey, string> = {
   'shot.view.title': 'Two ways to see it',
   'shot.view.text': 'Isometric or third-person: switch at any time with a single key, even in the thick of the horde. Here, the Seismic Warrior in front of the Castle.',
   'shot.desert.title': 'Deep in the Desert',
-  'shot.desert.text': 'In third-person view, the horde closes in from every side across the red sand.',
+  'shot.desert.text': 'At the oasis, the Lake Lancer keeps the horde at bay with a wide ring of fire and jade javelins.',
   'shot.city.title': 'The Aztec City',
   'shot.city.text': 'Plazas, stairways and pyramids on a mountainside.',
   'media.artwork': 'Official game artwork',
