@@ -77,7 +77,7 @@ export const EN: Record<TKey, string> = {
   'home.eyebrow': "Conquer · Forge · Survive",
   'home.title': 'Anvil of Fate',
   'home.lede': "We are the Conquerors. Face the hordes, forge your upgrades and set out to conquer the galaxy, planet by planet.",
-  'home.download': "Download beta 0.5.0",
+  'home.download': "Download beta 0.6.0",
   'home.downloadDate': "01/01/2027",
   'home.pillars': 'The three pillars',
   'home.p1.title': 'Survive',
