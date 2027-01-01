@@ -95,7 +95,7 @@ export const FR = {
   'characters.doubling': 'Le prix monte à chaque achat : 100, 150, 250, 3 000, 4 500, puis 5 500 Or',
   'weapons.title': 'Les armes',
   'weapons.lede': 'Chaque arme peut évoluer. Montez-la au niveau 8, prenez son support lors d’une montée de niveau, puis choisissez la carte d’évolution.',
-  'weapons.note': 'Débloquer un conquérant donne son arme, pas son support. Ces évolutions et ces prix arriveront avec une prochaine version : la bêta 0.5.0 ne les contient pas encore.',
+  'weapons.note': 'Débloquer un conquérant donne son arme, pas son support.',
   'weapons.weapon': 'Arme',
   'weapons.support': 'Support nécessaire',
   'weapons.evolution': 'Évolution',

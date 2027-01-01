@@ -97,7 +97,7 @@ export const EN: Record<TKey, string> = {
   'characters.doubling': 'The price rises with each purchase: 100, 150, 250, 3,000, 4,500, then 5,500 Gold',
   'weapons.title': 'The weapons',
   'weapons.lede': 'Every weapon can evolve. Raise it to level 8, pick its support during a level up, then choose the evolution card.',
-  'weapons.note': 'Unlocking a conqueror grants their weapon, not its support. These evolutions and prices will come with a future version: beta 0.5.0 does not include them yet.',
+  'weapons.note': 'Unlocking a conqueror grants their weapon, not its support.',
   'weapons.weapon': 'Weapon',
   'weapons.support': 'Required support',
   'weapons.evolution': 'Evolution',
