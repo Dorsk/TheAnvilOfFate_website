@@ -21,10 +21,10 @@ export const ENTRANCES_SHOT: Shot = { id: 'entrees', title: 'shot.entrances.titl
 
 /** Dans l'ordre de l'accueil : la horde d'abord, avec le bouton de téléchargement. */
 export const SHOTS: readonly Shot[] = [
-  { id: 'chateau-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
+  { id: 'chateau-vues', title: 'shot.horde.title', text: 'shot.horde.text' },
   BOSS_SHOT,
   ENTRANCES_SHOT,
-  { id: 'chateau-vues', title: 'shot.view.title', text: 'shot.view.text' },
+  { id: 'chateau-iso', title: 'shot.view.title', text: 'shot.view.text' },
   { id: 'pyromane', title: 'shot.fire.title', text: 'shot.fire.text' },
   { id: 'drones', title: 'shot.drones.title', text: 'shot.drones.text' },
   { id: 'collines-tps', title: 'shot.spin.title', text: 'shot.spin.text' },
