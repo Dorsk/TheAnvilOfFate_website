@@ -4,7 +4,8 @@
 //   npm run data -- C:/chemin/TheAnvilOfFate
 //
 // Produit :
-//   public/data/journal.json   notes de mise à jour (docs/CHANGELOG.md du jeu)
+//   public/data/journal.json      notes de mise à jour (docs/CHANGELOG.md du jeu)
+//   public/data/journal.en.json   leur traduction (translations/journal-en/*.md)
 //   public/data/credits.json   crédits (docs/CREDITS.md du jeu, en HTML)
 //
 // Les personnages (public/data/characters.json) sont écrits à la main pour l'instant :
@@ -50,6 +51,26 @@ const journal = parts.map((part, i) => {
   // Un lot purement technique n'a plus de texte : il n'est pas publié. Les notes de tournage non plus.
   .filter((entry) => entry.html.trim() && !entry.title.startsWith('Tournage'));
 fs.writeFileSync(path.join(out, 'journal.json'), JSON.stringify(journal, null, 1));
+
+// Journal anglais : traduit à la main depuis le français, une section par entrée
+// (« ## titre français » puis « # titre anglais » et le texte). Sans traduction, l'entrée reste en français.
+const translations = new Map();
+const translationDir = path.join(siteRoot, 'translations', 'journal-en');
+for (const file of fs.readdirSync(translationDir).filter((name) => name.endsWith('.md'))) {
+  const text = fs.readFileSync(path.join(translationDir, file), 'utf8').replace(/\r/g, '');
+  for (const section of text.split(/^## /m).slice(1)) {
+    const [french, english, ...body] = section.split('\n');
+    translations.set(french.trim(), { title: english.replace(/^# /, '').trim(), html: marked.parse(body.join('\n').trim()) });
+  }
+}
+const journalEn = journal.map((entry) => ({
+  ...entry,
+  version: /^Non publi[ée]$/.test(entry.version) ? 'Unreleased' : entry.version,
+  ...(translations.get(entry.title) ?? { untranslated: true }),
+}));
+fs.writeFileSync(path.join(out, 'journal.en.json'), JSON.stringify(journalEn, null, 1));
+const untranslated = journalEn.filter((entry) => entry.untranslated).map((entry) => entry.title);
+if (untranslated.length) console.warn(`Journal : ${untranslated.length} entrée(s) sans traduction anglaise :\n  ${untranslated.join('\n  ')}`);
 
 const creditsPath = path.join(docs, 'CREDITS.md');
 const credits = fs.existsSync(creditsPath) ? marked.parse(fs.readFileSync(creditsPath, 'utf8')) : '';

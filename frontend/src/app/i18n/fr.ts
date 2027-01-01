@@ -130,6 +130,7 @@ export const FR = {
   'journal.title': 'Journal de bord',
   'journal.lede': 'Les notes de mise à jour du jeu.',
   'journal.versions': 'Versions',
+  'journal.untranslated': 'Certaines notes récentes n\'existent qu\'en français pour le moment.',
   'roadmap.title': 'Feuille de route',
   'roadmap.lede': 'Ce qui est fait et ce qui vient.',
   'media.title': 'Médias',

@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation, inject } from '@angular/core';
+import { Component, ViewEncapsulation, computed, inject } from '@angular/core';
 import { I18n, TPipe } from '../../i18n/i18n';
 import { GameDataService } from '../../data/game-data';
 
@@ -13,9 +13,9 @@ import { GameDataService } from '../../data/game-data';
       <h1 class="page-title">{{ 'journal.title' | t }}</h1>
       <p class="lede">{{ 'journal.lede' | t }}</p>
     </header>
-    @if (i18n.lang() === 'en') { <p class="wrap note">{{ 'common.frenchOnly' | t }}</p> }
+    @if (partlyFrench()) { <p class="wrap note">{{ 'journal.untranslated' | t }}</p> }
     <div class="wrap">
-      @if (data.journal(); as versions) {
+      @if (versions(); as versions) {
         @for (v of versions; track $index) {
           <article class="card" style="margin-bottom:16px">
             <h2>{{ v.title }}</h2>
@@ -30,4 +30,6 @@ import { GameDataService } from '../../data/game-data';
 export class JournalPage {
   protected readonly i18n = inject(I18n);
   protected readonly data = inject(GameDataService);
+  protected readonly versions = computed(() => (this.i18n.lang() === 'en' ? this.data.journalEn() : this.data.journal()));
+  protected readonly partlyFrench = computed(() => this.versions()?.some(v => v.untranslated) ?? false);
 }

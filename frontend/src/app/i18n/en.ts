@@ -132,6 +132,7 @@ export const EN: Record<TKey, string> = {
   'journal.title': 'Devlog',
   'journal.lede': 'The game\'s update notes.',
   'journal.versions': 'Versions',
+  'journal.untranslated': 'Some recent notes are only available in French for now.',
   'roadmap.title': 'Roadmap',
   'roadmap.lede': 'What is done and what is coming.',
   'media.title': 'Media',

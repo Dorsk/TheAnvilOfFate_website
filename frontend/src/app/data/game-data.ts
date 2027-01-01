@@ -22,7 +22,7 @@ export interface Weapon {
   evolution: Localized;
   effect: Localized;
 }
-export interface JournalVersion { version: string; title: string; date: string; html: string; }
+export interface JournalVersion { version: string; title: string; date: string; html: string; untranslated?: boolean; }
 
 /** Données générées par « npm run data » (public/data/*.json), chargées une seule fois. */
 @Injectable({ providedIn: 'root' })
@@ -31,6 +31,7 @@ export class GameDataService {
   readonly characters = signal<Character[] | null>(null);
   readonly weapons = signal<Weapon[] | null>(null);
   readonly journal = signal<JournalVersion[] | null>(null);
+  readonly journalEn = signal<JournalVersion[] | null>(null);
   readonly failed = signal(false);
 
   constructor() {
@@ -44,6 +45,10 @@ export class GameDataService {
     });
     this.http.get<JournalVersion[]>('data/journal.json').subscribe({
       next: v => this.journal.set(v),
+      error: () => this.failed.set(true),
+    });
+    this.http.get<JournalVersion[]>('data/journal.en.json').subscribe({
+      next: v => this.journalEn.set(v),
       error: () => this.failed.set(true),
     });
   }

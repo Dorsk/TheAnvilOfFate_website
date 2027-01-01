@@ -25,12 +25,14 @@ Même technique que le site de StellarForge.
 ## Données
 
 `scripts/generate-data.mjs` lit les docs du jeu et écrit `public/data/journal.json` (depuis `docs/CHANGELOG.md`)
-et `public/data/credits.json` (depuis `docs/CREDITS.md`). Ces fichiers sont versionnés : le build GitHub n'a pas accès au jeu.
+et `public/data/credits.json` (depuis `docs/CREDITS.md`).
+Il écrit aussi `public/data/journal.en.json` depuis `translations/journal-en/*.md` : après `npm run data`, traduire les entrées qu'il signale
+(`## titre français`, puis `# titre anglais` et le texte) et relancer. Une entrée française modifiée est à retraduire à la main. Ces fichiers sont versionnés : le build GitHub n'a pas accès au jeu.
 Les personnages (`public/data/characters.json`) sont écrits à la main pour l'instant.
 
 ## Textes
 
-`src/app/i18n/fr.ts` (référence) et `en.ts` (mêmes clés, vérifiées à la compilation). Les noms du jeu et le journal restent en français.
+`src/app/i18n/fr.ts` (référence) et `en.ts` (mêmes clés, vérifiées à la compilation). Les noms du jeu restent en français ; le journal anglais vient de `translations/journal-en/`.
 
 ## Pages
 

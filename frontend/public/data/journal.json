@@ -1,6 +1,18 @@
 [
  {
   "version": "Non publié",
+  "title": "Les pierres de défi (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Pierres de défi</strong> : trois par partie sur chaque carte, dans des lieux peu visités. Maintenez E ou X devant l&#39;une d&#39;elles pour réveiller le boss d&#39;un autre territoire, au hasard et jamais deux fois le même.</li>\n<li>Une petite étoile jaune les montre sur la minicarte. Elles s&#39;éveillent à 2 minutes et s&#39;éteignent à l&#39;arrivée du boss final. Un seul boss réveillé à la fois.</li>\n<li>Récompense : un niveau et demi d&#39;XP et un bonus au sol tiré au hasard.</li>\n<li><strong>Nouveau bonus : XP doublée</strong> pendant 20 secondes, pour l&#39;XP ramassée.</li>\n<li><strong>Nouveau bonus : Soin</strong>, 25 PV. Il reste au sol tant que votre vie est pleine.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Les ennemis gardent leurs couleurs (01/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Un ennemi qui brûle, gèle ou subit un autre effet garde son apparence : son corps ne devient plus orange, bleu ou violet. Les dégâts, ralentissements et autres effets ne changent pas.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Forge : le pied de l'arbre (01/01/2027)",
   "date": "",
   "html": "<h3>Modifié</h3>\n<ul>\n<li>L&#39;arbre de la Forge part d&#39;un seul point, l&#39;<strong>Étincelle de la Forge</strong>, dans l&#39;Enclume, puis monte vers les branches.</li>\n<li><strong>Faveur de la Forge</strong> rejoint la branche Destin : 4 rangs, +8 % de Chance par rang.</li>\n</ul>\n<h3>Retiré</h3>\n<ul>\n<li><strong>Lame éternelle</strong>, <strong>Rempart éternel</strong> et <strong>Patience</strong>. L&#39;Or dépensé dans ces améliorations, et dans l&#39;ancienne Faveur de la Forge, vous est rendu.</li>\n</ul>\n"

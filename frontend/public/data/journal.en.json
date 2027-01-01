@@ -1,0 +1,1118 @@
+[
+ {
+  "version": "Unreleased",
+  "title": "Challenge stones (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Challenge stones</strong>: three per run on each map, in little-visited places. Hold E or X in front of one to wake the boss of another territory, at random and never the same one twice.</li>\n<li>A small yellow star shows them on the minimap. They awaken at 2 minutes and go out when the final boss arrives. Only one awakened boss at a time.</li>\n<li>Reward: a level and a half of XP and a random bonus on the ground.</li>\n<li><strong>New bonus: XP doubled</strong> for 20 seconds, for the XP you pick up.</li>\n<li><strong>New bonus: Heal</strong>, 25 HP. It stays on the ground as long as your health is full.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Enemies keep their colors (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>An enemy that burns, freezes or suffers another effect keeps its appearance: its body no longer turns orange, blue or purple. Damage, slows and other effects are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Forge: the foot of the tree (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>The Forge tree now starts from a single point, the <strong>Spark of the Forge</strong>, in the Anvil, then climbs toward the branches.</li>\n<li><strong>Favor of the Forge</strong> joins the Fate branch: 4 ranks, +8% Luck per rank.</li>\n</ul>\n<h3>Removed</h3>\n<ul>\n<li><strong>Eternal Blade</strong>, <strong>Eternal Rampart</strong> and <strong>Patience</strong>. The Gold spent on these upgrades, and on the old Favor of the Forge, is refunded.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Celestial Glasswork: the wings (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Run entrance, the Celestial Glasswork</strong>: the conqueror descends wrapped in great white wings. They unfold just before touching the ground, then fade away, dropping a few feathers. The scene is filmed from the front in both views.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Electrostatic Flash (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Flash</strong>: the conqueror vanishes into a ball of blue-white plasma, shoots off in four branching bolts of blue and gold, and reappears in a burst of arcs, sparks and dust. A few filaments die out behind.</li>\n<li><strong>Flash</strong>: no damage taken for the whole duration of the bolt (0.45 s).</li>\n<li>In both views, the camera lingers on the ball for a moment, then catches up with the conqueror.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New previews of the Desert and the Plain (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>Conquest screen: the <strong>Red Desert</strong> shows its oasis, its waterfall and its village at sunset; the <strong>River Plain</strong>, its village and its new mill seen from the wheat fields.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Shots now bounce instead of piercing (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>A shot that hits an enemy bounces to another one instead of going through it. Laser Lance: 2 bounces. Prismatic Beam: 4. Cryo Nova and Absolute Zero: 1.</li>\n<li>The Archer&#39;s Piercing Arrow becomes the <strong>Ricochet Arrow</strong>: 1 bounce, then one more every three levels.</li>\n<li><strong>Bounces</strong> costs 200 Gold instead of 350 and evolves the Laser Lance and the Ricochet Arrow.</li>\n<li>In the Forge, &quot;Piercing Tips&quot; becomes <strong>Ricochet Tip</strong>: +1 bounce per rank. Ranks you bought are kept.</li>\n<li>Each bounce keeps 85% of the previous one&#39;s damage. The Amplifier increases their range.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>A bounce now starts from the enemy that was hit, not a little further on.</li>\n<li>In the horde, bounces no longer spend themselves on the spot: they aim at an enemy a bit further away and follow it if it walks.</li>\n<li>Shots from the same volley spread across several targets.</li>\n</ul>\n<h3>Removed</h3>\n<ul>\n<li>The <strong>Piercing</strong> card. If you had bought it, you receive Bounces; if you had both, 200 Gold is refunded.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Four new run entrances (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>The Black Sun</strong>: an eclipse casts the conqueror&#39;s shadow; the shadow leaves the ground and takes shape, then the eclipse dies out.</li>\n<li><strong>The Stone Cathedral</strong>: the ground splits, a gold-engraved monolith bursts out and opens like a flower around the conqueror, before sinking back underground.</li>\n<li><strong>The Loom of the Stars</strong>: two golden shuttles weave the conqueror&#39;s silhouette, thread by thread, then the materials appear.</li>\n<li><strong>The Reverse Tide</strong>: a droplet opens a mirror of stars, the conqueror emerges from their own reflection and a wave wraps around them before evaporating.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>A new run picks its entrance at random among five, Celestial Glasswork included, never the same one twice in a row. Arriving through a portal keeps the Fold of Fate.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Arriving through a portal: the Fold of Fate (31/12/2026)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>After a portal, a door opens like a fabric embroidered with constellations. The conqueror steps out of the starry universe, runs to the plinth and stops; the rift closes, then the timer and the horde start.</li>\n<li>Behind them, space fractures from the door toward both sides of the screen, and its cracks reveal a purple galaxy.</li>\n<li>In third person, the scene is first filmed in isometric view, then the camera swings around behind the conqueror.</li>\n<li>It is skipped with the same buttons as the run entrance and respects &quot;Reduce flashes&quot;.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Run entrance: the Celestial Glasswork (31/12/2026)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>At the start of each run, a ray of light falls from the sky, a stained-glass rose window opens on the ground and the conqueror descends in the light. The timer and the horde only start once the light has gone out.</li>\n<li>A stone plinth with the same design marks the starting point on every map. The light illuminates it as it opens above. It replaces the Desert&#39;s star and the Aztec City&#39;s starting mosaic.</li>\n<li>The entrance is skipped with Space, Enter, Esc, left click, or A, B and Start on a controller. It respects &quot;Reduce flashes&quot;.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A gentler horde (31/12/2026)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>From 3 minutes on, the horde grows much more slowly, and its assaults are less violent: about 30% fewer enemies over a run.</li>\n<li>Each enemy gives more experience, and Gold requires fewer kills, to keep roughly the same progression.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Archer at rest and on the move (31/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>In the menu, the Archer holds the bow across the hips, and moves this way when not shooting. The bow is raised to aim without changing grip.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Seismic Warrior (31/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>On the character screen, the Seismic Warrior rests the hammer on the ground and breathes with a hand on the haft.</li>\n<li>In a run, the hammer is carried on the right shoulder, even while moving. It is taken in both hands to strike, then brought back to the shoulder. Range and the moment the fissures appear are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Dwarven Mine: rock and floors (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The mountain is made of dark, cracked rock, with pale veins and damp streaks.</li>\n<li>Real rock walls line the paths.</li>\n<li>The ground changes from place to place: earth and gravel near the rails, blackened stone at the forge, mossy cobbles by the water.</li>\n<li>Ore piles are made of real brown rocks.\n<strong>Fixed</strong></li>\n<li>In third person, the camera no longer goes through the Mine&#39;s mountain.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Enemy size (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>All enemies, rares and bosses are 30% smaller, collision area included. Health, damage, speed and range are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "River Plain: the windmill (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Windmill rebuilt: bare bricks under flaking plaster, a rubble stone base, a roof of tiles laid one by one, two iron-bound oak doors and a wooden gallery on braces.</li>\n<li>Sails: lashed wooden lattice, linen cloths tied with cords, one sail half furled. The sun shines through the canvas.\n<strong>Fixed</strong></li>\n<li>The sails no longer pass through the gallery railing as they turn.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "River Plain: a realistic countryside (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Four new house fronts: two thatched roofs, a flowered balcony, a worn ochre plaster. Woodpiles lean against some of the houses.</li>\n<li>Brambles and blackberries, flowering bushes, young or broken reeds, flattened wheat, poppies along the edges and footpaths across the fields.\n<strong>Changed</strong></li>\n<li>Grass: real blades, cropped along the paths, standing or laid down by the wind in the meadows.</li>\n<li>Riverbanks: overhanging earth with roots on the outside of the bends, pebbles on the inside, mud between the two. The water is less blue.</li>\n<li>Church: slates laid one by one, stone ridge and gable edges, ivy that climbs and wraps around the corner of the tower.</li>\n<li>Streets: ruts, puddles, moss and missing cobbles; the pattern no longer repeats.</li>\n<li>Trees: stumps, twisted branches and sky visible between the clumps of leaves. The forest continues behind its edge.</li>\n<li>Bushes grouped into thickets. The plaster on the houses falls away in patches over the stone.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "River Plain: the village in detail (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Lanterns: a post on a stone base, a wrought-iron bracket and a six-sided cage with a burning candle.</li>\n<li>Bridges: dressed stone, voussoir arches, piers, parapets, a cobbled roadway and street lamps.</li>\n<li>House windows: you can see a lit room, its furniture and curtains instead of a flat orange patch. The church has real stained glass.</li>\n<li>Barrels, fences, haystacks, graves, wells, carts and stalls: rounded shapes and irregular wood.</li>\n<li>Square fountain: water flows from four spouts.\n<strong>Fixed</strong></li>\n<li>The jetties were sitting on the grass. They now reach out into the river, with a boat along each one, and you can walk to the end.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Real water on every map (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Plain&#39;s rivers, the Mine&#39;s torrent, the lake and canals of the Aztec City, the Pirates&#39; sea, the Castle&#39;s fountains and lake: real waves, lacy foam and sun reflections, with colors specific to each place.</li>\n<li>Pirate Bay: clear shallows and waves that die on the sand.</li>\n<li>Hills: the two blue blocks become real 24 m falls, with mist and a rock-lined pool.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Red Desert: a real waterfall at the oasis (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Red Desert oasis: a 13 m waterfall drops from the cliff into the pool, replacing the stepped basins. Mist and foam at the foot, wet rock, a trickle of water beside it.</li>\n<li>The pool&#39;s water: real waves, visible gravel bed, sunlight playing on the bottom and foam along the edges.</li>\n<li>When the spring runs dry, the waterfall stops too, then starts again with the water.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Red Desert rebuilt: The Five Fires (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>A new, more compact Red Desert map (500 m across): a square marked with a rose window, five wide trails and a loop connecting five villages at the foot of red cliffs.</li>\n<li>A terraced spring with its palm grove, cairns with pennants to tell each trail apart, windmills on the horizon.</li>\n<li>Brick beehive houses, houses with stairs, shops, taller wind towers, yurts with carved doors, colorful stalls, carpets, bales and brassware.\n<strong>Changed</strong></li>\n<li>Chests and crystals can appear in the villages. There are up to 24 crystals instead of 36, on a much smaller map.</li>\n<li>Description and preview of the Desert on the conquest screen.\n<strong>Removed</strong></li>\n<li>The old great landmarks: arches, temple, giant skeleton, wreck, ship, giant crystal and raider camp.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A more realistic Red Desert and its five villages (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Five villages to cross in the Red Desert: a yurt camp near the start, an earthen village at the oasis, a hamlet of beehive houses, a large town with its market and wind towers, and a camp of black tents. They are built to the Conquerors&#39; scale. Enemies go around the houses, which show on the minimap.</li>\n<li>Wells, stalls, campfires, ovens, jars, carpets, prickly pears and quiver trees.\n<strong>Changed</strong></li>\n<li>Palms, cacti, agaves, bushes, rocks and lanterns completely rebuilt, more realistic. Mesas, arch and ground have a real texture of rock, gravel and cracked earth.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Archer's shot (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Archer takes an arrow from the quiver, draws the bow and looses, both standing and running. The motion follows the weapon&#39;s rate of fire. The arrows and their trails are red and slightly transparent, including after evolution.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A gentler start (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Fewer enemies arrive during the first minutes. From the fifth minute on, nothing changes.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The mages' staffs (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Pyromancer, Ice Mage and Technomancer hold their staff in hand, elbow bent, beside the body, outfits included.</li>\n<li>Their shots leave from the hand holding the staff instead of from its head: fireballs and ice shards fly flatter.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Loading screen (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>When a run starts, the warrior illustration stays on screen with &quot;Loading…&quot; while the scenery arrives. The run only begins afterwards.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Bigger enemies (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Mine: a low wall borders the foot of the mountain and extends the railings at the top of the stairs.\n<strong>Changed</strong></li>\n<li>All enemies, rares and bosses are 50% bigger. Their collision area grows to match; health, damage, speed and attack range are unchanged.\n<strong>Fixed</strong></li>\n<li>Ground fissure: it also hits the largest rares and bosses.</li>\n<li>Mine: holes in the ground, especially at the top of the stairs, made you fall under the map. You can also no longer slip under the ground next to the stairs. A hero who would still fall under a map with terrain is put back on the ground.</li>\n<li>Mine: eight low walls and piers that were floating in mid-air are removed.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Game protection and fixes (31/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Saves: a file without a signature is rejected and set aside. Saves from an old beta, never opened with a recent version, are no longer carried over.</li>\n<li>Cards: only upgrades useful to at least one carried weapon are offered.</li>\n<li>Shop: if Steam does not respond within ten minutes, a message warns you and other purchases become possible again. A late response is still honored.\n<strong>Fixed</strong></li>\n<li>Dying mid-jump: the conqueror falls back to the ground instead of staying in the air.</li>\n<li>Portal and end of territory: XP carried by drones is no longer lost.</li>\n<li>Boss defeated by an area attack: no more enemies counted in excess after the victory.</li>\n<li>Slows: a weak slow no longer cancels a stronger one, and takes over again when the stronger one ends.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Screen fixes (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Fixed</strong></p>\n<ul>\n<li>Conquerors: the price announced for the next conqueror is the real price. Nothing is announced when it is the last one.</li>\n<li>Home screen: the saves button can be reached with keyboard and controller.</li>\n<li>In-run pause and settings: clicking on empty space no longer blocks Esc, the arrow keys or the controller.</li>\n<li>Shop: the purchase window keeps the selection and only buys the item it displays.</li>\n<li>Shop: changing collection keeps the selection and clears the old message.</li>\n<li>Saves: after &quot;Delete&quot;, a second press on the controller confirms instead of opening the save.</li>\n<li>Forge: the reset now mentions gold coins, not Fragments.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Equipment screen rebuilt (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Equipment: weapons, passives, spells and movements fit on a single board, without scrolling, over the home screen scenery. The card for the selected item stays open on the right.</li>\n<li>Items still to be unlocked are grey, on an almost transparent background, with a yellow padlock. Each category shows how many items are unlocked.</li>\n<li>A passive&#39;s card lists the weapons it evolves, and a spell&#39;s card its cooldown.</li>\n<li>New icon for Regeneration, in the style of the others.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Glass menus (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Menus: unselected panels are transparent, with a thin golden line, like the save and language panels on the home screen. The opaque brown is gone.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Wild Gardener rebuilt (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Wild Gardener outfit rebuilt in full volume: hibiscus, leaves, vines, overalls, straw hat and carnivorous plants.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Protected saves (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>A modified or damaged save is no longer accepted: the game falls back to the backup copy. Existing saves are kept.\n<strong>Fixed</strong></li>\n<li>An interruption during saving no longer damages the save.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Thirteen new outfits (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>In the shop: Tapestry and Garden Warden (Archer), Stained Glass (Bastion), Masked Champion (Wrestler), Peaceful Heir (Dark), Painted Wood (Seismic Warrior), Mosaic and Garden Queen (Lake Lancer), Champion&#39;s Coach, Quiet Gardener and Wild Gardener (Wellsman), Archivist and Overloaded Archivist (Technomancer).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Shop and Moon outfit (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Shop, from the home screen: outfits by collection, conquerors, and soon weapons and effects. Outfits only change appearance.</li>\n<li>A conqueror can be unlocked with Gold or, faster, in the shop.</li>\n<li>New outfit for the Ice Mage: Moon.\n<strong>Changed</strong></li>\n<li>Conquerors page: outfits you don&#39;t own have a padlock and a price. Clicking opens the shop on them.\n<strong>Fixed</strong></li>\n<li>Mine: scenery and obstacles could be out of place, depending on how the game was compiled.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A lighter home screen (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Settings and Quit are now two small icons at the top right, next to the language. Settings has a real gear.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "First outfits (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Four outfits to choose on the Conquerors page: Sun for the Pyromancer, Porcelain for the Ice Mage, Unleashed Heir and Carnival of Venice for Dark. They replace those characters&#39; color variants.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New Wrestler (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Wrestler has a new, more detailed model: breastplate, champion belt and piston gauntlets. Attacks and color variants are kept.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Archers that aim and the lights of the Mine (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Archers on every map, and the Castle&#39;s guard crossbowman, raise their weapon before shooting, then take the recoil.</li>\n<li>Enemy arrows and bolts leave from the bow or crossbow.</li>\n<li>The Mine Ram leaves a trail of embers instead of frost. It slows just as much as before.</li>\n<li>Mine: the great arcades open onto real lit halls. Windows and lanterns have a softer light.</li>\n<li>Conquest screen: new pictures of the Mine and the River Plain.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Shots leave from the weapon (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Shots come out of the tip of the weapon: barrel, top of the staff or scepter, bowstring, point of the spear or harpoon. A small spark marks the start.</li>\n<li>Floating weapons shoot from their own tip.</li>\n<li>The harpoon chain stays attached to the weapon, the lightning to the staff, and the javelins return to the hand.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Conquerors aim at their target (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Conquerors turn toward the enemy they are attacking. While running, the torso aims while the legs follow the player&#39;s direction. If the enemy is behind, they run backwards.\n<strong>Fixed</strong></li>\n<li>The Longsword no longer spins a conqueror who isn&#39;t the Warrior. The blades and their effects still circle around them.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Animated Leap Slam (30/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Leap Slam: all eighteen conquerors finally have an animation. They throw themselves forward, raise their weapon above their head and strike the ground on one knee. Bare-handed, they strike with both fists.\n<strong>Changed</strong></li>\n<li>The conqueror always faces the direction of the leap. Animated weapon swings wait for the landing; the attacks themselves don&#39;t stop.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Forge halo (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Forge: when an upgrade is bought, its halo blinks twice, then stays lit. With &quot;Reduce flashes&quot;, it lights up only once, more gently.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New level-up screen (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Level-up screen rebuilt: cards tinted by rarity, fading toward the bottom to keep the run visible, with the bonus in large type.</li>\n<li>Each card shows the total before and after (&quot;Total +24% → +54%&quot;) and the level (&quot;Level 1 → 2&quot;). This total counts the run&#39;s cards, not Forge bonuses.</li>\n<li>Rarity can also be read from one to four dots, without relying on color.</li>\n<li>&quot;Choose&quot; appears on the targeted card. While banishing, the Ban button becomes &quot;Back&quot;.</li>\n<li>Descriptions of Piercing, Bounces and Cooling reworded. Their effects are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Monsters of the Mine (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Six monsters unique to the Mine: Cursed Miner, Coal Muncher, Tunnel Bat, Deep Troll, Lost Clan Crossbowman and Mine Ram.</li>\n<li>The crossbowman shoulders the weapon and aims before shooting, then takes the recoil. The ram lowers its head before charging.\n<strong>Changed</strong></li>\n<li>A more natural gait for these monsters. Their health, speed and damage remain those of the old ones.</li>\n<li>The Glacier Ram becomes the Mine Ram.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Mine, in place of the Stone Passes (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Mine: a city carved into the two cliffs of an underground torrent. It holds the Great Forge and its furnaces, the Hall of Kings, the Craftsmen&#39;s Square, the Miners&#39; galleries, a tavern, half-timbered houses, a water wheel and a great waterfall.</li>\n<li>Several bridges cross the torrent, including the Great Bridge. Nine staircases link the quays, squares and terraces.\n<strong>Changed</strong></li>\n<li>The territory is more compact: 300 m by 450. Conquests already recorded at the Stone Passes are kept.</li>\n<li>The torrent appears on the minimap.\n<strong>Removed</strong></li>\n<li>The Stone Passes and their crevasses.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Kalo, the COBOL dwarf (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>A new conqueror to unlock: Kalo. HP +20, damage +10%, speed −10%. Six color variants.</li>\n<li>New weapon: the Commit Pickaxe. It strikes in front of you and engraves a rune on each enemy hit, five at most per enemy. On the fifth hit, the Push detonates all the runes.</li>\n<li>Its evolution, the Great Merge (with the Catalyst): exploding runes engrave themselves onto nearby enemies.</li>\n<li>A new spell, unique to Kalo: Rollback. It takes you back to where you were 3 s earlier and restores the HP lost since. Cooldown 18 s. It replaces the third equipped spell.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Graphics settings: visual comfort and display (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Color blind mode (red, green or blue), with adjustable strength.</li>\n<li>Effects intensity, from 30 to 100%: your attacks become more discreet. Enemy attacks and danger zones keep their brightness. Range and damage are unchanged.</li>\n<li>Reduce flashes: lightning no longer flickers and the screen no longer turns red when you are hit.</li>\n<li>Environment density, on four levels: grass, flowers and small details. Buildings, trees and obstacles stay in place.</li>\n<li>Limits of 75, 165 and 180 frames per second.</li>\n<li>After changing resolution or display mode, the game asks you to confirm. With no answer, the previous display returns after 15 seconds.\n<strong>Changed</strong></li>\n<li>When another window is in the foreground, the game limits itself to 30 frames per second.</li>\n<li>&quot;Reset&quot; once again adapts the quality to your computer.\n<strong>Fixed</strong></li>\n<li>Resolution is greyed out in &quot;Borderless window&quot;, where it had no effect.</li>\n<li>&quot;Overall quality&quot; no longer changes the render scale.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Hall of Fame rebuilt (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Hall of Fame: same style as Conquest and the history, over the animated home screen backgrounds. The background changes each time you open it.</li>\n<li>Periods are on the left, with &quot;History&quot; and &quot;Achievements&quot; below. The podium, leaderboard and participation panel are redesigned.\n<strong>Fixed</strong></li>\n<li>Hall of Fame and history: the arrow keys and the controller D-pad could move the selection between buttons instead of changing period, conqueror or run.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Run history (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Hall of Fame: a &quot;History&quot; button (H key, or View on a controller) shows the last 50 runs. For each one: result, duration, enemies killed, level, Gold earned, territories crossed, weapons with their share of damage, and upgrades.</li>\n<li>A run that chains several territories through portals takes a single line.\n<strong>Removed</strong></li>\n<li>The old Galaxy page and its button on the conquest screen. The planet is chosen from the list on the left of that screen.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The River Plain rebuilt from scratch: Mill Island (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The River Plain is a new map, smaller and much denser (480 m across instead of 2 km). A medieval village occupies an island: market square, church, windmill, watermill, jetties. Around it: farms, wheat, lavender, vineyards, vegetable gardens and orchards.</li>\n<li>The river can only be crossed by seven bridges.</li>\n<li>Houses and trees open up when they hide the conqueror.</li>\n<li>Plain minimap: buildings are brown, the river blue.</li>\n<li>The River Guardian no longer weakens away from water.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Territory pictures up to date (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Conquest screen: the pictures of the seven territories show the new Pyromancer.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Twenty-three monsters rebuilt (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Twenty-three monsters have a new, more detailed model across the seven territories: the seven colossi (Farmer Ogre, Sarcophagus Colossus, Stump Bear, Rock Yeti, Jaguar Brute, Fallen Knight, Barrel Corsair), the archers, the Guard Crossbowman, the Gargoyle and the foot soldiers of each horde. Health, speed and damage are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The seven bosses rebuilt (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The seven bosses have a new, more detailed model: Haunted King, Lava Smith, River Guardian, Bark Guardian, Feathered Serpent, Sand Worm and Ghost Captain. Those with legs walk with a more natural step. Their attacks keep the same range and pace.\n<strong>Fixed</strong></li>\n<li>The Bark Guardian no longer gallops on the spot after its charge.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Sixteen conquerors rebuilt (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Sixteen conquerors have a new model: faces, armor and fabrics redrawn. The Wrestler keeps the old one for now. Animations, weapons and color variants remain available.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New graphics settings (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Settings &gt; Graphics: <strong>Sharpness</strong>, <strong>Motion blur</strong>, <strong>Textures</strong> and <strong>Post-processing</strong>. The default picture is unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Dark and the Disc Jockey rebuilt (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Dark and the Disc Jockey have a new, more detailed model: face, hair, cape and gilding for Dark; face, twists, headphones and jacket for the Disc Jockey. Their color variants remain available.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Achievements (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li><strong>77 achievements</strong> to unlock: conquest, combat, bosses, arsenal, conquerors, Forge, Gold, and six secret ones.</li>\n<li>In the Hall of Fame, a <strong>trophy</strong> next to the title (T key, or X on a controller) opens the list: unlocked achievements first, the others below with their progress.</li>\n<li>In a run, a banner at the top left announces each unlocked achievement, without pausing the game.</li>\n<li>Conquerors, weapons, Forge ranks and conquests already obtained count. Enemies killed, Gold, records and feats start from zero.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Three conquerors rebuilt (29/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Warrior, the Technomancer and the Lake Lancer have a new model: more faithful and more detailed face, hair, armor and clothes. Their color variants remain available.</li>\n<li>The Lake Lancer&#39;s braid no longer sinks into their back when running.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The great rebalance: the horde gets dangerous (28/12/2026)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>The tide</strong>: enemies arrive nonstop, from all sides, in ever greater numbers. There is no longer a limit to the number of living enemies.</li>\n<li><strong>Runners, fliers and brutes</strong> join the horde at 1, 3 and 5 minutes.</li>\n<li><strong>Merging</strong>: out of sight, enemies unite into brutes, then rares, then mini-bosses. Each mini-boss has a name, a health bar and gives a card.</li>\n<li><strong>Rage of the horde</strong>: you have 5 minutes to slay the boss. After that, all enemies run and hit 2.5 times faster. Staying alive still earns just as much experience, at your own risk.</li>\n<li><strong>The boss&#39;s gift</strong>: on death, it leaves a magnet that draws in all the experience on the map.</li>\n<li><strong>Territory war</strong>: each territory still held by the enemy sends its troops into the others. Conquering it cuts off its reinforcements. The last one on the planet defends itself with rare monsters.</li>\n<li><strong>Formations</strong> announced 2 seconds ahead: wall, pincer, rush, swarms, escorted archers.</li>\n<li><strong>Summoning altar</strong>: from 6 minutes, call the boss earlier in exchange for two cards and 25% more Gold.</li>\n<li><strong>Contracts</strong>: in front of the portal, choose a curse and its reward among three, or none.</li>\n<li><strong>Laws of the planets</strong>: from the second planet on, each planet adds a rule.</li>\n<li><strong>Territory hazards</strong>: sandstorm, stalactites, ritual, cannon broadside, held bridges and attacks from two sides.</li>\n<li>Endless cards (Keen Edge, Endurance, Breadth) once all your gear is maxed.\n<strong>Changed</strong></li>\n<li>Shooters aim where you are heading. Changing direction makes them miss.</li>\n<li>A crowd in contact slows you and hits more often.</li>\n<li>Tougher bosses. Below half health, they anticipate and chain two attacks.</li>\n<li>All weapons are rebalanced. Area weapons gain less against a single target, and each evolution is worth one and a half to two times the level 8 weapon.</li>\n<li>Multishot: the added projectiles deal 60% damage.</li>\n<li>Dark Blade: 60% less damage if it is not in Dark&#39;s hands.</li>\n<li>Seven conquerors have a strength and a weakness: Vulcain, Archer, Seismic Warrior, Wrestler, Raider, Wellsman and Lake Lancer.</li>\n<li>Gold per run adjusted to the number of enemies. Prices and Gold already earned are unchanged.\n<strong>Fixed</strong></li>\n<li>Anchor of the Void: its well dealt damage to the whole group that depended neither on level nor on bonuses.</li>\n<li>Ice comet: four of its five shards were not displayed.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Fourteen better-modeled conquerors (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Dark, Vulcain, Seismic Warrior, Technomancer, Lake Lancer, Bastion, Archer, Frozen, Pyromancer, Recruit, Scout, Warrior, Wrestler and Wellsman have a corrected model: hair, fur, feathers, flames, shoulders and hips.</li>\n<li>Their color variants follow the new models.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Bladed vinyls and the lava of the Heart of the Mountain (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Disc Jockey&#39;s Orbital Discs: real vinyl records with a pink label, armed with six curved steel blades, followed by a pink trail. They throw sparks on every hit.</li>\n<li>The discs and the saws of their evolution spin 1.50 m higher, at chest height.</li>\n<li>Heart of the Mountain: the lava left by the fissures bubbles under a dark crust, then cools. It replaces the orange discs.</li>\n<li>Damage, range and rate of fire unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Piercing Arrow shines too (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Archer&#39;s Piercing Arrow becomes the green arrow of light of its evolution, with a short trail. The bursts on bounce and the long trail remain unique to the Arrow of a Thousand Bounces. Damage, range and piercing unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Experience fills the medallion (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Experience now fills, from bottom to top, the tilted diamond where the level is written. The blue arc disappears.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Damage by weapon in front of the portal (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>After a boss, the portal screen shows each weapon&#39;s damage and share below it, like the defeat screen.\n<strong>Fixed</strong></li>\n<li>Damage by weapon no longer starts from zero at each portal: it covers the whole outing (Tab menu, portal, defeat).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Warrior touched up (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Warrior has raised armor with its trim, braided hair, a reworked face and ears, and a finer texture.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Jade Javelins: the tide and its return (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Lake Lancer&#39;s Jade Javelins have their effect: a javelin of jade and gold, a short ribbon of water, ripples at the feet on throw and catch, a mirror of water at the turnaround.</li>\n<li>Each enemy hit sends up a crown of water, clear on the way out, golden on the way back. Damage, path and range unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Enemies appear further away (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Enemies emerge between 54 and 70 m from the Conqueror, instead of 30 to 39 m, to give some breathing room. Just as many arrive.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New health and equipment block (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>At the bottom left: tilted steel blades around the level, a blue experience arc, a slanted red health bar, then the weapon and passive slots.</li>\n<li>Each weapon&#39;s level is written in digits. Passive ranks no longer show here: they remain in the Tab menu.</li>\n<li>Below 30% health, the bar blinks.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Forge becomes the world tree (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Forge: upgrades now grow on Yggdrasil, an immense tree whose trunk hides the hearth. Each specialization is a branch with foliage of its own color: Fate, Armor, Arsenal, Fury, Propulsion, Elements and Drone.</li>\n<li>A light rises from the hearth along the branches, up to the last upgrade forged. The fire breathes and embers drift away.</li>\n<li>The targeted upgrade is described on a fixed card at the bottom left: effect, rank, current total and price. Tooltips disappear.</li>\n<li>Prices, effects and upgrades already bought are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A clearer Conquerors page (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Conquerors page: the two golden frames at the bottom disappear. On the left, the name in large type, the weapon and the variants with their price below. On the right, the six stats in two columns: in green what is above base, in red what is below.</li>\n<li>The Buy / Equip button lights up ember orange when the action is possible.\n<strong>Fixed</strong></li>\n<li>A conqueror&#39;s bonuses (cooldown, effect duration) no longer spill out of their frame.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Animated home screen backgrounds (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Home screen: five animated sceneries replace the map behind the conquerors (Pirate Bay, castle by moonlight, Aztec city at dusk, valley of cherry trees, eclipse). A new scenery is drawn at random each time you return to the home screen, never the same one twice in a row.</li>\n<li>The lighting on the conquerors matches the scenery.\n<strong>Changed</strong></li>\n<li>Conquerors page: same animated scenery, and all conquerors visible, in a large V with a small V behind.</li>\n<li>Conquerors stand directly on the ground: the ring and disc under their feet disappear.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New territory pictures (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Conquest screen: new pictures of the seven territories, in 1920 x 1080, with the Pyromancer in each scene.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New conquest screen (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Territory selection: same blade style as the settings and pause screens. Planets are on the left, the chosen territory fills the screen, the &quot;Deploy&quot; button is ember orange.</li>\n<li>Territory pictures are always shown in full, in 16:9. On a very wide screen, the left edge fades into black.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New settings screen (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Settings: a new screen, identical from the home screen and from pause. Categories on the left, official artwork in the middle, larger settings on the right. The targeted line lights up and its effect is explained at the bottom left.</li>\n<li>Pause: same blade style, on the left of the screen. The run remains visible on the right. The confirmation before quitting follows the same design.</li>\n<li>Switches for yes / no choices, four clickable notches for each quality setting, segmented bars for volumes and sizes.</li>\n<li>Brightness and colors: the artwork fades out for a moment while adjusting, so you can judge on the scene.</li>\n<li>Keyboard: Page Up and Page Down change category. Controller: LB and RB. Left and right adjust a bar immediately.\n<strong>Added</strong></li>\n<li>Search for a setting across all categories, ignoring accents and capitals. It disappears when playing with a controller.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New barrel, Quaternius and Kenney kits removed (28/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Pirate Bay: the barrels have a new model, iron-hooped wood, matching the cannons.</li>\n<li>Credits: the &quot;3D models&quot; section disappears, as no model in the game comes from these kits any more.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The game is called \"Anvil of Fate\" (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The game takes the name &quot;Anvil of Fate&quot;: home screen, conquest, credits and Windows window, in all ten languages.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Illustrated credits (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Settings &gt; Credits: the game&#39;s official artwork fills the whole screen, with the credits on top. Same look from the home screen and from pause.</li>\n<li>The credits name the creator, Julien &quot;DORSK&quot; Moura, the AI assistance, the project&#39;s original creations and the Unreal Engine legal notice.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Anonymous statistics (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The game sends anonymous statistics (runs, progression, purchases, language, hardware and graphics settings) to help improve it. No name, no nickname, no email address.</li>\n<li>Settings &gt; Gameplay: a &quot;Share anonymous statistics&quot; box, checked by default.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New defeat screen (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Defeat and abandoning have a screen in the style of the portal choice: conqueror portrait, route of the outing, Gold, enemies killed, weapons with their damage, supports, time survived and level reached.</li>\n<li>A single action is offered: return to the main menu (click, Enter or Esc; A or B on a controller). &quot;Choose a territory&quot; and &quot;Quit&quot; are no longer there.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Faster movement (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Everyone moves 40% faster: conquerors (walk and sprint), monsters, bosses and collector drones.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Blue and red whirlwind (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The whirlwind of the Longsword and the Tempest Blades has a new effect: one sword leaves a large blue trail, the other a red one. The two colors blend and swap from time to time.</li>\n<li>Secondary strikes, of various heights and widths, surround the character, with flashes at the sword tips and golden particles. Range and damage are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Home screen save panel (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Home screen: the save panel takes on the transparent background with a thin gold border of the language menu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Online leaderboard: against cheating (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Editing an <code>.ini</code> file no longer changes the balance of the released game. Graphics settings can still be modified.</li>\n<li>Online leaderboard: a planet only counts if the previous one has been conquered.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Online leaderboard and play time (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Hall of Fame: rankings between players by day, week, month and all time. Four boards: planets conquered, enemies killed (all types, bosses included), conquerors and Gold earned. Your rank is shown below the top ten.</li>\n<li>Taking part is optional and off by default. You choose a nickname, and can stop or erase your data at any time.</li>\n<li>Total play time of each conqueror and of the whole team, runs won or lost. It starts from zero: earlier runs were not measured.\n<strong>Fixed</strong></li>\n<li>Closing the game in the middle of a run no longer loses the time played or the enemies killed. Those runs give no Gold.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Conqueror selection diamonds (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Home screen and conqueror selection: seven smaller diamonds instead of one per conqueror. The middle one is the displayed conqueror; the three on each side lead to its neighbors, in a loop.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Color variants faithful to the conquerors (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Color variants no longer cover the whole character. Only fabrics, pieces of armor or details change: face, skin, hair, metal and leather keep their colors, and folds and shadows remain.</li>\n<li>Conquerors dressed in red have a vermilion Scarlet; the Wellsman a bronze Gold and the Lake Lancer an emerald Jade, to stand apart from their original outfit. Prices and purchases unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Shadow and lighting settings, lighter scenery (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Settings &gt; Graphics: the lowest level is now called &quot;Off&quot; for shadows and for indirect lighting. It already turned them off, without saying so.</li>\n<li>Hills: scree, small objects and border cliffs no longer cast their own shadow.</li>\n<li>Hills, Aztec City and Pirate Bay: small objects are hidden in the distance: 150 m on Epic, 120 m on High, less below that (&quot;View distance&quot; setting). Major landmarks stay visible.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New combat display: the medallion (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The level moves to the bottom left, into a golden medallion that experience gradually encircles.</li>\n<li>The health bar is much thicker, marked every 10%. It turns bright red below 30% health.</li>\n<li>Skills are at the bottom right, in hexagons that fill during cooldown and glow once ready. Their names no longer clutter the screen.</li>\n<li>Active synergies are shown above the health bar, temporary bonuses at the very bottom.\n<strong>Removed</strong></li>\n<li>The numeric experience counter.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Multiple projectiles in a wider fan (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Projectiles of the same volley are spaced at least 35° apart instead of sharing a 15° fan: with 4 projectiles, a 105° spread instead of 15° (180° at most). The side projectiles hit a single target, such as a boss, less often.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Themed monsters on every map (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Each of the seven maps has its own four horde monsters and its archers: mummies in the Desert, corsairs in Pirate Bay, knights at the Castle, and so on. The Castle also has its crossbowman.</li>\n<li>These monsters are 50% bigger than their first version.</li>\n<li>They walk: swinging legs and arms, scuttling paws, flapping wings.\n<strong>Removed</strong></li>\n<li>The four old common monsters.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Arrow of a Thousand Bounces: new name and shorter trail (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Piercing Bow becomes the <strong>Piercing Arrow</strong> and the Bow of a Thousand Bounces the <strong>Arrow of a Thousand Bounces</strong> (&quot;Arc&quot; in French), so they are no longer confused with the Technomancer&#39;s Electric Arc.</li>\n<li>Arrow of a Thousand Bounces: the path behind each arrow now covers only about 1 second of flight (instead of 3), for a less cluttered screen. Arrow lifetime and damage unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Rarer ground bonuses (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Enemies drop far fewer bonuses (magnet, damage, fire rate, speed): at most one every 30 seconds. Chests and map events are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Minor combat flaws and HUD cost (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Fixed</strong></p>\n<ul>\n<li>A respawning enemy no longer inherits the previous one&#39;s immunity to shots, blades and turret waves (BG10).</li>\n<li>Two synergies adding different elements to the same weapon now apply both (BG15).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "No more dying after the boss (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Fixed</strong></p>\n<ul>\n<li>After the boss died, a shot in flight or a ground zone (acid, lava) could still kill the conqueror, who stayed frozen in front of the portal, with no end screen. Shots and zones now disappear, and the conqueror can no longer die before reaching the portal.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Enemies without a white flash (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Removed</strong></p>\n<ul>\n<li>Enemies that are hit no longer turn white: in a horde, they stayed white silhouettes. They keep their slight squash on impact, the elemental tint and the damage numbers. The warning blink of the Ember Sack is unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Gear kept through the portal, and Peril (27/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Going through the portal keeps everything: weapons, evolutions, supports, rarities, level and experience. Rerolls and bans already used stay used.</li>\n<li>Each portal crossed raises the Peril: tougher and more dangerous enemies, more advanced waves, more special monsters, but 15% more Gold.</li>\n<li>A support stops at level 8.</li>\n<li>Dying or leaving loses the gear. Conquered territories are kept. &quot;Choose a territory&quot; replaces &quot;Play again&quot;.</li>\n<li>Only levels gained in the territory earn Gold.</li>\n<li>Tab menu: a support shows its 8 levels.\n<strong>Added</strong></li>\n<li>Pause menu: &quot;Leave run&quot;, with confirmation. The current territory pays out the Gold already earned.</li>\n<li>After a conquest, you can return to the menu without losing the territory or its Gold.</li>\n<li>End summary: territories played, result, Gold from each, loot and total.</li>\n<li>In front of the portal, a screen shows the planet&#39;s route, the Gold and enemies killed during the outing (normal, special, rare), the conqueror and their gear. &quot;Continue&quot; keeps everything, &quot;Go back&quot; returns to the menu with the Gold earned, &quot;Stay here&quot; closes the screen.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Realistic attack effects, second batch (27/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Prismatic Beam: a large crystal with iridescent facets, an incoming white beam, colored beams coming down on the creatures, sparks on impact.</li>\n<li>Plasma Cannon: a core inside a shell veined with arcs, a glow on the sand.</li>\n<li>Cryo Nova and Ice Lance: blades and a spike of cracked, frosted ice, mist, a line of frost.</li>\n<li>Bow of a Thousand Bounces: a jade arrow whose path stays traced, with a burst on each bounce.</li>\n<li>Richer ice and beam materials (also visible on Absolute Zero and the Comet). Damage, areas and paths unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Realistic attack effects (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Meteor is a real rock veined with lava that falls from 50 m, followed by flames and black smoke. The ground burns at the impact.</li>\n<li>The Singularity becomes a black hole with fibrous arms and is visible from the moment it is fired.</li>\n<li>The Gauntlets raise three arches of amber air, sand and a jet of steam. The Fist of the Colossus is a brass gauntlet that plants itself in the ground before dissolving.</li>\n<li>Fireball, Thermal Ring, Solar Corona, Turret and Solar Forge burn with real flames. The Artificial Sun has a plasma surface and a bluish corona.</li>\n<li>The Eclipse draws a black ring with a blue edge, the Saw Swarm jagged, glowing blades, Absolute Zero a crown of frost and crystals.</li>\n<li>The Boreal Comet throws real shards of ice. Daggers, Gravity Grenade and Harpoon are redrawn.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Wrestler and Raider strikes (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Hand-held effects (Daggers, Gauntlets, Dark&#39;s trail, prismatic beam, harpoon chain, jade serpents) are displayed higher, at 2.50 m, at hand height. Paths and hit areas unchanged.</li>\n<li>The Wrestler winds up and punches; the Raider plants one dagger in front and the other behind. The body turns toward the target, both standing and running.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Shot muzzle (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Blaster and the Rotary Cannon produce a brief amber flash with a puff of smoke. Multiple volleys keep a single flash.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Attack evolutions (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>On the third strike of the Fists of the Colossus, a spectral fist comes down and a circular wave shows the reach of the blow.</li>\n<li>The Jade Serpent accompanies each javelin with an undulating trail. The jaws open on the way back.</li>\n<li>The Meteor leaves a temporary glowing crater. The Singularity winds four spirals and debris around a dark core before collapsing.</li>\n<li>Ground marks and debris are visual only. They do not prolong damage or move any target.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Shot and gravity effects (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Prismatic Beam splits its shots into cyan, pale gold and magenta beams. Each beam follows its projectile until impact or the end of the path.</li>\n<li>The Gravity Harpoon&#39;s purple chain appears from the start. A ring reveals the area where enemies are gathered.</li>\n<li>The Gravity Grenade follows a visual curve toward an aiming marker. Rings converge on the point actually hit before the final burst. The collision path is unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Melee effects (26/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Phase Daggers draw two opposite purple crescents, including at the starting point of the Flash.</li>\n<li>The Dance of Mirages leaves a purple copy of the conqueror. It turns toward its target, strikes and fades. A new movement repositions it without restarting its rate of attack.</li>\n<li>The Piston Gauntlets project three amber fronts. After the Leap Slam, they stay within the corridor of the boosted strike.</li>\n<li>Damage and the moment it is applied are unchanged. The effects use recycled actors, the Dark Blade&#39;s strips and the existing particle system.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Aztec City garden (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The seven floating gardens on the lake, the two serpent fountains and the fern beds of the forecourt have their model, based on the owner&#39;s pictures.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Palms of the Aztec forecourt (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The palms along the forecourt canals are those of Pirate Bay. The jungle ones are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Serpent balustrades of the Aztec City (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The serpent balustrades of the stairs are rebuilt: heads with stone scales, fangs, a collar of turquoise and red feathers, a Greek-key base, a scaled body with a feathered mane and a carved post carrying the brazier at the top.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Dance of Mirages with every movement (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Dance of Mirages, the evolution of the Phase Daggers: Dash, Sidestep and Leap Slam also leave a double that attacks for 3 seconds, no longer just the Flash.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Nine conquerors rebuilt (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Settings &gt; Graphics: two sliders, &quot;Color intensity&quot; (50 to 150%) and &quot;Brightness&quot; (70 to 130%). They affect the menu and the run, not the interface.</li>\n<li>Menu: softer front light, brighter colors and higher contrast. Faces and whites are no longer washed out.</li>\n<li>A new look for the Scout, the Artificer, the Raider, the Lake Lancer, Dark, the Wellsman, the Wrestler, the Technomancer and the Warrior.</li>\n<li>Their hands really close around their weapon. The Scout shoulders the rifle, the Artificer holds the cannon at the side, the Technomancer and the Lancer carry their weapon upright, forearm raised.</li>\n<li>Capes, coats, tabards, braids and ponytails move with the run.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Evolutions for all weapons, and supports to unlock (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Seven evolutions: Solar Forge, Heart of the Mountain, Fists of the Colossus, Dance of Mirages, Eclipse, Anchor of the Void and Jade Serpent. All nineteen weapons now have their own.</li>\n<li>Equipment screen: ten supports are bought with Gold. A weapon&#39;s card shows the support for its evolution.\n<strong>Changed</strong></li>\n<li>On a new save, paid supports don&#39;t appear until they are unlocked. Existing saves keep everything.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New Hall of Fame and conquerors (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Hall of Fame: &quot;Your Conquerors&quot;, &quot;Day&quot;, &quot;Week&quot; and &quot;Month&quot; tabs. The first is a pantheon: the three best in 3D on their pedestal, the others as medallions, with their wins, runs, enemies killed, level, survival and planets.</li>\n<li>The &quot;Crew&quot; menu is now called &quot;Conquerors&quot;.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The last four territory bosses (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Plain, the River Guardian: tail whip, tidal wave that slows, dive. Away from water it dries out and takes more damage.</li>\n<li>Hills, the Bark Guardian: charge, lines of roots, bellow. A charge into a cliff stuns it.</li>\n<li>Aztec City, the Feathered Serpent: swoop, fan of feathers, solar ring with a gap. Breaking a mirror during its swoop brings it down.</li>\n<li>Desert, the Sand Worm: it burrows (untouchable) and bursts out under your feet, spits, sweeps. Bursting out on a primed crystal knocks it over.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Haunted King and the Lava Smith (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The Castle&#39;s boss, the Haunted King (about 7 m): a wraith that passes through walls. Corridor of the Sentence (three at half health), crossed royal Chains, Court of armors. The chandelier and the catapults make it tangible and vulnerable.</li>\n<li>The Passes&#39; boss, the Lava Smith (about 7.5 m): an anvil blow followed by a crown of embers, a lava flow that stays on the ground, a rain of slag. Three quenching vats arrive with it: breaking one near it freezes it.</li>\n<li>Both bosses collapse on death. Neither knockback nor the harpoon moves them.</li>\n<li>A health bar with the boss&#39;s name is shown at the top of the screen as long as it lives (all territories, Captain included).\n<strong>Changed</strong></li>\n<li>Kills and the wave are now to the right of the timer.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Pirate Bay and the Ghost Captain (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Seventh territory, Pirate Bay: a 600 × 520 m island at sunset, with its wrecks, village, lighthouse, fort and offshore islets.</li>\n<li>Its boss, the Ghost Captain, about 7.5 m tall: saber slash, cannon volley and a call to the crew.</li>\n<li>To explore on the island: gold chests, lighthouse, the fort&#39;s banner and cannon, treasure map and cursed chest.\n<strong>Changed</strong></li>\n<li>Conquering a planet now requires seven territories. Planets already conquered stay that way.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Gold and planet balancing (26/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The first three characters cost 100, 150 and 250 Gold, then 3,000, 4,500 and finally 5,500 for each of the following ones.</li>\n<li>Runs earn less Gold, first conquests more (100 per territory, 400 per planet), and the reward rises more slowly from one planet to the next (+5%).</li>\n<li>Enemies gain 10% HP per planet, instead of 20%.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Movement cards (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Three level-up cards lengthen the equipped movement: &quot;Extended Dash&quot;, &quot;Far Flash&quot; and &quot;Extended Leap&quot;. The gain depends on rarity, and each card can be taken three times at most. Only the card for your movement can appear.</li>\n<li>After three &quot;Extended Leap&quot; cards, Leap Slam can evolve. &quot;Titanic Leap&quot; jumps 10 m further. &quot;Predator&#39;s Leap&quot; pounces on the nearest enemy. Only one evolution per run, and you can decline it.\n<strong>Changed</strong></li>\n<li>Cooldown speed (&quot;Cooling&quot; card, Forge, character bonus) also speeds up the equipped movement, no longer only spells.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Slam becomes Leap Slam (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The &quot;Slam&quot; movement is now called &quot;Leap Slam&quot; (&quot;Saut écrasant&quot; in French), with a name in each of the ten languages. Its effect and your saves are unchanged.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The game in ten languages (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The whole game exists in French, English, German, Spanish, Polish, Brazilian Portuguese, Russian, Simplified Chinese, Japanese and Korean. Choose the language from the drop-down menu on the home screen or in Settings, Gameplay tab. The change is immediate, even in the middle of a run.</li>\n<li>On first launch, the game takes the Windows language, or English if it is not offered.</li>\n<li>Outside French, the default movement keys are WASD. Keys you have already saved don&#39;t change.\n<strong>Changed</strong></li>\n<li>Quantities now agree in number: &quot;+1 projectile&quot;, &quot;+3 rerolls per run&quot;.</li>\n<li>The date of the last run is written according to the language.</li>\n<li>A long key name fits in its box, under the spells. Long equipment names shrink instead of overflowing.</li>\n<li>The portal panel uses the game&#39;s font.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Castle, rebuilt at sunset (25/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The castle can finally be seen in all its size: keep, towers, slate roofs, arrow slits and high walls behind the garden. On the other side, a village with its church and mills.</li>\n<li>French formal garden: trimmed hedges, round bushes, flower beds, ivy, lit lanterns.</li>\n<li>Decorated rooms: rose window and stained glass, carpets, banners, portraits, beams and chandeliers, an armillary sphere and flying books in the library.</li>\n<li>Chandeliers: shoot a winch and the banquet chandelier crushes the enemies below. It spares you, then goes back up within a minute.</li>\n<li>Portcullises: a lever closes the door for 12 seconds. The horde goes around, your shots go through.</li>\n<li>Royal fountain: restores 30% of your health when you are wounded, every 90 seconds.</li>\n<li>Haunted armors: five of the ten suits of armor come alive as you approach. Hard to beat, they give a lot of experience.</li>\n<li>Bell: every two minutes, it announces a volley of cannonballs from the village. Leave the circles on the ground, and lure the horde into them.</li>\n<li>Royal treasure: light the four braziers to open it. It gives a level and two bonuses.\n<strong>Changed</strong></li>\n<li>New picture of the Castle on the territory selection screen.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Recruit, Disc Jockey and Archer, hammer strike (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The Recruit, the Disc Jockey and the Archer have their new animated 3D look. The Recruit leaves the bee behind, the Disc Jockey no longer borrows the Artificer.</li>\n<li>The Seismic Warrior raises the hammer and strikes the ground, both standing and running. The fissure is born under the hammer.\n<strong>Changed</strong></li>\n<li>The fissure opens at the moment of impact, 0.3 s after the motion starts, about 3 m in front of the Warrior. The ground between them and the impact also hurts. Damage, pace and length unchanged.</li>\n<li>The Recruit holds the rifle with both hands, stock against the shoulder, both standing and running. Their face is no longer hidden.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Run menu, Tab key (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Tab (or View on a controller) opens the run menu and pauses the game: the conqueror large and animated, with their variant and weapon.</li>\n<li>Weapons and supports show their level in diamonds. Each weapon shows its share of the damage.</li>\n<li>Hovering an item explains its effect: damage dealt or cumulative effect, evolution and what it requires.</li>\n<li>Enemies killed are counted separately: normal, special and rare.</li>\n<li>A timeline shows the progress through the territory, the time of each rare slain and the boss to come.</li>\n<li>The hammer, the turret and the bow have their icon, also in the HUD and the level-up choices.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Seismic Warrior and three weapons (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The Seismic Warrior has a new animated model: feather headdress, armor of basalt and gold, red cape.</li>\n<li>The hammer opens real lava fissures: the ground bursts into a star, slabs lift, shards fly, then the lava cools.</li>\n<li>Frozen carries the Boreal Needle and Pyromancer the Staff of the Heart of the Caldera.</li>\n<li>Vulcain&#39;s turret has its model. Its head turns toward the nearest enemy.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Four new looks (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Frozen, Pyromancer, Vulcain and Bastion finally have their own model, visible from every angle and animated.</li>\n<li>The mages&#39; coat and braid, Bastion&#39;s tabard and Vulcain&#39;s beard sway while running.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A less blocky Aztec City (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>A round temple facing the start, a giant feathered serpent in the lake, floating gardens and two winding canals on the forecourt.</li>\n<li>A giant tree grows on the overgrown pyramid. Rings at the ball court, skull altars, atlantean columns at the palace, jaguars and sun stones.</li>\n<li>Animated flames, with sparks, on the city&#39;s braziers, on the home screen and on the Castle&#39;s torches and fireplaces.</li>\n<li>The round temple, the lake serpent, the giant tree, the rings, the altars and the atlantean columns have their detailed model, visible from every angle.</li>\n<li>Large carved stone faces on the buttresses of the terraces.</li>\n<li>A stepped cliff, covered in vines, closes the city to the north in place of the big brown wall. Low stone walls border the west and east.</li>\n<li>Four models remain temporary: floating gardens, fountains, palms and forecourt ferns.\n<strong>Changed</strong></li>\n<li>The stairs have real steps and serpent-body handrails. Rounded buttresses punctuate the large terraces.</li>\n<li>Floor rebuilt, with relief: irregular cobbles near the lake, cut slabs toward the temples, moss in the joints, rose patterns carved in sun stone.</li>\n<li>The paths are curved and go around the round temple, the ball court and the skull altar, which they used to cross.</li>\n<li>Softer foliage. The ground no longer has red patterns, a color reserved for the hordes.\n<strong>Fixed</strong></li>\n<li>Walls appeared brown and bare, without their stones.</li>\n<li>Large trees were growing in the lake.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Twenty new monsters (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>20 monsters join the horde from 2 minutes: shooters, mages, chargers, monsters that leap, explode, split or protect themselves. Temporary shapes while waiting for the 3D models.</li>\n<li>Their attacks are announced in red on the ground: a sidestep or a dash lets you avoid them.</li>\n<li>Red arrows at the edge of the screen signal shots and attacks coming from off screen.</li>\n<li>Each territory has its favorite monsters. The Burrowing Worm only lives in the Desert.\n<strong>Changed</strong></li>\n<li>Rare bosses hit twice as hard as a normal enemy (1.5 times before).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Automatic graphics detection (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>On first launch, the game measures your machine and chooses the graphics quality.</li>\n<li>Settings, Graphics tab: &quot;Automatic detection&quot; button to run the measurement again.</li>\n<li>Settings, Graphics tab: settings for indirect lighting, reflections and render scale.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Denser hordes (24/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>Enemy groups are larger, from the start of the run.</li>\n<li>More enemies at once: 40, 80, 150, 300 then 425 on the first planet (compared with 31, 62, 117, 195 and 273).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The snowy Stone Passes at dawn (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Real snowy mountains, over 100 m high, surround the passes. Rock columns line every trail.</li>\n<li>Nine places: the pass halt (shelters, pennants, two giant stone kings), the Great Forge, the frozen lake and its longship, the field of blades, the chasm mine, the hot springs, the ravine monastery, the wyverns&#39; nest and the beacon.</li>\n<li>The Forge&#39;s lava flows at the bottom of the rifts. Snow falls, the Forge smokes and spits embers, eagles circle in the sky.\n<strong>Changed</strong></li>\n<li>The map goes from grey-blue to snow, under a dawn light: red enemies stand out clearly.</li>\n<li>The Forge is no longer distant scenery: you reach its foot by the north pass. The layout and the three bridges are unchanged.\n<strong>Removed</strong></li>\n<li>The uniform scattering of grey rocks, grass and bellflowers, and the 4 m cliffs.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Desert, step 2: spring, crystals and chests (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The oasis spring: entering the water while wounded restores 30% health. The pool then dries up for 90 seconds.</li>\n<li>Unstable orange and purple crystals: when hit by an attack, they explode, take 60% of the health of nearby enemies (5% for bosses) and can prime one another. The Conqueror is in no danger. They grow back within a minute.</li>\n<li>Three sand-buried chests per run, in randomly drawn places marked by a column of light. Staying 5 seconds beside one grants a level and a bonus.</li>\n<li>The minimap shows the spring when it is ready, the chests and nearby crystals.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Desert at dusk, continued: five places and some life (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>The buried city (southwest): a stepped temple, half-buried giant statues, gates, walls and colonnades.</li>\n<li>The raider camp (west): tents, braziers, palisade, watchtowers and an abandoned forge.</li>\n<li>The twin arches (north): two arches crossing above a circle of engraved steles.</li>\n<li>The crystal field (east): a giant crystal visible from afar, surrounded by crowns of crystals.</li>\n<li>The sea of dunes (south): a stranded ship, a second wreck planted in the sand and their cargo.</li>\n<li>Vultures circle in the sky, the wind drives sand along the ground, the wreck smokes and the oasis water ripples underfoot.\n<strong>Changed</strong></li>\n<li>The Desert sand is a little paler: red enemies stand out better.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Desert at dusk, step 1: the scenery (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>A great stone arch towers over the start, with trails marked by lanterns and pennants.</li>\n<li>The great oasis (northeast): a waterfall on the side of the mesa, a pool you can cross, a palm grove and a ruined shrine.</li>\n<li>The colossus&#39;s graveyard (northwest): a giant skeleton whose ribs form arches, a horned skull, nests and purple crystals.</li>\n<li>The giant wreck (southeast): a half-buried vessel, containers and torn sheet metal.\n<strong>Changed</strong></li>\n<li>The whole Desert is at dusk: purple and orange sky, low sun, long shadows.</li>\n<li>High dunes surround each basin, the gorges and the whole map, in place of the dark plateaus. Large red mesas close the horizon.</li>\n<li>Vegetation and stones are grouped, with clear sand between the groups.\n<strong>Removed</strong></li>\n<li>The Desert&#39;s regular scattering of rocks, plants and wrecks.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Hills as an autumn forest, first pass (23/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The Hills take on autumn colors: a border of wooded cliffs with ridges in the distance, hamlets in great trees, watchtower, chalets, mine, shrine, footbridge and camp.</li>\n<li>Painted undergrowth floor, dirt paths from the start to each place, ramps with log steps and lanterns.</li>\n<li>The autumn forest is dense: large red and golden trees all around the map and in groves, rock against the terraces, undergrowth floor.</li>\n<li>Foliage fades out when it comes between the camera and the conqueror.\n<strong>Removed</strong></li>\n<li>The alien trees and rocks of the Hills.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New territory: the Castle (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Sixth territory: a roofless stone castle around a French formal garden (throne, hall, banquet, library, corridor, six bedrooms, king&#39;s suite, secret passage).</li>\n<li>Walls and tall furniture stop shots and damage; tables, fountains and flower beds only stop walking.</li>\n<li>Walls fade out between the camera and the conqueror.\n<strong>Changed</strong></li>\n<li>A planet is now conquered with six territories. Planets already conquered stay that way.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Fate: acting on level-up cards (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>New &quot;Fate&quot; branch on the left of the Forge tree (6 nodes to buy in order).</li>\n<li>Reroll the offered cards: +3 rerolls per run, twice.</li>\n<li>Ban a card until the end of the run: +3 bans, twice. The level is spent. A card already equipped cannot be banned.</li>\n<li>Skip a level-up choice without taking anything.</li>\n<li>A 4th card offered at every level-up.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Monumental portal (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The end-of-territory portal is now a great Aztec-Egyptian stone gate with an animated vortex. The E key is used at the foot of its steps.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Cumulative conquest and the end of the ship (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>&quot;Play&quot; directly opens the planet and territory selection.</li>\n<li>A planet is conquered as soon as its five territories are, even over several runs and with deaths. The portal leads to the next free territory.</li>\n<li>At the last territory, a congratulations screen offers &quot;Choose a new planet&quot;.</li>\n<li>A conquered planet can be reconquered: its five territories retaken in one outing, without the first conquest bonus.</li>\n<li>End screen: &quot;Play again&quot;, &quot;Menu&quot; (the home screen) or &quot;Quit&quot;.</li>\n<li>Hall of Fame: one conqueror per column, one conquered planet per row.\n<strong>Removed</strong></li>\n<li>The ship (hub) and its stations. The Forge, the Crew and the Workshop remain on the home screen.</li>\n<li>The Hall of Fame&#39;s &quot;World rank&quot;, which was empty.</li>\n<li>The Earth and the starry sky of the ship (assets, sources and <code>import_planet.py</code>).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New conquest screen (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Changed</strong></p>\n<ul>\n<li>The planet is now chosen on the same screen as the territory, in a scrolling list on the left.</li>\n<li>Large territory preview, five thumbnails below, then &quot;Deploy&quot;. Clicking a thumbnail selects the territory without starting the run.</li>\n<li>On the ship, the terminal opens this screen directly. The Galaxy remains accessible through its button once planet 1 is conquered.</li>\n<li>Controller: the bumpers change planet.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Compact Workshop grid (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Workshop&#39;s four catalogues use smaller tiles and five columns, to show more items at once.</li>\n<li>The padlock on locked items is larger and placed in the center of the darkened icon.</li>\n<li>The cards that open on click and the bar of equipped spells and movement remain accessible.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Treehouses and new weapons (22/12/2026)",
+  "date": "",
+  "html": "<p><strong>Added</strong></p>\n<ul>\n<li>Hills: three hamlets near the start, with great supporting trees and their treehouses.</li>\n<li>The Cryo Nova, the Thermal Ring and the Gravity Grenade have their own floating model.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Golden City (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Aztec City is rebuilt at sunset: walls of chamfered stones, rounded cornices, feathered serpent heads, masks, banners, vines and shrine roofs.</li>\n<li>Floor of irregular slabs, painted causeways and rose patterns at the start, on the forecourt and at the crossroads.</li>\n<li>Quay, jetty, dugout canoes, reeds and water lilies on the lake.</li>\n<li>Beyond the city: thick jungle, giant stepped pyramids and two mountain ranges. The desert&#39;s orange ground is gone.</li>\n<li>The home screen benefits from the same scenery.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Plain rebuilt (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Varied meadow, rutted paths, sandy banks and animated water.</li>\n<li>Cobbled little square at the start, a turning mill, a circle of standing stones, a boundary stone, groves, flower beds, reeds and hills in the distance.</li>\n<li>Wooden bridges with lanterns. A new stream near the start is crossed by two bridges (12 bridges instead of 10).</li>\n<li><strong>Fixed</strong>: stretches of path were displayed in black.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Dark's slash (22/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>Dark strikes with both hands, legs apart, sweeping 180° in front from right to left (including while running).</li>\n<li>The blade leaves a blue half-disc: bright edge, speed streaks and orange sparks. It replaces the fan of purple lines.</li>\n<li>The claymore is held by the grip, point forward and raised.</li>\n<li>The Wellsman holds the harpoon by the stock rather than by the barrel.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Dark, the glass cannon (21/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Seismic Warrior, the Wellsman, the Raider, the Lake Lancer, the Archer, Dark and the Wrestler have a skeleton and animations (idle, run, death): no more T-pose.</li>\n<li>New conqueror <strong>Dark</strong> in Crew, unlocked like the others. Has only <strong>1 health point</strong>.</li>\n<li>Dark&#39;s <strong>Dark Blade</strong> deals 50 damage in a single blow and sweeps the whole half-circle (180°) in front.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Equipment workshop (21/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Weapons screen becomes the Equipment Workshop: weapons, passives, spells and movements are visible in four scrolling panels.</li>\n<li>The square icons reuse the game&#39;s glyphs, without distortion. Locked items carry a padlock.</li>\n<li>Clicking an icon opens its card: description, characteristics and, depending on its state, purchase or equip.</li>\n<li>A bar at the bottom recalls the three equipped spells and movement. The background shows a conqueror in the workshop.</li>\n<li>Passives remain available in the level-up choices during a run; unlocking them permanently is not added.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Six new characters in Crew (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Archer, the Seismic Warrior, the Wrestler, the Raider, the Wellsman and the Lake Lancer temporarily use the Technomancer&#39;s model.</li>\n<li>The Seismic Warrior has a starting attack, the <strong>Seismic Hammer</strong>. The fissures hurt enemies that cross them. The number of projectiles increases the number of fissures and Area increases their width.</li>\n<li>The Archer shoots piercing arrows. With the Bow of a Thousand Bounces, they go through every target and bounce off the edges of the screen.</li>\n<li>The Wrestler pushes back hordes with gauntlets. Slam extends the next strike. The Raider strikes in both directions and Flash repeats the attack at the starting point.</li>\n<li>The Wellsman gathers enemies with a harpoon. The Lancer&#39;s javelins can hit both on the way out and on the way back.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Spells and movements (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The Weapons screen lets you unlock and equip spells and movements. The starting abilities remain free.</li>\n<li>Frost Nova slows enemies. Sidestep offers a short dodge, Flash teleports up to 25 m and Slam leaps up to 15 m before stunning enemies on landing.</li>\n<li>Each new ability temporarily costs 300 gold coins.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Portal and projectiles (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>The currency is displayed as &quot;Or&quot; in French and &quot;Gold&quot; in English. The balance of existing profiles is kept.</li>\n<li>A yellow star marks the open portal on the minimap.</li>\n<li>The &quot;Projectile Size&quot; passive enlarges shots and their contact radius. The bonus per card ranges from +10% to +25% depending on rarity.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Aztec City (20/12/2026)",
+  "date": "",
+  "html": "<ul>\n<li>A turquoise and gold frieze borders the forecourt. Red panels dress the shrines. By the blue-green lake, two dugout canoes frame a small stone landing.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Stone Passes — The Forge of the Pass (20/12/2026)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>North of the Stone Passes, two great winches and a glowing furnace stand out against the bluish ridges. This distant forge serves as a landmark.</li>\n<li>The three bridges each have a wooden deck, iron fittings and four lanterns. Basalt columns and a blue mist give depth to the crevasses.</li>\n<li>A stretch of deep blue water appears at the bottom of the crevasses.</li>\n<li>Amber bellflowers, dry grass and scree dot the slate ground. The paths and bridge locations stay the same.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The conquerors",
+  "date": "",
+  "html": "<ul>\n<li>Frozen or immobilized enemies take on an ice blue tint.</li>\n<li>Crew page: the conquerors stand on pedestals in a V formation. A click, the diamonds or left/right bring one to the foreground, with their card on the left and their stats on the right.</li>\n<li>New conqueror, <strong>Vulcain</strong> takes the Artificer&#39;s look in steel and orange. Vulcain&#39;s <strong>flame turret</strong> is set on the ground and emits waves that spread outward. With each level, they speed up and hit harder. Flames burn continuously around the turret. After 14 seconds, a new turret deploys under the player. Vulcain follows the progressive price common to all conquerors.</li>\n<li>Conquerors not yet bought are unlit, under a padlock.</li>\n<li>Purchase: 150 Fragments for the first conqueror, price doubled after each purchase.</li>\n<li>The &quot;survivors&quot; are now called conquerors.</li>\n<li>Two new mages, with the Technomancer&#39;s look and staff: <strong>Frozen</strong> (Ice Lance: single target, heavy damage, slows) and <strong>Pyromancer</strong> (Fireball: explodes on contact and ignites). Their weapons unlock with them and each has an evolution (Boreal Comet, Meteor).</li>\n<li>Home screen: three conquerors on their pedestals (arrows, diamonds or click to change), purchase below the diamonds, signature at the bottom right, Fragments as gold coins.</li>\n<li>Default keys: dash on Space, jump unassigned (on neither keyboard nor controller); the arrow keys are the second movement key (saved keys are reset once).</li>\n<li>Controller: the D-pad also moves the character.</li>\n<li>Home screen and Crew: the left/right movement keys also change conqueror.</li>\n<li>Home screen: new arc menu at the bottom left (a large Play button and six icon medallions); buying a conqueror moves above their signature, on the right; up/down browse the menu.</li>\n<li>Forge: &quot;Reset&quot; button at the bottom left. After confirmation, it removes all upgrades without refunding anything and costs 500 Fragments plus 30% of the rest.</li>\n<li>Default graphics: high quality and vertical sync, with no other frame limit: the game follows the screen&#39;s refresh rate (applied once to existing installations).</li>\n<li>Fixed: the frame rate counter (&quot;Show FPS&quot; option) is also displayed on the home screen and in menus.</li>\n<li>Fixed: a possible crash during a run, when the scenery reloads around the player.</li>\n<li>Home screen scenery: the forecourt of the Aztec city. The Aztec map gains friezes, serpents, braziers, sun stones, canals, palms, vines, golden mist and pyramids in the distance.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Free camera, Forge and territories",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>Rare bonuses dropped by monsters (1%), on top of XP: orb magnet, damage +100%, attack speed +50%, movement +60% (20 s, duration stacks).</li>\n<li>Collector drones have their own model and leave purple thruster trails when they move.</li>\n<li>Hall of Fame as a table: planets conquered in isometric view and in third person, world rank to come.</li>\n<li>Experience on the ground becomes a small ringed planet, bigger and of a different color depending on its value (cyan, green, purple, gold).</li>\n<li>Projectiles are no longer black balls: glowing rivet, laser streaks, ice dart, energy ball.</li>\n<li><strong>Free camera</strong>: hold right click to rotate the camera around the survivor without changing their direction; on release, it returns.</li>\n<li>Territory selection: large tiles with a preview of each map; the planet and the save on the same line.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>The Plain&#39;s rivers are truly impassable: you can only cross by the bridges (the maps&#39; invisible walls let you through in places).</li>\n<li>Right click no longer casts skill 1 (E key, or RB on a controller).</li>\n<li>Forge, Drone branch: Collector Drone, Cargo Holds, Reactors, Swarm, then Endless Flight.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Real lightning",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>The Electric Arc now throws real lightning: a jagged line with a blue halo, branches, flickering and sparks on impact.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Hills",
+  "date": "",
+  "html": "<ul>\n<li>New <strong>Hills</strong> territory, replacing the Alien Forest: four tiered massifs (8, 16 and 24 m), sheer cliffs, ramps and two mega-ramps, great trees.</li>\n<li>On the ship, you choose the starting territory; the portals then chain the others. The planet is still conquered by chaining them all without dying.</li>\n<li>The Frozen Tundra and the Orbital Station are removed.</li>\n<li>New <strong>Aztec City</strong> territory: by a lake, squares, a ball court, a palace, pyramids and the Great Temple at 37 m, on terraces on the mountainside. A planet has 5 territories.</li>\n<li>30% more enemies. As long as the final boss lives, they keep coming and their maximum number rises by 30 per minute.</li>\n<li>Jumping off a cliff deals no damage. Enemies come up by the ramps and can fall off the cliffs.</li>\n<li>Zigzag climbs up to an 18 m lookout and scattered platforms.</li>\n<li>New <strong>third person</strong> view, available on all maps (Settings, or V key / right stick click). The isometric view remains the default.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Desert in canyons",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>The Red Desert is no longer a plain: large basins between red cliffs, linked by narrow gorges, with mesas to go around.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Disc Jockey and their discs",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>New weapon, the Orbital Discs: vinyls spin around you and strike on each pass. Evolution with Thrusters: the Saw Swarm, two circles turning in opposite directions.</li>\n<li>New character, the Disc Jockey (400 Fragments), who unlocks this weapon: +30% pickup, +15% area, −10 HP. Temporary model (the Artificer in pink).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Bastion",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>New character, the Bastion (350 Fragments): starts with the Thermal Ring, +60 HP, regenerates 1 HP per second, 20% slower. Temporary model (the Recruit in bronze).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Weapon and passive limits",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>Passives no longer have a maximum rank: they climb as long as you take them. Weapons stay at level 5.</li>\n<li>Weapons go up to level 8 (instead of 5) before evolving; evolutions are strengthened accordingly.</li>\n<li>During a territory: 4 weapons at most (instead of 6) and 6 different passives, among what is unlocked.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New HUD",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>At the bottom left: a row of slots for weapons, a row for upgrades, with the rank in Roman numerals. An evolution has a golden border.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Weapons to unlock",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>&quot;Weapons&quot; screen on the home screen: the 8 weapons (stats, evolution, synergies) and the passives.</li>\n<li>A locked weapon does not appear at level-up. Blaster and Thermal Ring are free, each character unlocks their weapon, Cryo Nova (200) and Gravity Grenade (300) are bought.</li>\n<li>Existing saves keep all weapons.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Rarity and Luck",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>Upgrade cards have a rarity: common (white), uncommon (blue), rare (yellow), legendary (purple). The rarer the card, the stronger the bonus.</li>\n<li>Luck stat: &quot;Clover&quot; card during a run and &quot;Favor of the Forge&quot; at the Forge.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>A common card&#39;s bonuses are a little weaker than before (e.g. damage +15% instead of +20%); on average, power stays close.</li>\n<li>Evolutions have an ember color, weapon cards a bronze color.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Conquest in one life, bosses and fixes",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>A planet is conquered in a single life: territories chain through a portal, without the previous one&#39;s weapons or upgrades. Death sends you back to the first; quitting resumes at the start of the current territory.</li>\n<li>Rare bosses every 1 to 2 minutes (4 to 10 times tougher, that much more XP) and a final boss at the end of the timer.</li>\n<li>&quot;Bounces&quot; and &quot;Regeneration&quot; upgrades.</li>\n<li>XP collector drones and their &quot;Drone&quot; branch at the Forge (up to 5 drones, 20 orbs each).</li>\n<li>Hall of Fame on the home screen: each crew member&#39;s feats (counted from this version on).</li>\n<li>End screen: damage by weapon.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>Levitating weapons shoot from their position.</li>\n<li>Controller: upgrade choice with the D-pad then A.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>Settings written only once after dragging a slider; &quot;Back to hub&quot; instead of &quot;Home&quot; on the ship; old keys kept.</li>\n<li>An unreadable save is no longer overwritten (backup copy); a conquered planet stays conquered if territories are added.</li>\n<li>Enemies in contact never hit, twin salvo missing its target, weapon charge reset at every upgrade, cards with no effect for the Warrior.</li>\n<li>Hub character not updated, circle missing in Crew, text overflowing evolution cards, sword evolution shortening its range.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Warrior",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li>The Warrior is now a <strong>woman</strong>: new armored model, new two-handed sword that spins in place of the light blade.</li>\n<li>She wields <strong>two swords</strong>, one in each hand, in the menu as in a run; during the whirlwind she spins crouched, legs apart, taking small steps around her supporting foot (inspired by the Cyclone of Path of Exile 2).</li>\n<li>The whirlwind leaves glowing threads of wind behind the blades, to convey speed.</li>\n<li>The weapons levitating around the survivor are twice as large.</li>\n<li>Her color variants no longer repaint her whole body: only the pauldrons, bracers, belt, fabric and knee guards.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New territories, whirlwind and endless progression",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>River Plain</strong>, a new territory: the rivers can only be crossed by the bridges, and enemies go around them to reach you. They appear on the minimap. Temporary scenery.</li>\n<li><strong>Stone Passes</strong>, a new mountain territory: trails between the cliffs, crevasses to cross by bridges, dead ends wide enough to turn around.</li>\n<li>Weapons unlocked during a run float around the survivor and turn toward their target.</li>\n<li>The Forge gains upgrades with no maximum rank: &quot;Eternal Blade&quot;, &quot;Eternal Rampart&quot; and, at the end of each branch, +4% damage per rank (the price doubles with each rank).</li>\n<li>Crew: drag with the mouse to rotate the survivor on the pedestal.</li>\n<li>Settings &gt; Graphics: &quot;Show FPS&quot; switch.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>The Warrior no longer stops</strong>: the sword spins continuously, and attack speed makes it spin faster.</li>\n<li>The &quot;fire rate&quot; is now called <strong>attack speed</strong> (shots, spells and whirlwind).</li>\n<li>No more solar systems: planets are conquered one by one, each harder than the last, endlessly.</li>\n<li>A planet now requires 6 territories; those already conquered stay that way.</li>\n<li>A gentler start: fewer, slower and less dangerous enemies, more experience. A basic enemy no longer dies in a single hit.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>Survivors are much less dark, and the four new ones are twice as large during a run.</li>\n<li>The Artificer finally holds the plasma cannon the right way round.</li>\n<li>The Technomancer&#39;s staff stays head first while running.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "New characters and weapons in hand",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>New models for the Scout, the Artificer, the Technomancer and the Warrior, with their animations.</li>\n<li>Weapons visible in hand: rifle (Recruit), spear (Scout), plasma cannon (Artificer), electric staff (Technomancer).</li>\n<li>Menu: front light on the survivor.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>Crew: long names no longer overflow the card.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Settings: Sound tab",
+  "date": "",
+  "html": "<ul>\n<li>Interface: centered text and side margin (14 px) on all menu cards (save titles and lines reduced to fit in the card) (survivors, territories, saves) and a wider margin on the status plate: the text no longer touches the corners of the frame.</li>\n<li>Interface: large titles (&gt;= 28 pt) move to Cinzel Decorative like the mock-up (title, menu, names); inner margins of the WEAPON and SAVE plates (the text no longer touches the corners).</li>\n<li>Hub: the player appears in front of the Galaxy console. The camera starts zoomed out (x2.5) to show the ship and the planet (which comes in from the top right), then smoothly moves closer to the normal distance as the arrival ends (~7 s).</li>\n<li>Hub: arrival coming out of hyperspace (inspired by StellarForge): blue-white flash, 80 speed streaks, exponential braking of the planet over ~7 s, thruster plumes swelling then returning to normal. The Earth spins faster on itself (4 deg/s).</li>\n<li>Hub: blue half-circle in front of the cockpit (area of the Galaxy terminal), the counterpart of the Forge&#39;s orange circle.</li>\n<li>Home screen: the &quot;Destination&quot; panel is removed (the destination is now chosen in the hub, through the terminal).</li>\n<li>Minimap: golden circle (runic Forge) instead of blue.</li>\n<li>Runic HUD: gauges with a golden line, runic line under the timer, skill frames tinted gold; survivor card on the home screen in a runic frame; hub interaction prompt in a golden frame.</li>\n<li>Runic Forge interface applied to the whole game except the Forge (which keeps its look): Cinzel / EB Garamond fonts by default, double gold line frames, plate buttons, ink and gold text colors. Pause and end of run rebuilt (runic panel, SHIP button). <code>FLegacyUIScope</code> keeps the old style for the Forge.</li>\n<li>Overflow fixes: Settings tabs and buttons, survivor name, Galaxy buttons, skill labels.</li>\n<li>&quot;Runic Forge&quot; interface (step 1): Cinzel, Cinzel Decorative and EB Garamond fonts (OFL, <code>Content/Fonts</code>, loaded at runtime); common kit in <code>SurvivorUIStyle</code> (chiseled gold frame, 4-state button plates, runic separator, rank diamonds, rarity medallions).</li>\n<li>Level-up choice rebuilt as medallion cards: rarity by color (bronze upgrade, azure weapon, purple evolution, gold unique gift), icon, separator, ranks as diamonds, hovered card lifting; title &quot;Level N&quot; and &quot;The Forge offers you a gift. Choose one.&quot;.</li>\n<li>Weapons: a neon diagram specific to each weapon in the medallion (blaster, laser lance, plasma cannon, arc coil, cryo snowflake, thermal ring, grenade, sword); the &quot;NEW WEAPON&quot; label is removed.</li>\n<li>Level-up choice: only a mouse click confirms (Space, Enter and digits no longer choose), [1] [2] [3] labels removed from the cards.</li>\n<li>Hub: exterior like a mining freighter (stepped belly, trusses, 4 animated rear thrusters, containers to starboard, radiators to port, armored rim).</li>\n<li>Hub: deck armchair removed, chairs in the quarters removed (table only).</li>\n<li>Settings: new Credits tab (resources used, CC BY attribution for the Earth).</li>\n<li>Hub: a large 3D Earth (&quot;Planet Earth&quot; by JanesBT, Sketchfab, CC BY 4.0, mandatory credit) in the sky, behind the deck&#39;s bay window; it turns slowly on its tilted axis. Import: <code>tools/unreal/import_planet.py</code> (source in <code>ArtSource/Models</code>). Without the model, the sphere tinted after the destination remains as a fallback.</li>\n<li>Hub: starry sky around the ship (HDRI &quot;Qwantani Night&quot; from Poly Haven, CC0) projected onto a 200 m sphere by the <code>M_Hub_Sky</code> material (the bottom of the sky is the top mirrored, as the camera looks downward). Intensity adjustable in <code>AHubRoom::BuildShell</code> (0.03, auto exposure brightens this sky a lot). Import and material: <code>tools/unreal/build_hub_sky.py</code> (source in <code>ArtSource/Sky</code>).</li>\n<li><strong>Ship hub</strong>: PLAY loads a hub (URL option <code>Hub=1</code>, class <code>AHubRoom</code>) instead of the Galaxy. A 24 x 20 m ship built by code (basic shapes, recolored Kenney props), far above the arena, in 5 rooms separated by low partitions: deck (bay window with the destination&#39;s planet and stars, Galaxy terminal, stations), Forge room in the center (anvil, furnace, sparks, flickering light), crew quarters (bunks, lockers, table, holographic Crew station), cargo hold (crates, barrels) and engine room (glowing reactor, generators, pipes). The player walks there as in a run; within reach of a station, a message &quot;[E] THE FORGE&quot; or &quot;[E] GALAXY MAP&quot; or &quot;[E] CREW&quot; appears; E (or X on a controller) opens the Forge tree, the Galaxy or the crew selection; Esc / B returns to the hub (from Settings, Crew or Saves opened by the station: first to its page), Esc in the hub opens pause (Home = main menu). Launching a territory from the Galaxy starts the run; the end screen sends you back to the hub. Skills are ignored in the hub (E is used to interact there); the bay window updates if the destination changes. Check capture: <code>capture_game.ps1 -Hub spawn|forge|terminal|crew|open-forge|open-galaxy|open-crew</code>.</li>\n<li>Balance: gentler start of run: enemy HP -20% at t = 0, an effect that fades linearly over 5 minutes (<code>EarlyHealthReduction</code> 0.2 and <code>EarlyHealthFadeSeconds</code> 300, Anvil Balance &gt; Waves). The end of the run is not changed.</li>\n<li>Balance: leveling 15% faster (<code>EnemyXPMultiplier</code> 1.0 -&gt; 1.15): too few levels at minute 5 against the enemies. Adjustable in Anvil Balance &gt; Enemies.</li>\n<li>Conquest (steps 2-3, interface): &quot;arena&quot; becomes &quot;territory&quot;. Home screen: the destination summary (planet, threat, territories conquered) replaces the arena cards; PLAY opens the Galaxy (or directly the territory selection before the first conquered planet). New Galaxy page: solar system (star, orbits, 4 to 10 planets), click or &lt; &gt; to change planet (this is what sets the difficulty), system selector, planet card (threat, territories, Fragment bonus), DEPLOY, menu at the bottom left. New territory selection page (conquered / to conquer pellets). End screen: Territory / Planet / System conquered messages. Galaxy background slot: /Game/Art/UI/T_GalaxyBackground (optional).</li>\n<li>Conquest (step 1, data without interface): numbered planets with linear difficulty (HP, damage, number of enemies capped at x2, Fragments), unlimited procedural galaxy (systems of 4 to 10 planets, generated names), save of territories conquered per planet, first conquest bonus (50 per territory, 300 per planet), next system opened only when the system is conquered.</li>\n<li><strong>Warrior</strong> character (300 Fragments, red panda Mech model) with the <strong>Longsword</strong> weapon: new <code>Spin</code> firing mode (melee) - the blade makes a full turn around the player, who pivots with it; each enemy is hit only once per turn. Evolution: Tempest Blades (3 blades). Bonus: +40 HP, +10% damage, -5% speed. Passive trait: +0.1% damage per enemy killed without being hit, reset to 0 on the first hit taken (<code>DamagePerKillStreak</code>).</li>\n<li>Home menu: numbers 01-05 removed from the entries.</li>\n<li>Forge: 5th branch <strong>Fury</strong> in the center of the tree (after Tempering): Blaze (+5% damage/rank), Bellows (+4% fire rate/rank), White-Hot Iron (+6% damage/rank), Forge Frenzy (+12% fire rate). The 4 other branches are shifted to make room.</li>\n<li>Forge: Fragments at the bottom right (explanatory text removed); forge background image imported (<code>/Game/Art/UI/T_ForgeBackground</code>).</li>\n</ul>\n<h3>Forge: passive-style tree</h3>\n<ul>\n<li>The tree starts from the Anvil at the bottom: common core (Spark of the Forge, Foundations, Tempering), then 4 specializations in a fan (Armor, Arsenal, Propulsion, Elements).</li>\n<li>Round nodes with neon icons, larger major nodes (root, entry and summit of each specialization), links that light up in the branch&#39;s color.</li>\n<li>Legend under each node (rank, price); details on hover, click to forge. Full-height Forge page, darkened background.</li>\n<li>The specialization entries require Tempering; ranks already bought are kept.</li>\n<li>Illustrated forge background behind the tree (<code>T_ForgeBackground</code>, imported by <code>tools/unreal/import_ui_images.py</code>).</li>\n</ul>\n<h3>Arenas</h3>\n<ul>\n<li>Order: Red Desert, Frozen Tundra, Orbital Station, Alien Forest; accented names.</li>\n</ul>\n<h3>Crew visuals</h3>\n<ul>\n<li>The Crew page reuses the hangar: survivor cards at the bottom (initial, name, price), 3D model on the pedestal on hover, card on the right.</li>\n<li>A locked survivor is shown as is (price on the card); click their card to unlock them.</li>\n<li>Fix: the player pawn, hidden during the menu, no longer overlaps the survivor on the pedestal; the preview follows the mouse and no longer returns to the focused card.</li>\n<li>Color variants: 6 per survivor (Origin free, Scarlet 60, Arctic 60, Jade 90, Shadow 120, Forged Gold 250 Fragments). Swatches under the card, try on hover, buy and wear on click; the tint applies during the run.</li>\n<li>New <strong>Sound</strong> tab (master volume, sound effects, music), moved out of the Gameplay tab. Order: Graphics, Sound, Gameplay, Controls. &quot;Reset this tab&quot; only resets the volumes on Sound.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Fixes (code review)",
+  "date": "",
+  "html": "<ul>\n<li>Fixed: dead particles (impacts, enemy deaths) stayed frozen on screen.</li>\n<li>Fixed: on a controller, changing a key in Controls froze the menu; any controller button now cancels the input.</li>\n<li>Fixed: changing save updates the arena behind the menu.</li>\n<li>Fixed: in an old save, a Forge node already bought remains upgradable even if its new prerequisite is not met.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "The Forge as a skill tree",
+  "date": "",
+  "html": "<ul>\n<li>The Forge becomes a <strong>tree</strong> with 4 branches: <strong>Armor</strong> (HP, pickup), <strong>Arsenal</strong> (damage, fire rate, piercing, extra projectile), <strong>Propulsion</strong> (speed, cooldown, range), <strong>Elements</strong> (area and duration of elemental effects).</li>\n<li>16 upgrades over 4 tiers; a node unlocks when the previous one reaches the indicated rank. Locked nodes are greyed out, links light up as you progress.</li>\n<li>Hovering a node shows a card: description, rank, current effect, price of the next rank or missing prerequisite. Clicking forges the next rank.</li>\n<li>Ranks already bought in an old save are kept.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "\"Crew hangar\" home screen",
+  "date": "",
+  "html": "<ul>\n<li>Main menu: new &quot;crew hangar&quot; home screen. Numbered menu on the left (Play, Forge, Crew, Settings, Quit), chosen crew member in 3D in the center on a glowing pedestal, card on the right (name, description, HP/Speed/Damage gauges, weapon), Fragments and active save at the top right (clickable), arenas as cards at the bottom right.</li>\n<li>Main menu: PLAY directly starts the run with the chosen crew member; CREW opens the character selection, which returns to the home screen. Buttons on the other pages in a beveled metal frame. The main menu no longer pauses the game (animated 3D scene).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "3 saves (profiles)",
+  "date": "",
+  "html": "<ul>\n<li>The menu opens directly on the home screen with the <strong>last save used</strong> (the first one if none exists). <strong>CHOOSE A SAVE</strong> screen through the <strong>SAVES</strong> button: 3 cards (Fragments, runs, wins, record, max level, last run) or &quot;Empty / NEW GAME&quot;. <strong>Delete</strong> button with confirmation (second click).</li>\n<li>The active save is recalled in the statistics line.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 6: centralized balance settings",
+  "date": "",
+  "html": "<ul>\n<li><code>BaseXP</code> / <code>XPPerLevel</code> of the experience component and the GameMode&#39;s <code>RunDuration</code> moved into these settings.</li>\n<li><code>USurvivorSettingsSubsystem::Modify</code> renamed <code>Change</code> (fixes compile warning C4263).</li>\n<li>Analysis and starting preset: <code>docs/BALANCE.md</code>.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 6 - start: performance measurement",
+  "date": "",
+  "html": "<ul>\n<li>First measurement (integrated GPU): 181 FPS at 150 enemies, 133 at 400, 70 at 800, 32 at 1500 (tests/reports/perf_2026-12-18.md).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 5 - batch H: scenery that follows the player",
+  "date": "",
+  "html": "<ul>\n<li>Streaming ArenaDresser: scenery is generated in 50 m cells (deterministic seed per cell) within a 150 m radius around the player, and regenerated when the player moves 50 m away. The whole 2 km arena is decorated, with the same density everywhere; the starting area is always clear. Settings: bStreaming, StreamRadius, RecenterDistance, CellSize.</li>\n<li>Tinted scenery glow (new Custom Primitive Data channel 5 &quot;Glow&quot; in M_Survivor_Master): no more white crystals and plants; glow values readjusted (tools/unreal/rebuild_master.py).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 5 - batch G: visual effects (particles)",
+  "date": "",
+  "html": "<ul>\n<li>New USurvivorVfxSubsystem: CPU particles rendered as instances (one component per color, fixed pool), additive material M_Survivor_Vfx (tools/unreal/build_vfx.py).</li>\n<li>Effects: sparks on every hit (color of the element), burst on an enemy&#39;s death, red sparks when the player is hit, ring + rising particles on level-up, sparks on XP pickup, rings for skills and explosions, rising particles for Frenzy.</li>\n<li>The existing pulses/streaks (ASurvivorFxActor) now use M_Survivor_Vfx (real color and intensity).</li>\n<li>The Niagara systems provided in Data Assets keep priority (weapons, skills).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 5 - batch F: \"thin lines\" HUD",
+  "date": "",
+  "html": "<ul>\n<li>HUD in thin lines: XP (3 px) and health (5 px) on a translucent white track, no panel behind level, health or timer.</li>\n<li>Level, XP bar and counter in blue (top left).</li>\n<li>&quot;Neon tube&quot; minimap: no more background disc, glowing cyan rings, enemy dots kept.</li>\n<li>Minimap: a simple blue circle (no halo). The dash key is shown as &quot;SPACE&quot;.</li>\n<li>Scenery: starting area clear (2 m + footprint + height x 3.5 of tall elements); HISM tree built synchronously (fixes instances displayed in the wrong place); glows reduced (tundra, alien forest).</li>\n<li>Skill icons: neon vector glyphs generated by the code (Shockwave, Frenzy, Shield, Dash), tinted to the skill&#39;s color; they replace the letters.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 5, batch E: settings screen",
+  "date": "",
+  "html": "<ul>\n<li>New <strong>SETTINGS</strong> button in the main menu, with 3 tabs:</li>\n<li><strong>Graphics</strong> (UGameUserSettings): resolution, display mode, VSync, frame rate limit, overall quality, shadows, anti-aliasing, effects, view distance.</li>\n<li><strong>Gameplay</strong>: volumes (master, effects, music), camera distance, screen shake, damage numbers (display and size), minimap.</li>\n<li><strong>Controls</strong>: rebindable keys (2 per action) for movement, dash, sprint, skills, jump; the keys shown in the HUD follow. Arrow keys and controller stay active.</li>\n<li><strong>Pause menu</strong> (Esc or Start during a run): Resume, Settings, Main menu. Esc resumes or goes back from the submenu.</li>\n<li>Camera: default distance 3600 (+50%), enemy spawn moved 50% further away.</li>\n<li>Virtual shadow maps disabled (GPU crash), scenery of the 4 arenas concentrated over 120 m.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 5, batch D: scenery of the 4 arenas",
+  "date": "",
+  "html": "<ul>\n<li>Scenery by biome (<code>BIOME_PROPS</code> in <code>tools/unreal/build_catalog.py</code>): Station (machines, hangars, barrels), Desert (orange rocks and plants, wrecks), Tundra (frosted trees, rocks, glowing ice crystals), Alien Forest (glowing trees, plants and crystals).</li>\n<li>Scale derived from the real size of the meshes (Quaternius and Kenney mixed without manual tuning); tint and glow per set.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Phase 5, batch C: combat HUD and 4 arenas",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>HUD rebuilt</strong>: level + thin XP bar + &quot;XP x / y&quot; (top left), timer + skull and kills (top center), <strong>round minimap</strong> with enemies as red dots (top right), heart + HP and red bar (bottom left), skills as <strong>squares</strong> with cooldown veil, key and time remaining, plus a Dash slot (bottom center).</li>\n<li>Larger damage numbers (x1.6).</li>\n<li><strong>4 arenas</strong> (biomes): Orbital Station, Red Desert, Frozen Tundra, Alien Forest. Each has its procedural ground, sun, sky, fog and color grading. Chosen in the menu (&lt; Area &gt;), saved, the arena changes live behind the menu.</li>\n<li>Biome scenery will come in the next batch (the biomes have no props yet).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 5, batch B (part 2): real characters and enemies (2026-12-18)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>The 4 characters are animated astronauts</strong> (idle, run, death): Recruit (bee), Scout (frog), Artificer (red panda), Technomancer (flamingo).</li>\n<li><strong>4 types of animated enemies</strong> (small, very small, flying, large), red-orange tints to stay readable; waves mix them more and more as the run goes on.</li>\n<li>Enemies light up white on impact and take the color of the elemental effect.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>Higher camera</strong> (24 m instead of 18 m): you see more around you.</li>\n<li>Finer and more discreet ground grid.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 5, batch B (part 1): arena and home screen with real models (2026-12-18)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>New arena</strong>: dark ground with a bluish glowing grid, cold sun with long shadows, distant fog, light bloom and vignetting. Replaces the demonstration map.</li>\n<li>The edges of the arena (2 km x 2 km) are closed by invisible walls.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 5, batch A: sounds and combat feel (2026-12-18)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Sounds</strong> for all actions (synthesized, retro sci-fi style):</li>\n<li>a different shot sound per element (kinetic, laser, plasma, electric, ice, fire, gravity), deeper for evolved weapons;</li>\n<li>impacts, enemy deaths, explosions, dash, player wound;</li>\n<li>XP pickup whose note rises during a series of pickups;</li>\n<li>skills, level-up, synergy, evolution, victory, defeat;</li>\n<li>button hover and click, Forge purchase (or refusal if not enough Fragments).</li>\n<li>Floating <strong>damage numbers</strong>, in the element&#39;s color; hits in quick succession on the same enemy add up (auras, burn); the killing blow is shown in white, larger.</li>\n<li><strong>Camera shake</strong> when you are hit or cast Shockwave.</li>\n<li><strong>Red flash</strong> of the screen when you lose HP.</li>\n<li><strong>Shape animations</strong>: the character leans while running, bounces while walking, stretches during the dash; enemies appear by growing, hop as they advance, squash when hit and leave a burst of color when dying.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 4: permanent progression (2026-12-18)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Main menu</strong> at launch: PLAY, FORGE, QUIT, with your Fragments and statistics (runs, wins, best time). Esc / B to go back.</li>\n<li><strong>Fragments ◆</strong>, the permanent currency, earned at the end of every run: 1 per 5 enemies killed, 2 per 30 s survived, 2 per level gained, +100 for a victory. The end screen shows the gain, the total, &quot;First victory!&quot; and &quot;New survival record!&quot;.</li>\n<li><strong>4 characters</strong> (chosen before each run):</li>\n<li><strong>Recruit</strong> (available): Blaster, no bonus or penalty;</li>\n<li><strong>Scout</strong> (150 ◆): Laser Lance, +15% speed, +15% range, -20 max HP;</li>\n<li><strong>Artificer</strong> (250 ◆): Plasma Cannon, +15% area, +10% damage, -10% speed;</li>\n<li><strong>Technomancer</strong> (400 ◆): Electric Arc, +25% cooldown speed, +25% effect duration.</li>\n<li><strong>The Forge</strong>: 6 permanent upgrades applied to every run, price rising per rank: Reinforced Hull (+10 HP, 5 ranks), Servomotors (+4% speed, 5), Forged Rounds (+5% damage, 5), Mechanisms (+5% fire rate, 5), Magnetic Field (+10% pickup radius, 3), Capacitors (+8% cooldown speed, 3).</li>\n<li><strong>Menu</strong> button on the end-of-run screen.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>The character takes the color of the chosen character.</li>\n<li>&quot;Play again&quot; starts a new run with the same character.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 3, batch B: skills, synergies and evolutions (2026-12-18)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>3 active skills</strong> with cooldown shown at the bottom of the screen:</li>\n<li><strong>Shockwave</strong> (E, right click, RB): 30 damage around you and immobilizes for 1 s (8 s);</li>\n<li><strong>Firing Frenzy</strong> (R, LB): +75% fire rate for all weapons for 5 s (20 s);</li>\n<li><strong>Shield</strong> (F, Y): invulnerable for 2.5 s (18 s).</li>\n<li><strong>5 synergies</strong>, announced on screen and listed under the weapons:</li>\n<li><strong>Overload</strong> (Laser Lance + Electric Arc): the laser pierces +1 and can immobilize, the arc bounces +2 times;</li>\n<li><strong>Unstable Fusion</strong> (Plasma Cannon + Amplifier): explosions +40% area, +25% damage;</li>\n<li><strong>Frozen Shards</strong> (Cryo Nova + Multishot): +4 shards that pierce +1 enemy;</li>\n<li><strong>Gravity Well</strong> (Gravity Grenade + Thermal Ring): implosions +30% area, the ring crushes enemies (+20% damage taken);</li>\n<li><strong>Wildfire</strong> (Thermal Ring + Catalyst): an enemy that dies while burning ignites its neighbors.</li>\n<li><strong>7 weapon evolutions</strong>: a level 5 weapon + the indicated upgrade gives a golden &quot;EVOLUTION&quot; card, always offered first: Rotary Cannon (Blaster + Fire rate), Prismatic Beam (Laser Lance + Piercing), Artificial Sun (Plasma Cannon + Amplifier), Ion Storm (Electric Arc + Catalyst), Absolute Zero (Cryo Nova + Multishot), Solar Corona (Thermal Ring + Armor), Singularity (Gravity Grenade + Scope).</li>\n<li><strong>Cooling upgrade</strong>: skills recharge 15% faster (4 stacks).</li>\n<li>The character changes color during Shield and Frenzy.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 3, batch A: arsenal and elements (2026-12-18)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>6 new weapons</strong>, offered as cards on level-up:</li>\n<li><strong>Laser Lance</strong>: fast long-range shot that goes through 4 enemies;</li>\n<li><strong>Plasma Cannon</strong>: slow orb that explodes on impact;</li>\n<li><strong>Electric Arc</strong>: lightning that bounces between 3 enemies and can immobilize them;</li>\n<li><strong>Cryo Nova</strong>: a volley of shards in all directions, slows by 40%;</li>\n<li><strong>Thermal Ring</strong>: burns enemies around you and ignites them;</li>\n<li><strong>Gravity Grenade</strong>: wide implosion, crushed enemies take +30% damage.</li>\n<li><strong>Weapon levels</strong> (max 5): taking a weapon&#39;s card again strengthens it (damage, fire rate, projectiles, bounces or area depending on the weapon). The Blaster can level up too.</li>\n<li><strong>Elemental effects</strong> visible on enemies (tinted with the element&#39;s color): burn (orange), freeze (icy white), electrocution (blue), crush (purple).</li>\n<li><strong>2 upgrades</strong>: Amplifier (+15% area) and Catalyst (+25% effect duration).</li>\n<li><strong>HUD</strong>: list of equipped weapons and their level, at the bottom left.</li>\n<li>Weapon cards: &quot;WEAPON · element&quot; and &quot;NEW WEAPON&quot; labels.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>Up to <strong>6 weapons</strong> at once; a weapon card no longer appears when the weapon is at max level or all slots are taken.</li>\n<li>The Blaster gains +1 projectile at level 5.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 2, batch B: interface and upgrades (2026-12-17)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Combat HUD</strong>: health bar, XP bar and level, timer, wave, enemies killed.</li>\n<li><strong>Upgrade choice</strong> at every level: the game pauses and offers 3 cards (mouse, keys 1/2/3 or controller).</li>\n<li><strong>8 upgrades</strong>: Armor (+20 max HP), Thrusters (+10% speed), Magnet (+30% pickup radius), Overcharge (+20% damage), Fire rate (+15% fire rate), Multishot (+1 projectile), Piercing (+1 enemy gone through), Scope (+15% range). Each has a maximum number of stacks; color code red = survival, cyan = utility, gold = firepower.</li>\n<li><strong>End screen</strong> (victory / defeat) with time survived, enemies killed, level reached, and <strong>Play again</strong> / <strong>Quit</strong> buttons.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>The run no longer restarts automatically: the end screen offers to play again.</li>\n<li>The debug messages at the top of the screen are replaced by the HUD (can be re-enabled).</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 2, batch A: Survivors loop (2026-12-17)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Enemy waves</strong>: enemies appear off screen, in ever greater numbers and tougher (5 waves over 10 minutes).</li>\n<li><strong>Experience orbs</strong>: each defeated enemy drops a green orb, drawn to the player within a 3 m radius.</li>\n<li><strong>Levels</strong>: XP makes you level up (5 XP for level 2, then +8 per level).</li>\n<li><strong>Victory</strong> by surviving 10 minutes; <strong>defeat</strong> on death. The run then restarts.</li>\n<li>Temporary display at the top of the screen: timer, wave, enemies, kills, level, HP.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li>Enemies that are too far away come back near the player instead of staying aside.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "– Phase 1: playable prototype (2026-12-17)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li>The character moves freely in <strong>3D isometric view</strong> (AZERTY, QWERTY keyboard or controller).</li>\n<li><strong>Sprint</strong> (Shift / left stick click).</li>\n<li><strong>Dodge (dash)</strong> with a brief invulnerability and 1 s cooldown (Space / B button).</li>\n<li><strong>&quot;Blaster&quot; automatic weapon</strong>: fires at the nearest enemy.</li>\n<li><strong>First enemies</strong>: they chase the player, slide along obstacles and hurt on contact.</li>\n<li>White flash on a hit enemy; temporary display of the player&#39;s HP.</li>\n<li>Player death: the run restarts after 2 s.</li>\n</ul>\n"
+ }
+]
