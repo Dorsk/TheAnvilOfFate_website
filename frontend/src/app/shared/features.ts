@@ -23,11 +23,10 @@ import { SHOTS } from './shots';
     }`,
   styles: `
     :host { display: grid; gap: 40px; }
-    /* Texte à gauche et vidéo à droite, puis l'inverse à chaque ligne. */
-    .feature { display: grid; grid-template-columns: 1fr 1.7fr; gap: 28px; align-items: center; }
-    .feature video { order: 2; }
-    .feature:nth-child(even) { grid-template-columns: 1.7fr 1fr; }
-    .feature:nth-child(even) video { order: 0; }
+    /* Vidéo à gauche et texte à droite, puis l'inverse à chaque ligne. */
+    .feature { display: grid; grid-template-columns: 1.7fr 1fr; gap: 28px; align-items: center; }
+    .feature:nth-child(even) { grid-template-columns: 1fr 1.7fr; }
+    .feature:nth-child(even) video { order: 2; }
     .feature > div { text-shadow: 0 0 6px var(--void), 0 1px 14px var(--void); }
     .btn { text-shadow: none; }
     video { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background: var(--hull); }
@@ -37,7 +36,7 @@ import { SHOTS } from './shots';
     .download small { display: block; font-size: 13px; font-weight: 400; opacity: .85; }
     @media (max-width: 800px) {
       .feature, .feature:nth-child(even) { grid-template-columns: 1fr; gap: 12px; }
-      .feature video { order: 0; }
+      .feature:nth-child(even) video { order: 0; }
     }
   `,
 })
