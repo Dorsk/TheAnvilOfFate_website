@@ -11,7 +11,7 @@
             <a [routerLink]="['/', i18n.lang(), link.path]" routerLinkActive="active">{{ link.key | t }} <span aria-hidden="true">▾</span></a>
             <div class="sub">
               @for (child of link.children; track child.path) {
-                <a [routerLink]="['/', i18n.lang(), child.path]" routerLinkActive="active"
+                <a [routerLink]="'/' + i18n.lang() + '/' + child.path" routerLinkActive="active"
                    [routerLinkActiveOptions]="{ exact: true }">{{ child.key | t }}</a>
               }
             </div>
