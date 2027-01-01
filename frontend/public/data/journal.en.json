@@ -1,6 +1,12 @@
 [
  {
   "version": "Unreleased",
+  "title": "Challenges across the maps (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>River Plain</strong>: the church bell (hold the square for 20 s, one level), the millstone (40 enemies slain beside it, double XP) and three cursed scarecrows (one elite monster each).</li>\n<li><strong>Hills</strong>: three watch fires to light in under 90 s, the ancient tree to defend (healing and a card), the sanctuary (20 s without being hit, double damage).</li>\n<li><strong>Dwarven Mine</strong>: three ingots to carry to the Great Anvil (a card), and the dwarf king&#39;s guarded treasure (30 Gold, one level).</li>\n<li><strong>Aztec City</strong>: at the skull altar, 30% of your health for a card.</li>\n<li><strong>Desert</strong>: a lost caravan to defend (20 Gold, one boon).</li>\n<li><strong>Dwarven Mine</strong>: a cart to escort along the rails (20 Gold, one level).</li>\n<li><strong>Aztec City</strong>: the ball court, where you push the ball under the ring within 45 s (one level, one boon), and three solar mirrors to align (20 Gold, one level).</li>\n<li>A turquoise diamond marks them on the minimap. A failed challenge can be retried after 30 s.</li>\n</ul>\n<h3>Technical</h3>\n<ul>\n<li>D-190. <code>Pickups/MapQuest</code>, &quot;Quetes&quot; settings, nine languages.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
   "title": "Challenge stones (01/01/2027)",
   "date": "",
   "html": "<h3>Added</h3>\n<ul>\n<li><strong>Challenge stones</strong>: three per run on each map, in little-visited places. Hold E or X in front of one to wake the boss of another territory, at random and never the same one twice.</li>\n<li>A small yellow star shows them on the minimap. They awaken at 2 minutes and go out when the final boss arrives. Only one awakened boss at a time.</li>\n<li>Reward: a level and a half of XP and a random bonus on the ground.</li>\n<li><strong>New bonus: XP doubled</strong> for 20 seconds, for the XP you pick up.</li>\n<li><strong>New bonus: Heal</strong>, 25 HP. It stays on the ground as long as your health is full.</li>\n</ul>\n"

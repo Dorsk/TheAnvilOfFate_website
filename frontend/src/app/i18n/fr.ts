@@ -109,7 +109,7 @@ export const FR = {
   'forge.title': 'La Forge',
   'forge.lede': 'Un arbre d’améliorations permanentes, acheté avec l’Or gagné en partie.',
   'territories.title': 'Les territoires',
-  'territories.lede': "Chaque planète compte sept territoires. Commencez par celui que vous voulez : chaque territoire conquis le reste, même si vous mourez ensuite.",
+  'territories.lede': "Chaque planète compte sept territoires. Commencez par celui que vous voulez : chaque territoire conquis le reste, même si vous mourez ensuite. Sur chaque carte, réveillez le boss d’une autre contrée aux pierres de défi, et relevez les défis des lieux pour gagner niveaux, bonus et Or.",
   'territories.desert.name': 'Désert rouge',
   'territories.desert.text': 'Cinq villages au crépuscule, au pied de falaises rouges, reliés par de larges pistes : yourtes, maisons de terre, maisons-ruches, grand marché et tentes noires. Une cascade alimente l’oasis, dont l’eau soigne. Les cristaux explosent sur la horde et des coffres attendent jusque dans les villages.',
   'territories.hills.name': 'Collines',

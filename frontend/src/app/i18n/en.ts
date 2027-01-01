@@ -111,7 +111,7 @@ export const EN: Record<TKey, string> = {
   'forge.title': 'The Forge',
   'forge.lede': 'A tree of permanent upgrades, bought with the Gold earned in runs.',
   'territories.title': 'The territories',
-  'territories.lede': "Each planet holds seven territories. Start with whichever you like: a conquered territory stays yours, even if you die later.",
+  'territories.lede': "Each planet holds seven territories. Start with whichever you like: a conquered territory stays yours, even if you die later. On every map, wake another land’s boss at the challenge stones, and take on local challenges to earn levels, boons and Gold.",
   'territories.desert.name': 'Red Desert',
   'territories.desert.text': 'Five villages at dusk, at the foot of red cliffs, linked by wide trails: yurts, earthen houses, beehive homes, a great market and black tents. A waterfall feeds the oasis, whose water heals. Crystals explode on the horde, and chests wait even inside the villages.',
   'territories.hills.name': 'Hills',

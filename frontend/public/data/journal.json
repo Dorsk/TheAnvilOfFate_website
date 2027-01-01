@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Des défis sur les cartes (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Plaine</strong> : la cloche de l&#39;église (tenir le parvis 20 s, un niveau), la meule du moulin (40 ennemis abattus à côté, XP doublée) et trois épouvantails maudits (un monstre d&#39;élite chacun).</li>\n<li><strong>Collines</strong> : trois feux de guet à allumer en moins de 90 s, l&#39;arbre ancêtre à défendre (soin et une carte), le sanctuaire (20 s sans être touché, dégâts doublés).</li>\n<li><strong>Mine des Nains</strong> : trois lingots à porter à la Grande Enclume (une carte), et le trésor du roi nain, gardé (30 d&#39;Or, un niveau).</li>\n<li><strong>Cité aztèque</strong> : à l&#39;autel des crânes, 30 % de la vie contre une carte.</li>\n<li><strong>Désert</strong> : une caravane perdue à défendre (20 d&#39;Or, un bonus).</li>\n<li><strong>Mine des Nains</strong> : un wagonnet à escorter sur les rails (20 d&#39;Or, un niveau).</li>\n<li><strong>Cité aztèque</strong> : le jeu de balle, à pousser sous l&#39;anneau en 45 s (un niveau, un bonus), et trois miroirs solaires à orienter (20 d&#39;Or, un niveau).</li>\n<li>Un losange turquoise les montre sur la minicarte. Un défi manqué se relance après 30 s.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Les pierres de défi (01/01/2027)",
   "date": "",
   "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Pierres de défi</strong> : trois par partie sur chaque carte, dans des lieux peu visités. Maintenez E ou X devant l&#39;une d&#39;elles pour réveiller le boss d&#39;un autre territoire, au hasard et jamais deux fois le même.</li>\n<li>Une petite étoile jaune les montre sur la minicarte. Elles s&#39;éveillent à 2 minutes et s&#39;éteignent à l&#39;arrivée du boss final. Un seul boss réveillé à la fois.</li>\n<li>Récompense : un niveau et demi d&#39;XP et un bonus au sol tiré au hasard.</li>\n<li><strong>Nouveau bonus : XP doublée</strong> pendant 20 secondes, pour l&#39;XP ramassée.</li>\n<li><strong>Nouveau bonus : Soin</strong>, 25 PV. Il reste au sol tant que votre vie est pleine.</li>\n</ul>\n"

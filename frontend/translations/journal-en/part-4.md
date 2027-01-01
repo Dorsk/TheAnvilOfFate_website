@@ -273,3 +273,17 @@
 - **First enemies**: they chase the player, slide along obstacles and hurt on contact.
 - White flash on a hit enemy; temporary display of the player's HP.
 - Player death: the run restarts after 2 s.
+
+## Des défis sur les cartes (01/01/2027)
+# Challenges across the maps (01/01/2027)
+### Added
+- **River Plain**: the church bell (hold the square for 20 s, one level), the millstone (40 enemies slain beside it, double XP) and three cursed scarecrows (one elite monster each).
+- **Hills**: three watch fires to light in under 90 s, the ancient tree to defend (healing and a card), the sanctuary (20 s without being hit, double damage).
+- **Dwarven Mine**: three ingots to carry to the Great Anvil (a card), and the dwarf king's guarded treasure (30 Gold, one level).
+- **Aztec City**: at the skull altar, 30% of your health for a card.
+- **Desert**: a lost caravan to defend (20 Gold, one boon).
+- **Dwarven Mine**: a cart to escort along the rails (20 Gold, one level).
+- **Aztec City**: the ball court, where you push the ball under the ring within 45 s (one level, one boon), and three solar mirrors to align (20 Gold, one level).
+- A turquoise diamond marks them on the minimap. A failed challenge can be retried after 30 s.
+### Technical
+- D-190. `Pickups/MapQuest`, "Quetes" settings, nine languages.
