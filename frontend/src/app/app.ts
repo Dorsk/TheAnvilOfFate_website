@@ -19,7 +19,7 @@ export class App {
   protected readonly data = inject(GameDataService);
   private readonly router = inject(Router);
   protected readonly menuOpen = signal(false);
-  protected readonly year = new Date().getFullYear();
+  protected readonly year = 2026;
 
   protected readonly links: NavLink[] = [
     { path: 'game', key: 'nav.game' },
