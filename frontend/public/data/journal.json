@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Nouveaux aperçus du Désert et de la Plaine (01/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>Écran de conquête : le <strong>Désert rouge</strong> montre son oasis, sa cascade et son village au soleil couchant ; la <strong>Plaine aux rivières</strong>, son village et son nouveau moulin vus depuis les blés.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Les tirs ricochent, ils ne traversent plus (01/01/2027)",
   "date": "",
   "html": "<h3>Modifié</h3>\n<ul>\n<li>Un tir qui touche un ennemi ricoche vers un autre au lieu de le traverser. Lance laser : 2 ricochets. Rayon prismatique : 4. Nova cryogénique et Zéro absolu : 1.</li>\n<li>La Flèche perforante de l&#39;Archer devient la <strong>Flèche ricochante</strong> : 1 ricochet, puis un de plus tous les trois niveaux.</li>\n<li><strong>Rebonds</strong> coûte 200 Or au lieu de 350 et fait évoluer la Lance laser et la Flèche ricochante.</li>\n<li>Dans la Forge, « Pointes perforantes » devient <strong>Pointe ricochante</strong> : +1 ricochet par rang. Les rangs achetés sont gardés.</li>\n<li>Chaque ricochet garde 85 % des dégâts du précédent. L&#39;Amplificateur augmente leur portée.</li>\n</ul>\n<h3>Corrigé</h3>\n<ul>\n<li>Un ricochet repart de l&#39;ennemi touché, et non un peu plus loin.</li>\n<li>Dans la horde, les ricochets ne s&#39;épuisent plus sur place : ils visent un ennemi un peu plus loin et le suivent s&#39;il marche.</li>\n<li>Les tirs d&#39;une même salve se répartissent entre plusieurs cibles.</li>\n</ul>\n<h3>Retiré</h3>\n<ul>\n<li>La carte <strong>Perforation</strong>. Si vous l&#39;aviez achetée, vous recevez Rebonds ; si vous aviez les deux, 200 Or vous sont rendus.</li>\n</ul>\n"
