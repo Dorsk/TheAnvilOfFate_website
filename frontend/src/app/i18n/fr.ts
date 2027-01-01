@@ -76,7 +76,7 @@ export const FR = {
   'home.title': 'Anvil of Fate',
   'home.lede': "Nous sommes les Conquérants. Affrontez les hordes, forgez vos améliorations et partez à la conquête de la galaxie, planète par planète.",
   'home.download': "Télécharger la bêta 0.5.0",
-  'home.downloadDate': "27/12/2026",
+  'home.downloadDate': "01/01/2027",
   'home.pillars': 'Les trois piliers',
   'home.p1.title': 'Survivre',
   'home.p1.text': 'Dix minutes par partie, des vagues qui durcissent, des armes et des compétences à combiner.',

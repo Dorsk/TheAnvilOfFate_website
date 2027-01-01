@@ -56,7 +56,7 @@ export class HomePage {
   protected readonly scrolled = signal(0);
 
   /** Zip de la bêta, hébergé sur Google Drive (à remplacer à chaque nouvelle version). */
-  protected readonly downloadUrl = 'https://drive.google.com/uc?export=download&id=1lyp7bgTK220jaQFA_D7SeboQTaKT3Rc6';
+  protected readonly downloadUrl = 'https://drive.google.com/uc?export=download&id=1ATrHQ60elLkhO0ftcoEVZT4ESA8kNWrg';
   protected readonly pillars: { title: TKey; text: TKey }[] = [
     { title: 'home.p3.title', text: 'home.p3.text' },
     { title: 'home.p2.title', text: 'home.p2.text' },
