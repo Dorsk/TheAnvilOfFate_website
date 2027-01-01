@@ -25,13 +25,13 @@ import { SHOTS, STILLS } from '../../shared/shots';
       </figure>
       @for (shot of shots; track shot.id) {
         <figure>
-          <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.jpg'"
-            width="1280" height="720" [attr.aria-label]="shot.title | t"></video>
+          <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.webp'"
+            width="960" height="540" [attr.aria-label]="shot.title | t"></video>
           <figcaption>
             <span>{{ shot.title | t }}</span>
             <span class="links">
               <a [href]="'images/screens/' + shot.id + '.jpg'" [download]="'anvil-of-fate-' + shot.id + '.jpg'">{{ 'media.image' | t }}</a>
-              <a [href]="'images/screens/' + shot.id + '.mp4'" [download]="'anvil-of-fate-' + shot.id + '.mp4'">{{ 'media.video' | t }}</a>
+              <a [href]="'images/screens/' + shot.id + '-1080p.mp4'" [download]="'anvil-of-fate-' + shot.id + '-1080p.mp4'">{{ 'media.video' | t }}</a>
             </span>
           </figcaption>
         </figure>

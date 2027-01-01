@@ -1,6 +1,7 @@
 import { TKey } from '../i18n/fr';
 
-/** Une séquence du jeu : `images/screens/<id>.mp4` (boucle) et `<id>.jpg` (affiche, téléchargeable). */
+/** Une séquence du jeu, dans `images/screens/` : `<id>.mp4` et `<id>.webp` légers pour les pages ;
+ *  `<id>-1080p.mp4` et `<id>.jpg` à télécharger depuis Médias (jeu : `tools/trailer/site_videos.py`). */
 export interface Shot { id: string; title: TKey; text?: TKey }
 
 /** Une image fixe, montrée seulement dans la galerie : `images/screens/<id>.jpg`. */

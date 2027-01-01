@@ -10,8 +10,8 @@ import { SHOTS } from './shots';
   template: `
     @for (shot of shots; track shot.id) {
       <article class="feature">
-        <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.jpg'"
-          width="1280" height="720" [attr.aria-label]="shot.title | t"></video>
+        <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.webp'"
+          width="960" height="540" [attr.aria-label]="shot.title | t"></video>
         <div>
           <h3 [class.alone]="!shot.text">{{ shot.title | t }}</h3>
           @if (shot.text) { <p>{{ shot.text | t }}</p> }
