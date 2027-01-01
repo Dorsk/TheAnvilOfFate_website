@@ -148,7 +148,7 @@ export const FR = {
   'shot.horde.text': 'Quatre armes automatiques, des projectiles en plus et des ricochets : tenez bon au milieu de la marée.',
   'shot.fire.title': 'Faites évoluer vos armes',
   'shot.drones.title': 'Vos drones ramassent l\'XP',
-  'shot.forge.title': 'Faites grandir l\'arbre de la Forge',
+  'shot.forge.title': 'Forger votre destinée',
   'shot.spin.title': 'L\'épée ne s\'arrête jamais',
   'shot.spin.text': "La Guerrière tourbillonne au contact, au milieu des falaises des Collines.",
   'shot.view.title': 'TPS ou isométrique',

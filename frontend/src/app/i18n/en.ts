@@ -150,7 +150,7 @@ export const EN: Record<TKey, string> = {
   'shot.horde.text': 'Four automatic weapons, extra projectiles and ricochets: hold your ground in the middle of the tide.',
   'shot.fire.title': 'Evolve your weapons',
   'shot.drones.title': 'Your drones gather the XP',
-  'shot.forge.title': 'Grow the tree of the Forge',
+  'shot.forge.title': 'Forge your destiny',
   'shot.spin.title': 'The blade never stops',
   'shot.spin.text': "The Warrior spins in close combat among the cliffs of the Hills.",
   'shot.view.title': 'Third-person or isometric',
