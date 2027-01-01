@@ -13,7 +13,7 @@ import { SHOTS } from './shots';
         <video [aofLazyVideo]="'images/screens/' + shot.id + '.mp4'" [poster]="'images/screens/' + shot.id + '.jpg'"
           width="1280" height="720" [attr.aria-label]="shot.title | t"></video>
         <div>
-          <h3>{{ shot.title | t }}</h3>
+          <h3 [class.alone]="!shot.text">{{ shot.title | t }}</h3>
           @if (shot.text) { <p>{{ shot.text | t }}</p> }
           @if ($first && downloadUrl()) {
             <a class="btn primary download" [href]="downloadUrl()" target="_blank" rel="noopener">{{ 'home.download' | t }}<small>{{ 'home.downloadDate' | t }}</small></a>
@@ -31,6 +31,8 @@ import { SHOTS } from './shots';
     .btn { text-shadow: none; }
     video { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); border-radius: 12px; background: var(--hull); }
     h3 { margin: 0 0 8px; font: 600 24px var(--f-display); }
+    /* Un titre sans phrase tient seul face à la vidéo. */
+    h3.alone { margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.15; text-wrap: balance; }
     p { margin: 0; color: var(--ink-dim); font-size: 18px; }
     .download { margin-top: 22px; font-size: 18px; padding: 14px 28px; text-align: center; }
     .download small { display: block; font-size: 13px; font-weight: 400; opacity: .85; }
