@@ -93,8 +93,6 @@ export const EN: Record<TKey, string> = {
   'characters.weapon': 'Weapon',
   'characters.stats': 'Specifics',
   'characters.trait': 'Passive',
-  'characters.colors': 'Colours',
-  'characters.colorsText': 'Colours are bought one by one with Gold. They only change parts of the outfit (cloth, armour or details): face, metal and leather stay untouched. Some conquerors have their own shade.',
   'characters.cost': 'Price',
   'characters.doubling': 'The price rises with each purchase: 100, 150, 250, 3,000, 4,500, then 5,500 Gold',
   'weapons.title': 'The weapons',

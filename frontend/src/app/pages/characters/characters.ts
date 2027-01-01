@@ -5,7 +5,7 @@ import { GameDataService } from '../../data/game-data';
 @Component({
   selector: 'aof-characters',
   imports: [TPipe],
-  styles: [`.card{border-top:3px solid var(--accent)}.portrait{display:block;width:100%;height:340px;object-fit:contain;background:radial-gradient(ellipse at 50% 85%,color-mix(in srgb,var(--accent) 28%,transparent),transparent 65%)}.colors{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0}.colors li{display:flex;align-items:center;gap:8px}.swatch{width:22px;height:22px;border-radius:50%;border:1px solid var(--ink-faint)}dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}dt{color:var(--ink-faint)}dd{margin:0}`],
+  styles: [`.card{border-top:3px solid var(--accent)}.portrait{display:block;width:100%;height:340px;object-fit:contain;background:radial-gradient(ellipse at 50% 85%,color-mix(in srgb,var(--accent) 28%,transparent),transparent 65%)}dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}dt{color:var(--ink-faint)}dd{margin:0}`],
   template: `
     <header class="wrap page-head">
       <p class="eyebrow">Anvil of Fate</p>
@@ -31,25 +31,9 @@ import { GameDataService } from '../../data/game-data';
         </div>
       } @else if (data.failed()) { <p class="muted">{{ 'common.error' | t }}</p> }
       @else { <p class="muted">{{ 'common.loading' | t }}</p> }
-      <h2>{{ 'characters.colors' | t }}</h2>
-      <p>{{ 'characters.colorsText' | t }}</p>
-      <ul class="colors">
-        @for (s of skins; track s.name) {
-          <li><span class="swatch" [style.background]="s.color"></span>{{ s.name }} · {{ s.cost ? s.cost + ' ' + ('common.fragments' | t) : ('common.free' | t) }}</li>
-        }
-      </ul>
     </div>`,
 })
 export class CharactersPage {
   protected readonly i18n = inject(I18n);
   protected readonly data = inject(GameDataService);
-  // Palette commune des variantes de couleur (ProgressionSubsystem.cpp du jeu).
-  protected readonly skins = [
-    { name: 'Origine', color: 'linear-gradient(135deg,#8a8f99,#e8e8e8)', cost: 0 },
-    { name: 'Écarlate', color: '#b32c27', cost: 60 },
-    { name: 'Arctique', color: '#c4dded', cost: 60 },
-    { name: 'Jade', color: '#217c61', cost: 90 },
-    { name: 'Ombre', color: '#30303f', cost: 120 },
-    { name: 'Or forgé', color: '#c49535', cost: 250 },
-  ];
 }

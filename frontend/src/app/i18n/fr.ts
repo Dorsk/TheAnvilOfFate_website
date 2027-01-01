@@ -93,8 +93,6 @@ export const FR = {
   'characters.trait': 'Passif',
   'characters.cost': 'Prix',
   'characters.doubling': 'Le prix monte à chaque achat : 100, 150, 250, 3 000, 4 500, puis 5 500 Or',
-  'characters.colors': 'Les couleurs',
-  'characters.colorsText': 'Les couleurs s’achètent une par une, avec l’Or. Elles ne changent que des pièces de la tenue (tissus, armure ou détails) : visage, métal et cuir restent intacts. Quelques conquérants ont leur propre nuance.',
   'weapons.title': 'Les armes',
   'weapons.lede': 'Chaque arme peut évoluer. Montez-la au niveau 8, prenez son support lors d’une montée de niveau, puis choisissez la carte d’évolution.',
   'weapons.note': 'Débloquer un conquérant donne son arme, pas son support. Ces évolutions et ces prix arriveront avec une prochaine version : la bêta 0.5.0 ne les contient pas encore.',
