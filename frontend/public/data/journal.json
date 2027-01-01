@@ -1,6 +1,12 @@
 [
  {
   "version": "Non publié",
+  "title": "Forge : le pied de l'arbre (01/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li>L&#39;arbre de la Forge part d&#39;un seul point, l&#39;<strong>Étincelle de la Forge</strong>, dans l&#39;Enclume, puis monte vers les branches.</li>\n<li><strong>Faveur de la Forge</strong> rejoint la branche Destin : 4 rangs, +8 % de Chance par rang.</li>\n</ul>\n<h3>Retiré</h3>\n<ul>\n<li><strong>Lame éternelle</strong>, <strong>Rempart éternel</strong> et <strong>Patience</strong>. L&#39;Or dépensé dans ces améliorations, et dans l&#39;ancienne Faveur de la Forge, vous est rendu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "La Verrière céleste : les ailes (01/01/2027)",
   "date": "",
   "html": "<h3>Modifié</h3>\n<ul>\n<li><strong>Entrée en partie, la Verrière céleste</strong> : le conquérant descend enveloppé dans de grandes ailes blanches. Elles se déploient juste avant qu&#39;il touche le sol, puis s&#39;effacent en laissant tomber quelques plumes. La scène est filmée de face dans les deux vues.</li>\n</ul>\n"

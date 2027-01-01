@@ -24,12 +24,8 @@ const LIMBS: Record<string, { label: Point; wood: Point[] }> = {
   Elemental: { label: [1490, 124], wood: [FORK, [1030, 478], [1110, 463]] },
   Drone: { label: [1768, 322], wood: [FORK, [1050, 495], [1145, 508]] },
 };
-/** Tronc et racines : du foyer à la fourche, puis vers les trois améliorations du bas. */
-const TRUNK: Point[][] = [
-  [[966, 770], [984, 690], [962, 612], [950, 562], FORK],
-  [[966, 770], [850, 806], [722, 765]],
-  [[966, 770], [1090, 822], [1225, 812], [1350, 868], [1482, 902]],
-];
+/** Tronc : du foyer à la fourche. */
+const TRUNK: Point[] = [[966, 770], [984, 690], [962, 612], [950, 562], FORK];
 
 /** Courbe passant par tous les points (Catmull-Rom converti en Bézier). */
 function smooth(p: Point[]): string {
@@ -65,7 +61,7 @@ const ICONS: Record<string, string> = {
   bolt: 'M13 3L6 14h5l-1 7 8-12h-5z',
   reroll: 'M19 12a7 7 0 11-2-5M17 3v4h-4',
   ban: 'M12 4a8 8 0 100 16 8 8 0 100-16M6.5 6.5l11 11',
-  skip: 'M5 6l7 6-7 6zM13 6l7 6-7 6z',
+  luck: 'M12 2.6a3.8 3.8 0 100 7.6 3.8 3.8 0 100-7.6M6.4 8.2a3.8 3.8 0 100 7.6 3.8 3.8 0 100-7.6M17.6 8.2a3.8 3.8 0 100 7.6 3.8 3.8 0 100-7.6M12 10.2v7l3.8 5.2',
   cards: 'M4 7h9v13H4zM9 7V4h11v13h-7',
   magnet: 'M6 4v8a6 6 0 0012 0V4h-4v8a2 2 0 01-4 0V4zM6 8h4M14 8h4',
 };
@@ -73,7 +69,7 @@ const STAT_ICONS: Record<string, string> = {
   MaxHealth: 'shield', Damage: 'bullet', FireRate: 'gear', Bounce: 'dash', ProjectileCount: 'fire', MoveSpeed: 'dash',
   Cooldown: 'gear', Range: 'crosshair', Area: 'shock', EffectDuration: 'bolt', PickupRadius: 'magnet',
   DroneCount: 'magnet', DroneCapacity: 'magnet', DroneSpeed: 'dash',
-  RerollCharges: 'reroll', BanCharges: 'ban', SkipUnlock: 'skip', ExtraChoice: 'cards',
+  RerollCharges: 'reroll', BanCharges: 'ban', Luck: 'luck', ExtraChoice: 'cards',
 };
 
 @Component({
@@ -154,7 +150,7 @@ export class ForgePage {
 
   /** Lumière du foyer jusqu'au bout de chaque branche. */
   protected readonly flows = computed(() => this.nodes().length ? [
-    ...TRUNK.map(path => ({ d: smooth(path), color: BRANCHES['Core'].color })),
+    { d: smooth(TRUNK), color: BRANCHES['Core'].color },
     ...Object.entries(LIMBS).map(([id, limb]) => ({
       d: smooth([...limb.wood, ...this.nodes().filter(n => n.branch === id).sort((a, b) => a.tier - b.tier).map((n): Point => [n.x, n.y])]),
       color: BRANCHES[id].color,
