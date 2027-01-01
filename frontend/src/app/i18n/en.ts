@@ -90,7 +90,6 @@ export const EN: Record<TKey, string> = {
   'game.title': 'The game',
   'game.lede': 'A survival game, in isometric or third-person view: each run is a round, each victory moves the conquest forward.',
   'characters.title': 'The conquerors',
-  'characters.lede': 'Each conqueror has their own weapon, strengths and weaknesses. Colours are bought with Gold.',
   'characters.weapon': 'Weapon',
   'characters.stats': 'Specifics',
   'characters.trait': 'Passive',

@@ -88,7 +88,6 @@ export const FR = {
   'game.title': 'Le jeu',
   'game.lede': "Un jeu de survie, en vue isométrique ou à la troisième personne : chaque partie est une manche, chaque victoire fait avancer la conquête.",
   'characters.title': 'Les conquérants',
-  'characters.lede': 'Chaque conquérant a son arme, ses forces et ses faiblesses. Les couleurs s’achètent avec l’Or.',
   'characters.weapon': 'Arme',
   'characters.stats': 'Particularités',
   'characters.trait': 'Passif',

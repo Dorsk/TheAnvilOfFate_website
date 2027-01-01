@@ -10,7 +10,6 @@ import { GameDataService } from '../../data/game-data';
     <header class="wrap page-head">
       <p class="eyebrow">Anvil of Fate</p>
       <h1 class="page-title">{{ 'characters.title' | t }}</h1>
-      <p class="lede">{{ 'characters.lede' | t }}</p>
     </header>
     @if (i18n.lang() === 'en') { <p class="wrap note">{{ 'common.frenchOnly' | t }}</p> }
     <div class="wrap">
