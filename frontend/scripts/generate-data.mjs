@@ -47,8 +47,8 @@ const journal = parts.map((part, i) => {
     html: marked.parse(forPlayers(rest.join('\n')).trim()),
   };
 })
-  // Un lot purement technique n'a plus de texte : il n'est pas publié.
-  .filter((entry) => entry.html.trim());
+  // Un lot purement technique n'a plus de texte : il n'est pas publié. Les notes de tournage non plus.
+  .filter((entry) => entry.html.trim() && !entry.title.startsWith('Tournage'));
 fs.writeFileSync(path.join(out, 'journal.json'), JSON.stringify(journal, null, 1));
 
 const creditsPath = path.join(docs, 'CREDITS.md');
