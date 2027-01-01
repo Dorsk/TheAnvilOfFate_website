@@ -1,7 +1,7 @@
 import { TKey } from '../i18n/fr';
 
 /** Une séquence du jeu : `images/screens/<id>.mp4` (boucle) et `<id>.jpg` (affiche, téléchargeable). */
-export interface Shot { id: string; title: TKey; text: TKey }
+export interface Shot { id: string; title: TKey; text?: TKey }
 
 /** Une image fixe, montrée seulement dans la galerie : `images/screens/<id>.jpg`. */
 export const STILLS: readonly { id: string; title: TKey }[] = [
@@ -13,14 +13,17 @@ export const STILLS: readonly { id: string; title: TKey }[] = [
   { id: 'portail-azteque', title: 'still.portal.title' },
 ];
 
-/** Les sept boss, une seconde chacun (jeu : `capture_videos_site.ps1 -Only boss`). En grand sur l'accueil. */
+/** Les sept boss, une seconde chacun (jeu : `capture_videos_site.ps1 -Only boss`). */
 export const BOSS_SHOT: Shot = { id: 'boss', title: 'shot.boss.title', text: 'shot.boss.text' };
 
-/** Les six entrées en partie à la suite, une carte et un conquérant par effet (jeu : `tools/trailer/entrees.py`). */
-export const ENTRANCES_SHOT: Shot = { id: 'entrees', title: 'shot.entrances.title', text: 'shot.entrances.text' };
+/** Trois entrées en partie à la suite : Dark, Frozen, Guerrier sismique (jeu : `tools/trailer/entrees.py`). Le titre suffit. */
+export const ENTRANCES_SHOT: Shot = { id: 'entrees', title: 'shot.entrances.title' };
 
+/** Dans l'ordre de l'accueil : la horde d'abord, avec le bouton de téléchargement. */
 export const SHOTS: readonly Shot[] = [
   { id: 'chateau-iso', title: 'shot.horde.title', text: 'shot.horde.text' },
+  BOSS_SHOT,
+  ENTRANCES_SHOT,
   { id: 'chateau-vues', title: 'shot.view.title', text: 'shot.view.text' },
   { id: 'pyromane', title: 'shot.fire.title', text: 'shot.fire.text' },
   { id: 'drones', title: 'shot.drones.title', text: 'shot.drones.text' },

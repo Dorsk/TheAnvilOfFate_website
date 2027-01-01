@@ -2,12 +2,10 @@ import { Component, signal } from '@angular/core';
 import { TPipe } from '../../i18n/i18n';
 import { TKey } from '../../i18n/fr';
 import { Features } from '../../shared/features';
-import { BossReel } from '../../shared/boss-reel';
-import { ENTRANCES_SHOT } from '../../shared/shots';
 
 @Component({
   selector: 'aof-home',
-  imports: [TPipe, Features, BossReel],
+  imports: [TPipe, Features],
   host: { '(window:scroll)': 'updateScroll()', '(window:resize)': 'updateScroll()' },
   styles: `
     /* L'illustration commence sous le menu, pour ne pas couper le titre doré. */
@@ -20,7 +18,6 @@ import { ENTRANCES_SHOT } from '../../shared/shots';
     .hero .lede { margin: 0 auto; color: var(--ink); }
     h2.sec { text-align: center; font: 600 26px var(--f-display); margin: 0 0 20px; }
     aof-features { margin-top: 56px; }
-    aof-boss-reel { margin-top: 56px; }
     .grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
     .card { background: #131821cc; }
     /* Téléphone : illustration entière en largeur, jamais recadrée. */
@@ -48,14 +45,11 @@ import { ENTRANCES_SHOT } from '../../shared/shots';
         }
       </div>
     </section>
-    <section class="wrap"><aof-boss-reel /></section>
-    <section class="wrap"><aof-boss-reel [shot]="entrances" /></section>
     <section class="wrap">
       <aof-features [downloadUrl]="downloadUrl" />
     </section>`,
 })
 export class HomePage {
-  protected readonly entrances = ENTRANCES_SHOT;
   /** Intensité de l'illustration une fois la page défilée. */
   protected readonly backdropOpacity = 0.1;
   /** De 0 (haut de page) à 1 (70 % d'un écran défilé). */
