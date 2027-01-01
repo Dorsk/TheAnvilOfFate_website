@@ -46,7 +46,7 @@ import { Features } from '../../shared/features';
       </div>
     </section>
     <section class="wrap">
-      <aof-features [downloadUrl]="downloadUrl" />
+      <aof-features [downloadUrl]="downloadUrl" [androidUrl]="androidUrl" />
     </section>`,
 })
 export class HomePage {
@@ -57,6 +57,7 @@ export class HomePage {
 
   /** Zip de la bêta, hébergé sur Google Drive (à remplacer à chaque nouvelle version). */
   protected readonly downloadUrl = 'https://drive.google.com/uc?export=download&id=1ATrHQ60elLkhO0ftcoEVZT4ESA8kNWrg';
+  protected readonly androidUrl = 'https://drive.google.com/uc?export=download&id=135nvHg_D95713AColxB4J5KLzL3u2V2l';
   protected readonly pillars: { title: TKey; text: TKey }[] = [
     { title: 'home.p3.title', text: 'home.p3.text' },
     { title: 'home.p2.title', text: 'home.p2.text' },

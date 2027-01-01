@@ -82,7 +82,6 @@ export const EN: Record<TKey, string> = {
   'home.download': "Download beta 0.6.0",
   'home.downloadDate': "01/01/2027",
   'home.downloadAndroid': "Android beta",
-  'home.downloadSoon': "Coming soon",
   'home.pillars': 'The three pillars',
   'home.p1.title': 'Survive',
   'home.p1.text': 'Ten minutes per run, ever harder waves, weapons and skills to combine.',

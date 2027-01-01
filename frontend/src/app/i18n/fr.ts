@@ -80,7 +80,6 @@ export const FR = {
   'home.download': "Télécharger la bêta 0.6.0",
   'home.downloadDate': "01/01/2027",
   'home.downloadAndroid': "Bêta Android",
-  'home.downloadSoon': "Bientôt disponible",
   'home.pillars': 'Les trois piliers',
   'home.p1.title': 'Survivre',
   'home.p1.text': 'Dix minutes par partie, des vagues qui durcissent, des armes et des compétences à combiner.',
