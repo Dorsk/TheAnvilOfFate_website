@@ -16,7 +16,17 @@ import { SHOTS } from './shots';
           <h3 [class.alone]="!shot.text">{{ shot.title | t }}</h3>
           @if (shot.text) { <p>{{ shot.text | t }}</p> }
           @if ($first && downloadUrl()) {
-            <a class="btn primary download" [href]="downloadUrl()" target="_blank" rel="noopener">{{ 'home.download' | t }}<small>{{ 'home.downloadDate' | t }}</small></a>
+            <div class="downloads">
+              <a class="btn primary download" [href]="downloadUrl()" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.35 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.35z"/></svg>
+                <span>{{ 'home.download' | t }}<small>{{ 'home.downloadDate' | t }}</small></span>
+              </a>
+              <!-- Pas encore de paquet Android à distribuer : le bouton l'annonce, sans lien. -->
+              <button type="button" class="btn download" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12v8.5a1 1 0 0 1-1 1h-1V22a1.25 1.25 0 0 1-2.5 0v-3.500h-3V22A1.25 1.25 0 0 1 8 22v-3.500H7a1 1 0 0 1-1-1zM3.750 9A1.25 1.25 0 0 1 5 10.250v5a1.25 1.25 0 0 1-2.500 0v-5A1.25 1.25 0 0 1 3.750 9zm16.500 0a1.25 1.25 0 0 1 1.250 1.250v5a1.25 1.25 0 0 1-2.500 0v-5A1.25 1.25 0 0 1 20.250 9zM15.100 2.900l1.100-1.600-.600-.400-1.200 1.700a6.500 6.500 0 0 0-4.800 0L8.400.900l-.6.400 1.100 1.600A5.700 5.700 0 0 0 6 8h12a5.700 5.700 0 0 0-2.900-5.100zM9.500 6a.800.800 0 1 1 0-1.600.800.800 0 0 1 0 1.600zm5 0a.800.800 0 1 1 0-1.600.800.800 0 0 1 0 1.600z"/></svg>
+                <span>{{ 'home.downloadAndroid' | t }}<small>{{ 'home.downloadSoon' | t }}</small></span>
+              </button>
+            </div>
           }
         </div>
       </article>
@@ -34,7 +44,10 @@ import { SHOTS } from './shots';
     /* Un titre sans phrase tient seul face à la vidéo. */
     h3.alone { margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.15; text-wrap: balance; }
     p { margin: 0; color: var(--ink-dim); font-size: 18px; }
-    .download { margin-top: 22px; font-size: 18px; padding: 14px 28px; text-align: center; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .download { display: inline-flex; align-items: center; gap: 14px; font-size: 18px; padding: 14px 24px; text-align: center; }
+    .download svg { flex: none; width: 28px; height: 28px; fill: currentColor; }
+    .download:disabled { opacity: .6; cursor: default; font-family: inherit; }
     .download small { display: block; font-size: 13px; font-weight: 400; opacity: .85; }
     @media (max-width: 800px) {
       .feature, .feature:nth-child(even) { grid-template-columns: 1fr; gap: 12px; }
