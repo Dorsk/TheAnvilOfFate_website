@@ -6,7 +6,7 @@ import { I18n, Lang, TPipe } from './i18n/i18n';
 import { TKey } from './i18n/fr';
 import { GameDataService } from './data/game-data';
 
-interface NavLink { path: string; key: TKey; }
+interface NavLink { path: string; key: TKey; children?: { path: string; key: TKey }[]; }
 
 @Component({
   selector: 'app-root',
@@ -30,7 +30,7 @@ export class App {
     { path: 'leaderboard', key: 'nav.leaderboard' },
     { path: 'journal', key: 'nav.journal' },
     { path: 'roadmap', key: 'nav.roadmap' },
-    { path: 'media', key: 'nav.media' },
+    { path: 'media', key: 'nav.media', children: [{ path: 'media', key: 'nav.mediaPc' }, { path: 'media/mobile', key: 'nav.mediaMobile' }] },
   ];
 
   private readonly url = toSignal(

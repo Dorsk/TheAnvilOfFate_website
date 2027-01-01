@@ -30,6 +30,7 @@ export const routes: Routes = [
       { path: 'journal', loadComponent: () => import('./pages/journal/journal').then(m => m.JournalPage) },
       { path: 'roadmap', loadComponent: () => import('./pages/roadmap/roadmap').then(m => m.RoadmapPage) },
       { path: 'media', loadComponent: () => import('./pages/media/media').then(m => m.MediaPage) },
+      { path: 'media/mobile', data: { mobile: true }, loadComponent: () => import('./pages/media/media').then(m => m.MediaPage) },
       { path: 'leaderboard', loadComponent: () => import('./pages/leaderboard/leaderboard').then(m => m.LeaderboardPage) },
       { path: 'privacy', loadComponent: () => import('./pages/privacy/privacy').then(m => m.PrivacyPage) },
       { path: 'credits', loadComponent: () => import('./pages/credits/credits').then(m => m.CreditsPage) },
