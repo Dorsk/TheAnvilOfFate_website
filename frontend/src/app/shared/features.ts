@@ -43,8 +43,9 @@ import { SHOTS } from './shots';
     /* Un titre sans phrase tient seul face à la vidéo. */
     h3.alone { margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.15; text-wrap: balance; }
     p { margin: 0; color: var(--ink-dim); font-size: 18px; }
-    .downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
-    .download { display: inline-flex; align-items: center; gap: 14px; font-size: 18px; padding: 14px 24px; text-align: center; }
+    /* Windows et Android à la même taille, côte à côte ou l'un sous l'autre. */
+    .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; max-width: 560px; margin-top: 22px; }
+    .download { display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 18px; padding: 14px 24px; text-align: center; }
     .download svg { flex: none; width: 28px; height: 28px; fill: currentColor; }
     .download small { display: block; font-size: 13px; font-weight: 400; opacity: .85; }
     @media (max-width: 800px) {
