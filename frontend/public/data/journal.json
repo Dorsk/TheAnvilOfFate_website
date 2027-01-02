@@ -1,6 +1,60 @@
 [
  {
   "version": "Non publié",
+  "title": "Monstres moins rapides (02/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li><strong>Chaque monstre a maintenant une vitesse fixe</strong> : il ne fonce plus sur vous quand il est loin.</li>\n<li><strong>Première planète plus accueillante</strong> : aucun monstre ne court plus vite que votre marche, hors charges et accélérations passagères. Les coureurs passent de 7,6 à 5,5 m/s, et de 13,7 à 5,5 m/s quand ils sont loin.</li>\n<li><strong>Monstres un peu plus rapides à chaque planète</strong> : +3 %, jusqu&#39;à +25 %.</li>\n<li><strong>Encerclé, vous gardez au moins 80 % de votre vitesse</strong>, au lieu de 60 %.</li>\n<li><strong>Rage de la horde</strong> : les monstres se déplacent 1,5 fois plus vite, au lieu de 2,5.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Mouvements, tempête et bannières (02/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li><strong>Tous les mouvements se rechargent en 2 secondes</strong> : Flash et Saut écrasant reviennent bien plus vite, Dash et Pas de côté un peu moins vite.</li>\n<li><strong>Tempête de sable du Désert</strong> : on voit le sable passer dans le vent, le héros et les monstres restent lisibles. Elle dure 12 secondes au lieu de 20 et s&#39;annonce 4 secondes avant.</li>\n</ul>\n<h3>Corrigé</h3>\n<ul>\n<li>Les bannières de la Baie flottent dans le vent sans se tordre, et leur soleil doré bouge avec la toile.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Jeu plus léger (02/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li><strong>Téléchargement réduit d&#39;environ un cinquième</strong> sous Windows : 2,31 Go au lieu de 2,86.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Début de partie adouci (02/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li><strong>Monstres moins solides au début</strong> : environ un tiers de PV en moins pendant les trois premières minutes. L&#39;écart se réduit ensuite, et disparaît à 10 minutes.</li>\n<li><strong>Horde moins dense</strong> : un peu moins d&#39;arrivées entre 1 et 10 minutes, et des assauts moins violents.</li>\n<li><strong>Monstres spéciaux plus tardifs</strong> : l&#39;Outre ardente arrive à 3 minutes et le Taureau de forge à 4, au lieu de 2.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Combats de boss, second lot : les six autres (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Roi hanté</strong> : des âmes vous traquent à travers les murs. Phase 2 : des herses spectrales quadrillent la salle et la Sentence devient un rayon. Phase 3 : la Couronne maudite, quatre rayons en croix.</li>\n<li><strong>Forgeron de lave</strong> : chaque coup d&#39;enclume fait trembler le sol. Phase 2 : cercles de braises et foyers de lave. Phase 3 : la Grande coulée, deux jets de lave qui tournent.</li>\n<li><strong>Capitaine fantôme</strong> : phase 2, la Ligne de canons embrase tous les couloirs sauf un, et des âmes damnées vous suivent. Phase 3 : le Phare des damnés balaie la plage.</li>\n<li><strong>Gardien des rivières</strong> : geysers le long de l&#39;eau. Phase 2 : crues et tourbillon. Phase 3 : la Grande marée, trois murs d&#39;eau à franchir par leur passage, puis le plongeon.</li>\n<li><strong>Gardien d&#39;écorce</strong> : phase 2, spores et souches qui tirent jusqu&#39;à ce qu&#39;on les brise. Phase 3 : la Colère du bois, trois charges qui lâchent des épines.</li>\n<li><strong>Ver des sables</strong> : phase 2, sillons et sables mouvants. Phase 3 : la Tempête, trois plongées sous une pluie de roches.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li><strong>Scories du Forgeron et bordée du Capitaine</strong> : des impacts sur toute la zone, en trois vagues.</li>\n<li><strong>Crachat du Ver</strong> : sept vrais projectiles.</li>\n<li><strong>Racines du Gardien d&#39;écorce</strong> : cinq lignes en étoile.</li>\n<li><strong>Équipage du Capitaine</strong> : huit noyés à chaque changement de phase, au lieu de douze une seule fois.</li>\n<li><strong>Annonces</strong> : elles ne recouvrent plus la barre de vie du boss.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Combats de boss, premier lot : le Serpent à plumes (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Tous les boss</strong> : trois phases, à 66 % et 33 % de leur vie.</li>\n<li><strong>Serpent à plumes, phase 2</strong> : plumes en spirale, rayon de soleil qui vous vise deux fois, piqués en croix.</li>\n<li><strong>Serpent à plumes, phase 3</strong> : il se pose et fait tourner un rayon de soleil pendant que des salves partent en cercle.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li><strong>Fuir un boss ne marche plus</strong> : à plus de 30 m, il se téléporte près de vous.</li>\n<li><strong>Plumes</strong> : neuf vrais projectiles, qui volent jusqu&#39;au bord de la carte.</li>\n<li><strong>Piqué</strong> : portée de 32 m au lieu de 18.</li>\n<li><strong>Miroirs solaires du Serpent</strong> : bâti de pierre et disque d&#39;or.</li>\n<li><strong>Boss des pierres de défi</strong> : ils ne se renforcent plus à mi-vie.</li>\n<li><strong>Barre de vie des boss</strong> : même acier que la vôtre, avec un cadre par phase. Les boss sans phases ont un seul cadre long.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "La Baie du Jaguar (01/01/2027)",
+  "date": "",
+  "html": "<h3>Modifié</h3>\n<ul>\n<li><strong>Cité aztèque</strong> : la carte est entièrement refaite, sur 480 m, autour d&#39;une baie. Port au temple à gueule de serpent, marché, jeu de balle, palais, chute du Jaguar, chemin des ceibas, parvis du Soleil, Grand Temple, jardins flottants et chaussée des Braises.</li>\n<li><strong>Grand Temple</strong> : on monte à pied jusqu&#39;aux deux sanctuaires, à 37 m, par l&#39;avant ou par le flanc est.</li>\n<li><strong>Défis</strong> : l&#39;autel des crânes, le jeu de balle, les miroirs solaires et les pierres de défi ont leur place dans les nouveaux quartiers.</li>\n<li><strong>Ambiance</strong> : fin d&#39;après-midi claire, jungle dense, eau vert-bleu. De hauts pitons de calcaire ferment l&#39;horizon au nord et à l&#39;ouest, un volcan se dresse au nord-est, des îles apparaissent au large.</li>\n<li><strong>Textures</strong> : pierre de taille, dallage et roche refaits, avec fissures, usure et coulures. Les murs, piliers et stèles portent de vrais bas-reliefs : masque, jaguar, pierre du soleil, serpent à plumes.</li>\n<li><strong>Chute du Jaguar</strong> : l&#39;eau tombe en plusieurs nappes de la gueule d&#39;un jaguar de pierre géant.</li>\n<li><strong>Maisons</strong> : soubassement de pierre, portes et volets de bois, poutres apparentes, auvent, toits de chaume.</li>\n<li><strong>Places</strong> : bosquets de palmiers et stèles sculptées sur les quais, le marché et le parvis. Portail du Soleil entre les deux escaliers du Grand Temple, gardé par les jaguars, les serpents à plumes et la pierre du soleil de l&#39;ancienne cité. Le temple rond du port revient aussi, plus grand.</li>\n<li><strong>Départ</strong> : la mosaïque de l&#39;ancienne cité aztèque revient sur le port, à la place du socle commun.</li>\n<li><strong>Sons</strong> : chute d&#39;eau, clapot du lac et jungle, selon l&#39;endroit où l&#39;on se trouve. Ils suivent le réglage « Effets sonores ».</li>\n<li><strong>Écran de conquête</strong> : nouvel aperçu de la carte.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Rejouer après une défaite (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Rejouer</strong> : l&#39;écran de défaite ou d&#39;abandon relance une nouvelle sortie sur le territoire perdu.</li>\n</ul>\n<h3>Modifié</h3>\n<ul>\n<li><strong>Écran de défaite</strong> : « Menu principal » et « Rejouer » sont deux boutons en lames braise. Haut et bas (clavier ou manette) passent de l&#39;un à l&#39;autre ; Échap et B reviennent toujours au menu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
+  "title": "Premier essai sur Android (01/01/2027)",
+  "date": "",
+  "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Téléphone</strong> : commandes tactiles (stick de déplacement, stick de caméra en 3e personne, gros bouton de mouvement entouré des sorts, boutons pause et paramètres).</li>\n<li><strong>Téléphone</strong> : vie, niveau et armes en haut à gauche, textes et icônes agrandis d&#39;environ 20 %, écran de chargement montrant l&#39;image en entier.</li>\n</ul>\n<h3>Corrigé</h3>\n<ul>\n<li>Le tourbillon de l&#39;épée à deux mains s&#39;affiche en rendu mobile.</li>\n</ul>\n"
+ },
+ {
+  "version": "Non publié",
   "title": "Des défis sur les cartes (01/01/2027)",
   "date": "",
   "html": "<h3>Ajouté</h3>\n<ul>\n<li><strong>Plaine</strong> : la cloche de l&#39;église (tenir le parvis 20 s, un niveau), la meule du moulin (40 ennemis abattus à côté, XP doublée) et trois épouvantails maudits (un monstre d&#39;élite chacun).</li>\n<li><strong>Collines</strong> : trois feux de guet à allumer en moins de 90 s, l&#39;arbre ancêtre à défendre (soin et une carte), le sanctuaire (20 s sans être touché, dégâts doublés).</li>\n<li><strong>Mine des Nains</strong> : trois lingots à porter à la Grande Enclume (une carte), et le trésor du roi nain, gardé (30 d&#39;Or, un niveau).</li>\n<li><strong>Cité aztèque</strong> : à l&#39;autel des crânes, 30 % de la vie contre une carte.</li>\n<li><strong>Désert</strong> : une caravane perdue à défendre (20 d&#39;Or, un bonus).</li>\n<li><strong>Mine des Nains</strong> : un wagonnet à escorter sur les rails (20 d&#39;Or, un niveau).</li>\n<li><strong>Cité aztèque</strong> : le jeu de balle, à pousser sous l&#39;anneau en 45 s (un niveau, un bonus), et trois miroirs solaires à orienter (20 d&#39;Or, un niveau).</li>\n<li>Un losange turquoise les montre sur la minicarte. Un défi manqué se relance après 30 s.</li>\n</ul>\n"

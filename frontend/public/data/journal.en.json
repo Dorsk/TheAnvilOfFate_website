@@ -1,6 +1,60 @@
 [
  {
   "version": "Unreleased",
+  "title": "Slower monsters (02/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Every monster now has a fixed speed</strong>: it no longer rushes at you when it is far away.</li>\n<li><strong>A gentler first planet</strong>: no monster runs faster than your walk, apart from charges and temporary speed boosts. Runners go from 7.6 to 5.5 m/s, and from 13.7 to 5.5 m/s when far away.</li>\n<li><strong>Monsters a little faster on each planet</strong>: +3%, up to +25%.</li>\n<li><strong>When surrounded, you keep at least 80% of your speed</strong>, instead of 60%.</li>\n<li><strong>Horde rage</strong>: monsters move 1.5 times faster, instead of 2.5.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Movements, sandstorm and banners (02/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Every movement recharges in 2 seconds</strong>: Flash and Leap Slam come back much sooner, Dash and Sidestep a little later.</li>\n<li><strong>Desert sandstorm</strong>: you can see the sand blowing in the wind, and the hero and monsters stay readable. It lasts 12 seconds instead of 20 and is announced 4 seconds ahead.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>The Bay banners flutter in the wind without twisting, and their golden sun moves with the cloth.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A lighter game (02/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Windows download about a fifth smaller</strong>: 2.31 GB instead of 2.86.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "A gentler start (02/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Weaker monsters early on</strong>: about a third less health during the first three minutes. The gap then narrows and disappears at 10 minutes.</li>\n<li><strong>A thinner horde</strong>: slightly fewer arrivals between 1 and 10 minutes, and less violent assaults.</li>\n<li><strong>Special monsters arrive later</strong>: the Ember Sack at 3 minutes and the Forge Bull at 4, instead of 2.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Boss fights, second batch: the other six (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Haunted King</strong>: souls hunt you through walls. Phase 2: spectral portcullises divide the hall and the Sentence becomes a beam. Phase 3: the Cursed Crown, four beams in a cross.</li>\n<li><strong>Lava Smith</strong>: every anvil strike shakes the ground. Phase 2: ember circles and lava pools. Phase 3: the Great Pour, two rotating jets of lava.</li>\n<li><strong>Ghost Captain</strong>: phase 2, the Line of Cannons sets every lane ablaze but one, and damned souls follow you. Phase 3: the Lighthouse of the Damned sweeps the beach.</li>\n<li><strong>River Guardian</strong>: geysers along the water. Phase 2: floods and a whirlpool. Phase 3: the Great Tide, three walls of water to cross through their openings, then the dive.</li>\n<li><strong>Bark Guardian</strong>: phase 2, spores and stumps that shoot until you break them. Phase 3: the Wrath of the Wood, three charges that drop thorns.</li>\n<li><strong>Sand Worm</strong>: phase 2, furrows and quicksand. Phase 3: the Storm, three dives under a rain of rocks.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>The Smith&#39;s slag and the Captain&#39;s broadside</strong>: impacts across the whole area, in three waves.</li>\n<li><strong>Worm spit</strong>: seven real projectiles.</li>\n<li><strong>Bark Guardian roots</strong>: five lines in a star.</li>\n<li><strong>Captain&#39;s crew</strong>: eight drowned sailors at each phase change, instead of twelve only once.</li>\n<li><strong>Announcements</strong>: they no longer cover the boss health bar.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Boss fights, first batch: the Feathered Serpent (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>All bosses</strong>: three phases, at 66% and 33% of their health.</li>\n<li><strong>Feathered Serpent, phase 2</strong>: feathers in a spiral, a sunbeam that aims at you twice, dives in a cross.</li>\n<li><strong>Feathered Serpent, phase 3</strong>: it lands and rotates a sunbeam while volleys fire out in a circle.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>Running from a boss no longer works</strong>: beyond 30 m, it teleports near you.</li>\n<li><strong>Feathers</strong>: nine real projectiles that fly to the edge of the map.</li>\n<li><strong>Dive</strong>: 32 m range instead of 18.</li>\n<li><strong>The Serpent&#39;s solar mirrors</strong>: stone frame and golden disc.</li>\n<li><strong>Challenge stone bosses</strong>: they no longer grow stronger at half health.</li>\n<li><strong>Boss health bar</strong>: the same steel as yours, with one frame per phase. Bosses without phases have a single long frame.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Jaguar Bay (01/01/2027)",
+  "date": "",
+  "html": "<h3>Changed</h3>\n<ul>\n<li><strong>Aztec city</strong>: the map is completely rebuilt, over 480 m, around a bay. Harbour with a serpent-mouthed temple, market, ball court, palace, Jaguar Falls, path of the ceibas, Sun plaza, Great Temple, floating gardens and Ember causeway.</li>\n<li><strong>Great Temple</strong>: you can walk up to both sanctuaries, 37 m high, from the front or the east side.</li>\n<li><strong>Challenges</strong>: the skull altar, ball court, solar mirrors and challenge stones have their place in the new districts.</li>\n<li><strong>Atmosphere</strong>: a clear late afternoon, dense jungle, blue-green water. Tall limestone pinnacles close the horizon to the north and west, a volcano rises in the north-east, and islands appear offshore.</li>\n<li><strong>Textures</strong>: remade dressed stone, paving and rock, with cracks, wear and drips. Walls, pillars and steles carry real bas-reliefs: mask, jaguar, sun stone, feathered serpent.</li>\n<li><strong>Jaguar Falls</strong>: water pours in several sheets from the mouth of a giant stone jaguar.</li>\n<li><strong>Houses</strong>: stone base, wooden doors and shutters, exposed beams, awning, thatched roofs.</li>\n<li><strong>Squares</strong>: palm groves and carved steles on the quays, market and plaza. A Sun Gate between the two stairways of the Great Temple, guarded by the jaguars, feathered serpents and sun stone of the old city. The round harbour temple also returns, larger.</li>\n<li><strong>Starting point</strong>: the mosaic of the old Aztec city returns on the harbour, replacing the shared base.</li>\n<li><strong>Sounds</strong>: waterfall, lapping lake and jungle, depending on where you are. They follow the &quot;Sound effects&quot; setting.</li>\n<li><strong>Conquest screen</strong>: new map preview.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "Replay after a defeat (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Replay</strong>: the defeat or abandon screen starts a new run on the lost territory.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>Defeat screen</strong>: &quot;Main menu&quot; and &quot;Replay&quot; are two ember-blade buttons. Up and down (keyboard or gamepad) move between them; Escape and B always return to the menu.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
+  "title": "First trial on Android (01/01/2027)",
+  "date": "",
+  "html": "<h3>Added</h3>\n<ul>\n<li><strong>Phone</strong>: touch controls (movement stick, camera stick in third person, large movement button surrounded by the spells, pause and settings buttons).</li>\n<li><strong>Phone</strong>: health, level and weapons at the top left, text and icons about 20% larger, loading screen showing the whole image.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>The two-handed sword whirlwind now shows in mobile rendering.</li>\n</ul>\n"
+ },
+ {
+  "version": "Unreleased",
   "title": "Challenges across the maps (01/01/2027)",
   "date": "",
   "html": "<h3>Added</h3>\n<ul>\n<li><strong>River Plain</strong>: the church bell (hold the square for 20 s, one level), the millstone (40 enemies slain beside it, double XP) and three cursed scarecrows (one elite monster each).</li>\n<li><strong>Hills</strong>: three watch fires to light in under 90 s, the ancient tree to defend (healing and a card), the sanctuary (20 s without being hit, double damage).</li>\n<li><strong>Dwarven Mine</strong>: three ingots to carry to the Great Anvil (a card), and the dwarf king&#39;s guarded treasure (30 Gold, one level).</li>\n<li><strong>Aztec City</strong>: at the skull altar, 30% of your health for a card.</li>\n<li><strong>Desert</strong>: a lost caravan to defend (20 Gold, one boon).</li>\n<li><strong>Dwarven Mine</strong>: a cart to escort along the rails (20 Gold, one level).</li>\n<li><strong>Aztec City</strong>: the ball court, where you push the ball under the ring within 45 s (one level, one boon), and three solar mirrors to align (20 Gold, one level).</li>\n<li>A turquoise diamond marks them on the minimap. A failed challenge can be retried after 30 s.</li>\n</ul>\n<h3>Technical</h3>\n<ul>\n<li>D-190. <code>Pickups/MapQuest</code>, &quot;Quetes&quot; settings, nine languages.</li>\n</ul>\n"
